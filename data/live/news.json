@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-11-29T18:46:39Z",
+  "checked_at": "2026-11-29T19:33:22Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -11,19 +11,11 @@
   },
   "items": [
     {
-      "id": "703103588411",
-      "title": "Rifts emerge in OPEC+ as bloc fails to reach deal on 2027 oil output target",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnE1Mkc4Z2QzTEVYS0tRU3RPYWktb2N0SXZrTHp5aEwzQnpNLTNOajAyelNuNDNUWktwdEtDbzVEdTl5bmdLZVplNlZJSVdrMC1uQTRoek9lWk9saXZOT0E1RG9TaW9tOXUtVjl3aWZkenZZTHZPZEVMMngxNU5qc3lhR3RRcDdOZldfVW0tOUVrbjZXR1V6ZHNaTFNGVnBJdkRCRC1jaEdHeFM3Uk9mRnRaX2ZNdFNEYmc1WW9KLTdqRUdqM000YkozdGRsOW93WllVaFpkVHlCVUhzc3lfTDZUOGxmNHhXOXfSAe8BQVVfeXFMTTdwOTFoVml1d1VVdVdZNXJVWUYtTjRMV09aTl9qdWZaekgyY05lTUc1WVZ5eklwdWdlYTJBUGl0X3g2WFZNekRpX2phZHlWMUpmY0FXeUo1Z19uYUNqOHZZS2hmQ1hZSHBEQjI5MFB2OXJsZjNDRF9ZWTdXRXI0SnZfdmFaWEFfYm5YczVTb1VBa0FiVU9yeU00RmdNZDFwVUJnS25mWEZUblp5bG9xTkVRZzJGT1Z3ejJkSjRGQ0dONlgyQUtmOHZZbXhCQV8wRDZybmtaTy1hbER4ME10Y2NYOWZYY191dEFOdHk0cjQ?oc=5",
-      "source": "India Today",
-      "published": "2026-11-29T18:40:02Z",
-      "category": "global"
-    },
-    {
       "id": "3cecd334f002",
       "title": "OPEC+ to set oil production targets for 2027 amid internal divisions",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
       "source": "The Washington Post",
-      "published": "2026-11-29T18:04:12Z",
+      "published": "2026-11-29T19:10:17Z",
       "category": "global"
     },
     {
@@ -31,7 +23,55 @@
       "title": "Cold pressed oil makers in India must earn trust to grow",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFczQ2IxdUduYkJETzYxMmcwdFREdmFrYWRkSjBsTm5pSkRReEJheUNWcjJKSHdKWFZ4UGJSenRPR0hPblRXRHVpb3R5TVR4TUVhdzN3a0RNMGlWYVM3cThCTkJuRGthMVNzampzXzVNSmVRMkYybmgtdHRTRzBocGEtNXVuWERTaXcxN2lXa1pDX2h6Wmc2dA?oc=5",
       "source": "Industry Odisha",
-      "published": "2026-11-29T18:00:05Z",
+      "published": "2026-11-29T19:00:05Z",
+      "category": "india"
+    },
+    {
+      "id": "a57bdab27a59",
+      "title": "India's Russian Oil Imports Fall 40% From July Peak as Gulf Supplies Return",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2VjNzJhQU1uSVc4S05UazRpck15Y1JIc0FfWmNsV1VfNnRVcTV2Ni1hWVNJWHNZZlZfVzNfeVNrbFdzTGRGRnJNdURCcjF6alVzeHROS29PcnRNUjl1QnJOYWdheVh1VVpDQkhSWnVlZDNXcjZKSXRuaXB2dlROdENqNWpLVGhudUMzd1k1VGhSczRDaUtUMEV6VnByTjBpZ1BaZ3R1clRlNkhrdDA0SQ?oc=5",
+      "source": "Industry Odisha",
+      "published": "2026-11-29T19:00:05Z",
+      "category": "india"
+    },
+    {
+      "id": "9426c681eb6c",
+      "title": "India Rewrites Deepwater Oil Bid Rules as 18 Blocks Find No Takers",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1lxNUZFNEh2U3BqUHYwUXFjc0tNcFJWdy1IUDdsaERWYnZkQWk5NWJiMHc3amVGTHVDMjlUVnhmVFhaYWc0NmVvWk9oME1paFZabV9HOFZBbzA2ZW5NNW5lOUVYd0FCSm03OG1pZDBibld2UThaTU5ZRkFNSEJsbXoyVkdsOXNVbm5ISkdxRnZBOFJNVXBKU0s5MG1Oa2k1dUN0bDdn?oc=5",
+      "source": "Industry Odisha",
+      "published": "2026-11-29T19:00:05Z",
+      "category": "india"
+    },
+    {
+      "id": "1645537c36e9",
+      "title": "India’s imports of Russian oil slide in Nov as Middle East supplies recover",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1JCSDF0dlhTUWprb3Y0VjRIdGFxZTNsa19GSllQaVZCbnJYYmZnWVgxcDU5VGVEV0Z3Znh4UFhsZUNrMmpCSHR0WHVxOTVYb0JvQmNCaWhHV2RhcjdaMXRXS0lVUUF1WGxzbnpJbGswMHZaOW1mQ1lFS050TUtiUC04azFnbFo3SzcxS2x0YzNCekhDQUJwZ1NEOTZ3akhyVWpackZYd1ZZZDJmWm5hSHdrMVVvOTVvMV9ERdIBwgFBVV95cUxPTzFIYzNfV01RNm1kR29NaG8xMmo3T2t6VnFCX2dOeUpKZlRROUlpRkFQSDZwRmlJMVk5X3J4cUxHOFhEamNYRmMyc2s2SngweW10V3k3cEJwU2NobUc0VzlYTGo3aHRHVWFlUk4zUi1qbjNGQWZPUUxBbzQ5UEJTQkRDeTcxS2VCUFoyY1VZUXlheWlJRTZ1YWJGMENaM0RaX21PLTB6RWRsX2tkaW9xZVJaRFk1Ykg5TjhTVUNJTXJ6dw?oc=5",
+      "source": "MillenniumPost",
+      "published": "2026-11-29T18:43:26Z",
+      "category": "india"
+    },
+    {
+      "id": "703103588411",
+      "title": "Rifts emerge in OPEC+ as bloc fails to reach deal on 2027 oil output target",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnE1Mkc4Z2QzTEVYS0tRU3RPYWktb2N0SXZrTHp5aEwzQnpNLTNOajAyelNuNDNUWktwdEtDbzVEdTl5bmdLZVplNlZJSVdrMC1uQTRoek9lWk9saXZOT0E1RG9TaW9tOXUtVjl3aWZkenZZTHZPZEVMMngxNU5qc3lhR3RRcDdOZldfVW0tOUVrbjZXR1V6ZHNaTFNGVnBJdkRCRC1jaEdHeFM3Uk9mRnRaX2ZNdFNEYmc1WW9KLTdqRUdqM000YkozdGRsOW93WllVaFpkVHlCVUhzc3lfTDZUOGxmNHhXOXc?oc=5",
+      "source": "India Today",
+      "published": "2026-11-29T18:40:02Z",
+      "category": "india"
+    },
+    {
+      "id": "7c3d2de3bb7f",
+      "title": "OPEC+ to Continue Consultations to Decide Output Levels",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnVXdVB0dnZadGNmV25uUFZFUWlURUJKcXAzRmJEU0cyRWczZVN5LWQ0cUZyWEljd3VZR3c1T1cwbTJmdGhQMEQ2alkzOVVTbkVrZmxMRnFRc01vM1M4d294d09Bek85cl9pQk1fNTQ3M1JUcm1hdkN5VEIzcFRRZng4eUJmd2FZcm5CR3Nvdks0T2hiRWdHQXA2di1rU0Q1S3JneUVaUkQ?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-11-29T18:14:05Z",
+      "category": "global"
+    },
+    {
+      "id": "0642f2738bba",
+      "title": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX3RYU25ZM1hSZlZrTUhpMHZvMUI2MVBnMW5DUW5TTHBISU04NENzdkwxOWFtR2tkYUZLN3hxLWM4MlNWZTFMX0VzMjRkNTVuOHlGbUhRaFVtdW1teHRSeFJveExWQjV0U0VpMXZjd0JvNXVxMzctbVBPLXJTd3ZFcW9mWWJpcVJ3N00xTEFMSk5hTEdMVzYtbmhWTGFmV0I5NnZQTnNzd3c5THRwWk5fM1VSRWRiaFd4NFgwS2VPeXJJLVU3eHoxbU1FTENnZVJGSlVqM1FhLU9UbG0wVUlPYVpMcU5QNnJMeG9ycW5IOEtWeEllT2xDc2ZRSG1aMm9WRFYtTnE5YnNNQdIBjwJBVV95cUxOMzc1MUdmTlY5TEdYQ2s0Z092SUlUUUdoZjF1VXdKMFc4bm9Bc1hORGRqNnIwQUVlVHJRN3RrbHhPRTRDWWgtZ2hYSWI5NGpOaE9yTHMtTktiS0VlTzFMZ3VfbnVXWG1WekpoWDA2UHRuQ2FxWHJzMTBOZS1URmxRS2RRSnBvSlBtTU5HR0l5RmNsUHRzSnp0cUpFMzlUU3Q1NTZPdGRMSXRhTk1MSGxlQTZZS29ybHFTMEQ2eTFyRjRsNU1kN0wtdlRCUFBydHZaTEl0Rk5hNGJibUFZUDZGTEl4X2hUNjJXRW5OTEVJZHhvVHVXUU1iVWtrSkpnX0Y2b0EySk1nLVNhNHY5eFNR?oc=5",
+      "source": "The Times of India",
+      "published": "2026-11-29T17:58:00Z",
       "category": "india"
     },
     {
@@ -59,14 +99,6 @@
       "category": "global"
     },
     {
-      "id": "7c3d2de3bb7f",
-      "title": "OPEC+ to Continue Consultations to Decide Output Levels",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnVXdVB0dnZadGNmV25uUFZFUWlURUJKcXAzRmJEU0cyRWczZVN5LWQ0cUZyWEljd3VZR3c1T1cwbTJmdGhQMEQ2alkzOVVTbkVrZmxMRnFRc01vM1M4d294d09Bek85cl9pQk1fNTQ3M1JUcm1hdkN5VEIzcFRRZng4eUJmd2FZcm5CR3Nvdks0T2hiRWdHQXA2di1rU0Q1S3JneUVaUkQ?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-11-29T17:09:42Z",
-      "category": "global"
-    },
-    {
       "id": "fdc8f7d9e0f0",
       "title": "5.0 Magnitude Earthquake Shakes Los Angeles, Airport Damage and Refinery Fire Reported",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelJidEtaRzJlWXdrbDlqOVJaRy1fQUxHeG5jRWtOM2hvX2hJeU4wMDc0MjZBdDE3bS1FVkR2R3JiVWI1TGdoWnBfaEQzRER1b2NDcHh3U2J0Rm43dVFHemJiVHl1eWxnTF9rR09Wa3c4VUFaNXNsakhlZGpLNW54ZVFBLVIxQ016cks0dE5kVVAxMXlRY1hOOXpZY0xlZ2dYbFhDd01fOHlKMWUzZFdlWVBUYw?oc=5",
@@ -80,6 +112,14 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUwyRXJ6WGdQNk44a0dqeDBmNVpacExPMVRlOXEyY2x3Q0NfUUhzTzNMWnd3NS1QWnJtSHU4M2o2TzVTbzRkZS1OQ1lHTTQ5ZlJ2eDVpcURYb1NRLVRhZ1JJQjBpdkhwMkdtNjNzX2hNTHdYYkpWNDFQaTgtZC14bnJnQlpIQXc0NV93WlhDY1diZVFEYndSc0ZOdw?oc=5",
       "source": "Egypt Oil & Gas",
       "published": "2026-11-29T16:04:29Z",
+      "category": "global"
+    },
+    {
+      "id": "c1e80a5af5a0",
+      "title": "7 OPEC+ nations skip to mention any 2027 quotas after meeting | Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0t2MTNDNXFFR0dGUXRSVkdROWtya042U1RuZDB2M2V2b2U3TmR0dlNnZUhDVWlWMUxXTmRObGF3NFdKeTBnOFBkaEtKTnBFVHdZN3NwVDZuZXE2dG5wTUUyRkhOaG5zZVRub2N1RHFHWTRpUjdqLVVNMXgxWGxxczliemNQUlNCWnhPbFJMQk5CYWxLWGRCU0w4NTk4QUlEOG5FOTR5bGJRRGvSAasBQVVfeXFMTjdLdjEzQzVxRUdHRlF0UlZHUTlrcmtONlNUbmQwdjNldm9lN05kdHZTZ2VIQ1VpVjFMV05kTmxhdzRXSnkwZzhQZGhLSk5wRVR3WTdzcFQ2bmVxNnRucE1FMkZITmhuc2VUbm9jdURxR1k0aVI3ai1VTTF4MVhscXM5YnpjUFJTQlp4T2xSTEJOQmFsS1hkQlNMODU5OEFJRDhuRTk0eWxiUURr?oc=5",
+      "source": "Daily Sabah",
+      "published": "2026-11-29T15:33:29Z",
       "category": "global"
     },
     {
@@ -109,7 +149,7 @@
     {
       "id": "5386a29207b0",
       "title": "After sharp depreciation, rupee sees big turnaround: Will India’s ‘challenge next year be its strength’?",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLWpvVDVJX3VndUtNZDhjT0Q0SkQ2Q25jdHdPU04wcS1sZ1dTMnhuX3EyMU1sdk11emt6eXhWZG5ROVJxajctREh4WXU4cDR3Y291UEx3N21hdTZPak8yZFlNRm9jX0hFUVhVSnRmZy1RaVh6N093UFJHamV0RkhzYVFjTFBZbUpWYzVTZjc0NTZmT0Q2WVJjS1Fpak1YZnZ5OWFPdi0yODRkY0VyejJueVozWXlnc05mQUhFTWxveHdMM0p5eS1KMEZLNnlEYXN1NFJHci1tWVdDOS1iQkFkakRzdjZnMnNiSmxTTXFPNXg1Ry05cmdpbTIwTTFCWDZmX1BuUDJ4cVJ6UFE4T3B4WWNB0gGXAkFVX3lxTFBBOHMyTlR4Tk4tY3djMVBVdW1CSjhMWGlKMkNObHFDcnpDQ3pJNzJGMUtmMTlxWnV5WC1mTHdQY3Q2MDY4WldfUTdDR1dpZG5vWHZrNGdYLTNRVTVSNTN3SnM1SEdVcUNlSnlXbUZuaGVJYnV6cjRXYnhEcjRYOGZ6WE1fV2pKcC03X0VRZ0VqVWVQcUdUNXBiVlo2d1VXRHB3ZmJLQUNNMkd5WEl5ZExIWERJWF9hTzRUMjV3VVdMaHQ3NzFwSzlzaHI3MmdhTTg4SVZNRUs2OW9QZVRjNmE5UTVVSGw0S01CTHZ6bTVMY1g0MlFyWldQVTBXTkhvVVZyX3hIZVRDNXFzekZPa1NFd2RTMzZSaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLWpvVDVJX3VndUtNZDhjT0Q0SkQ2Q25jdHdPU04wcS1sZ1dTMnhuX3EyMU1sdk11emt6eXhWZG5ROVJxajctREh4WXU4cDR3Y291UEx3N21hdTZPak8yZFlNRm9jX0hFUVhVSnRmZy1RaVh6N093UFJHamV0RkhzYVFjTFBZbUpWYzVTZjc0NTZmT0Q2WVJjS1Fpak1YZnZ5OWFPdi0yODRkY0VyejJueVozWXlnc05mQUhFTWxveHdMM0p5eS1KMEZLNnlEYXN1NFJHci1tWVdDOS1iQkFkakRzdjZnMnNiSmxTTXFPNXg1Ry05cmdpbTIwTTFCWDZmX1BuUDJ4cVJ6UFE4T3B4WWNB?oc=5",
       "source": "The Times of India",
       "published": "2026-11-29T14:08:00Z",
       "category": "india"
@@ -139,11 +179,11 @@
       "category": "global"
     },
     {
-      "id": "cbc92d03147b",
-      "title": "Alaska LNG Needs More Offtake Commitments Before Final Investment Decision, CEO Says",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVZGX0pCTjVYVjlRb1ltSHBlSFljSGMzRlZvczd2emotV0FJUWUySlRTd3lFRVpzN05VN2l0aWVWb01iUGZkd3NSNE1Rc2xzTHdXOVBiZnZUQ2VCM1FxY212endEdEJqNnBwclMzUVVxVEtfemJRNVZvVk9jejE4MTlhOUlER3JPNXMycWdEQ1BqcTN1MjB4cnJsTEw5QkxYS21qem1VR0J4dEZYcW9aVV9Pbw?oc=5",
-      "source": "EnergyNow",
-      "published": "2026-11-29T12:43:09Z",
+      "id": "4ca2e251af26",
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNmo4b09tR1BBYlZOdndId29BSkxSd1BVcUxjeGxKRl9tbXFBVE94WXp1QjBKSEZib1JGUndiUnZTMVN4Rk41d3J2TURETHkwQTUxMUxzSjNiSmdNN1RMVmVDSTlQZ2txLTNuN3d30gFzQVVfeXFMUHpzWTAyYWxNZXVqeWI0cDhuUDR2RVRPRjUzSU5GNU55WEtSOGt2RFNOMGdwaFNWVjlzU3ZJanZTbFIya21UTzlQdzFqdUNNb2tEU3VGSnpNa2hDOGJrdG5IdmNYZWZCR041NlZRdnpUelpuWQ?oc=5",
+      "source": "CNBC",
+      "published": "2026-11-29T12:01:42Z",
       "category": "global"
     },
     {
@@ -181,41 +221,9 @@
     {
       "id": "b9f3a71d1590",
       "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaGNMempPaFl3Z0tERkJqX2p4dmM4eUVDV19JaGN0MWV6aWJQVnN2b3NYWXNEQVAtS2VuS1Bldms1Y3BRdWFfT2k1Yld1OHBVNGF6bnM3ejc3UVc1UDRYcnoxbWlrUU9udXVqSFFqN0dFU05pdnlWVS11V21pOG5TRFdjTmJGLXdWWXlPbHoyTWJrUXB6Y0FzQ1IwNHpYOXF5RDNjNmZDeXo4Z3ZINk9XYW1lZFNlZUpQMkZlLXNIM0ZkRldaaC1jbVphbTZOSzMxQU41OUJHZFhpWWJCMmEzcUdIYlRLVllsUEtvZTdYSHhZbk1ibmV3cV81U01YQjZPTVp1T1VB0gGLAkFVX3lxTFBUWW5pR3lTcThyN0VfZGwtSFhVRmk2c2xDaGl6bnU5NXQ5d3F3dTVfeHloWHJpdVNHME1ubnNfUGptdjJFUTg1SzlOdUpMUUZWN2FwQlNfV1Z2Z0oxdk9EUDZrRDZRVlNkcWxDbFhtRVFGel9fZUVvRHFybV9aOUhNa2FsVnZKR0ZDMGkyV284bTNFSmpZMXp5YXNwd0pkdTV5MHU2M0NYZFlzVDUtVFBXOXNObDB0ZGpmeVFlMEd6cmcySFZPN1ZYM0xocmF3QnBjNl9SejZ6VGt1S2FnaDFMbDVsUmluWHdYZUE4NDhndTNyUEMwOTRxMmF4ZU4tWEt4cDljU3pPR1F6WQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVWFSY1pfZlNVcTkyMEtjRktCQW96VE96MlpHZW5zMDFPX21JbTQ0MG9aVTNHaUpNUUtYR2pveTJxemhQemRmN2stdmIxaTdCZ0htN0JZc2wyY0NLTFNjSld1TXdBVXY0UWRBcFFMc3pCcFFiNXVtZkR1Q2RyUU5KMDVtNDNPUUowRFdBdnBsb0hOVTVMTXVVdVozUzkyWmpEd0ZzWkNmUTFUNVVkZUpJUk1GbFBVblhYWV9tblFWSk14U3dhWG5VMTFzcHp1YjRiX3cwY01RQm5TMXhUV3RFNnVwTzZOLWY5X3ltdjgtcG54VFpPdVRPS2lkZDBuR0ZEdDRNVlNsUmhCMFNmWlYtYzAtNnppZjhwRERxVWxkaGFVdHNPdWZGM1ZzaVRqbl8zbnROdURacFN3TFpObEJuU2Q5NU5yNmVqb3ZvN2FQVlB2aS1MUnfSAYsCQVVfeXFMUFRZbmlHeVNxOHI3RV9kbC1IWFVGaTZzbENoaXpudTk1dDl3cXd1NV94eWhYcml1U0cwTW5uc19Qam12MkVRODVLOU51SkxRRlY3YXBCU19XVnZnSjF2T0RQNmtENlFWU2RxbENsWG1FUUZ6X19lRW9EcXJtX1o5SE1rYWxWdkpHRkMwaTJXbzhtM0VKalkxenlhc3B3SmR1NXkwdTYzQ1hkWXNUNS1UUFc5c05sMHRkamZ5UWUwR3pyZzJIVk83VlgzTGhyYXdCcGM2X1J6NnpUa3VLYWdoMUxsNWxSaW5Yd1hlQTg0OGd1M3JQQzA5NHEyYXhlTi1YS3hwOWNTek9HUXpZ?oc=5",
       "source": "The Times of India",
       "published": "2026-11-29T10:35:00Z",
-      "category": "india"
-    },
-    {
-      "id": "9426c681eb6c",
-      "title": "India Rewrites Deepwater Oil Bid Rules as 18 Blocks Find No Takers",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1lxNUZFNEh2U3BqUHYwUXFjc0tNcFJWdy1IUDdsaERWYnZkQWk5NWJiMHc3amVGTHVDMjlUVnhmVFhaYWc0NmVvWk9oME1paFZabV9HOFZBbzA2ZW5NNW5lOUVYd0FCSm03OG1pZDBibld2UThaTU5ZRkFNSEJsbXoyVkdsOXNVbm5ISkdxRnZBOFJNVXBKU0s5MG1Oa2k1dUN0bDdn?oc=5",
-      "source": "Industry Odisha",
-      "published": "2026-11-29T10:31:38Z",
-      "category": "india"
-    },
-    {
-      "id": "652e07bc4a19",
-      "title": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZi1HMFhrc1BXVXk2clU0SFBZZTlPeVpnQkt4U3VkSHFXcjRFRFVFaHB0VmtkaEVraVplMnRhc1Y2TFdSUGZxb2RXVlFhSkxac0RZUllUcEVqSHhrbGNQcG1mMjY5YkFtN203N2UzZEhWSFJKRHBzMUQ0cFp6ZDBjU1lNSWhmalNaUnM4NmFRV1ViUFlTLWc5YWNOV2NWd3BwcGl5Ul9idW5ObWo0R0ZLYzlxM0lnTGZBSjl5akNWZm81eGd1TW9pXzN2WjJxVTFYM1QzTWtXVXFJZFVPYVFyX1pELXZndVYxVWQw0gHwAUFVX3lxTE9nS3dMWHBlMnl1eFNFNFZNOEVfUVZzY3l4WHJzSkFpOXlkQ04zZkE2Z2lIQjlxQ2NtcnVoRnFkam5xVnJlMTQwWkhXZXpmb1NDb1RVUGxOUF9CMGlMVU1NRmxoN2pOc0E5X1VCd0RndHZrR192cm4xN3EyR1dGZnQ3LXNJdVZzYW1DbHhnU3dMNjRDNUdSSk16RXpOOThTM3VIMVlwRlBrTlhPQUcxZHdCQ1EwN25scll1alBYR1E3N3hBanFjNXVJb1hWelVkM0VxejNrYjQ1ekc4UHFKdlNfRFU1MVJwMHFSU09pNE9QMw?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "published": "2026-11-29T10:30:00Z",
-      "category": "india"
-    },
-    {
-      "id": "d6228045c047",
-      "title": "Trading activity of foreign investors, oil, RBI policy key drivers for markets: Analysts",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdzZCVnVxdjNFdmlmZ3o5bE55akkyMkhubUVzbnN4UWMwRDUyNnhvZFJsS0NsRnp5d0pLbnRrdkN4RFpiZ2FTQzYxSjRWbUFGN2FGUXFuOGFRQnNsZWpqaEJySVgwcHZtb185YjY5SkVZa0FUb2VHZE9TSkR1WUIzRkZMVjZJMmpfdFh6WDdLeTdlaDl2LWo1eThIS28xS3lXSkFDakJrNzBqQmdVa29QVFNjX0doNmlvd3kyek9YV0ZaWGZkTDlmbzBMcDhzZFJvczRPZERJb040S25vc2o00gHkAUFVX3lxTE91NURjNkphelpTcW8xTWZpY05JRi16VkZKZDRCUE1MREJpNUdRSDdoR0lqT19NRnNCV1cyai1EN3Y1Q1loS3ZvdDBLS2JpZVVzbWRsVVJULWtZQVdrMG1sRGV2c2VJMnZDbFZja09XT2xDLXY0M0dfRnpqSXhqYmtneHJZR2hMTTNHMmxrZFQyVGhwQnVOdUpZTkZreHpZTXlEZWJtbWtaWGJ4V1QzZ2lNQ0lNWnBXOVlPWkhZN2lScGxEOE5FUGlEdzM1N0ZTOG5WOGhENGt1dHY3c29aN2ExajVHaQ?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "published": "2026-11-29T10:12:44Z",
-      "category": "india"
-    },
-    {
-      "id": "df347f70d7f0",
-      "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title, Beat CAG Delhi 7-6",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDZ6ZDhKeHQzWGVqOWwzdHUzMlhtNzJoNjdGcGNsRzFDeFpvRDc1NFJacXdHQ3NTUnVrM09fVm1rRmJXQlhOam1TOFdOQjNoc1ZTdUpmdk5BbUlqRW9EODRIUldZRm8zMWtnSXh6OWtfcHNfakpYdG16Q3VlalVrZDhWdjdpM0dTMTBaZFpvWjRTSk9TVVItNjRDQ2xDQVc5UGtRRXJEVDdVdHpDUU5RWk9GcnlDY1pHdk1paGpDdjZ1UQ?oc=5",
-      "source": "Punjab Newsline",
-      "published": "2026-11-29T10:06:38Z",
       "category": "india"
     },
     {
@@ -227,27 +235,11 @@
       "category": "global"
     },
     {
-      "id": "7b306d93c509",
-      "title": "Nominations Open: OPEC Award for the Best Energy Research Institute 2027",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmVWcjV1Z2R0OUZxQ0tlN182SkVEV3p4dk1FLVI3dUp2OGJYY2JwM1VBRnRlMHhGaWpqTFdaY195Q0pLU0M0S0EzNzRYWUhUZDJsVVcxVEpqeFFZa0ZQdGVMalZsdHotUmdBVUxDSzhKeHBUVGgxSnhYTHVBVklyX3RlSTlMNTBPalZZRUluLWtDLVZjUXFaZjd5NHF4eGQ1OW53UGhPaldITlBINnFNVU96d2zSAboBQVVfeXFMT0FZQnc0OFBqU3RVWFJ2QUZJZmZEMlpORE5QWUpONHhCM2Z6TUdMSzFvUzRiclNCOEJoUXEyeHpQRVJTX0xsUTZodmtkUlNVdlRzM1J6UEcxLU0ycG1EZkNfT3JaVXd6TmhOd2UyUF82M0FTeGFiMmJWZkZaVjNtUTJPSVd6Uzg2cy00R2R6OXNqVFFzUkJTVTlIRG1IZVhtSWlvNm10WGtESnFadFBFLUJ0ajBIaXN4b3Z3?oc=5",
-      "source": "fundsforNGOs",
-      "published": "2026-11-29T09:49:09Z",
-      "category": "global"
-    },
-    {
       "id": "8655cd09d5eb",
       "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9tRDJjNE9ZalhTcWZOaUQ1UEZrTUkwRXRsYTNnTEtNQmp4SkhhaVFPYTBqRG1GQTFiQU1UOEltcXJYSEMtdS1pakdFVkNTN2czRTlJLVpTYnItczNMSVd5VXJuVkZfUTduUDBBdDJlWjN0U1lfN3BWUUxJZFVfYnFubl84YjRoZ3ptSHRnUWtVLTZ3bTlzQ1B1Z3lIXzJ4ZHl5dmxmTjA0Wm5lSW1DMVRoNVE5bUZxZ3pVWGc0cm1sS0dJcUxEdXQ3cTdNQ2R6cXRIbdIB2gFBVV95cUxNMHNJdEQ1VXVISU5sUTkyUW1lZUNtZTFKa2hTZzRhNm9PNUdrRVdEcVh5QkpCd1dSaEk0TGs0QWllZUxuYWwtSDlTY3BQaU1sX01YTFREdjR5OHFfSi1zbk9oOXNNVUZoMFV2WXdGdjJDQ3pzYldhQTNNR2pwYnN6Zmc4M2pYaDAwY3RNaC0xbHk5cGgwR3gwd0VqYkFyeVV3bnB2Rl9YNHhwa2JrcWpCTjRSRUNlS0lUYnhRRFZuNVRwQjNDUGpaal8tOVY4bE82MDg5OGlPSVdrZw?oc=5",
       "source": "Business Standard",
       "published": "2026-11-29T09:22:53Z",
-      "category": "global"
-    },
-    {
-      "id": "4ca2e251af26",
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTnIyektRQ0FUeTFtWEsxYnkxa0RtcVhReEhRQzJLNmgxb2JKb3NVc3VzTzUtUV96QkxMSENoX0JRZDQwOWF1YzhFeDM5NVFpM0FHa3ZXbDI5R0docEZjVFNJQXpfQkFWanp3Tk96TlRGbjd4M1VvQWpMLVJsYk5JRXpZdll0dERVX3pRSEhGYUZuYm8tRE9hUzgyekpudTMxbXFNdk5VR1g2MTJoV2laNWtOZFY1ektBYXAzaC1QSURDdldVQzlLWXFvZFpHMjNFZ2NRc2VlYWE3Qmp4ZnJLQdIB4AFBVV95cUxOTnIyektRQ0FUeTFtWEsxYnkxa0RtcVhReEhRQzJLNmgxb2JKb3NVc3VzTzUtUV96QkxMSENoX0JRZDQwOWF1YzhFeDM5NVFpM0FHa3ZXbDI5R0docEZjVFNJQXpfQkFWanp3Tk96TlRGbjd4M1VvQWpMLVJsYk5JRXpZdll0dERVX3pRSEhGYUZuYm8tRE9hUzgyekpudTMxbXFNdk5VR1g2MTJoV2laNWtOZFY1ektBYXAzaC1QSURDdldVQzlLWXFvZFpHMjNFZ2NRc2VlYWE3Qmp4ZnJLQQ?oc=5",
-      "source": "ET EnergyWorld",
-      "published": "2026-11-29T09:05:11Z",
       "category": "india"
     },
     {
@@ -259,28 +251,12 @@
       "category": "india"
     },
     {
-      "id": "a57bdab27a59",
-      "title": "India's Russian Oil Imports Fall 40% From July Peak as Gulf Supplies Return",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2VjNzJhQU1uSVc4S05UazRpck15Y1JIc0FfWmNsV1VfNnRVcTV2Ni1hWVNJWHNZZlZfVzNfeVNrbFdzTGRGRnJNdURCcjF6alVzeHROS29PcnRNUjl1QnJOYWdheVh1VVpDQkhSWnVlZDNXcjZKSXRuaXB2dlROdENqNWpLVGhudUMzd1k1VGhSczRDaUtUMEV6VnByTjBpZ1BaZ3R1clRlNkhrdDA0SQ?oc=5",
-      "source": "Industry Odisha",
-      "published": "2026-11-29T08:58:59Z",
-      "category": "india"
-    },
-    {
       "id": "6139c7bb0306",
       "title": "Ima gas project – strengthening Nigeria’s LNG capacity",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVVCNXBNaDRFYzNnLTlwc2NQTFVXUzRZTXBubGRlMmNDUXlhblBGaFh2RFdGY1dJWHVRbDBvRTMwckhuZVZiNXFtRzdhdlZHNzBtRERGVGd0UXdYajNfTl9OYjNac3RMMlZjaUMzUDkzdUdnLXlRN250M0pFMDR3UngxaTlwZ1cwSE03NnNVT3BJcW9YbTU5b2UzZzhVdw?oc=5",
       "source": "Ocean Energy Resources",
       "published": "2026-11-29T08:51:34Z",
       "category": "global"
-    },
-    {
-      "id": "3966261b5e79",
-      "title": "New Delhi, Nov 29 (UNI) India's imports of Russ…",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmZURnowWFNvdUFVWDI2dUhqaHEwTk80Sjl2NjBNUm43WV9MWHJ5NUphcDNJR1ppLWJUMnFSWXlHVUJfZDZicDcxNlRQbGNGLTF6akMydWZRNXVsN1k5RFJNZXlUT1I2cnY4b0xHeW1ZaFd0QXFFQUFWd3ZtWjNTMlduUWlpVVdYMXUzdWY4VmZCOHNBUUU4bGdCZy1RTzByb1AxY1FPZXJZYkZ6bmZnVS1OTGZwOGJqWjU3eTdqaE83SGs?oc=5",
-      "source": "United News of India",
-      "published": "2026-11-29T08:02:16Z",
-      "category": "india"
     },
     {
       "id": "518f5bfa6b53",
@@ -315,35 +291,19 @@
       "category": "india"
     },
     {
+      "id": "df347f70d7f0",
+      "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title, Beat CAG Delhi 7-6",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV3NaOVEwRV80cWtjQl82MTZnU1Y1VUtXNG1EQmlySGJpTHZXWFZ4d3ZHdGVGNXJndER4R1NMdU1lbHVIY2s5YXJZZU1GUWFTZFNWdW12VXNNbnU5VXVEa2ZkQ3BEdGN3TG4xMklHSGMtRVA4a25RWnFyQWhRUDM3emxmeXdRQXExZU41c29rb2l4bDMybTFlQ1YtZGN3U2NfVWFla1FfYnN1dldmeFFnbmg4QjJYVFgzUWI0NGh0aDJpMmlDaXZB?oc=5",
+      "source": "Punjab Newsline",
+      "published": "2026-11-29T06:52:11Z",
+      "category": "india"
+    },
+    {
       "id": "2b9b96377d3c",
       "title": "India’s Russian oil imports fall as refiners turn to Middle Eastern suppliers",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVQzVktUSTBwdnNYOUMtUjc5VkZOVGFkWkNhMlI2YnktN0JMeTN6S2Y2bG4wVFZaMTlyMlFTS1EwMlNXLWhsVlZ4UWpfRVAwd1VaRS1qYVhRVVg5a3BtZGlOS1NNaFotcFE4NERuMkZIRjhhTWR0dTdpV3NibWs5MEFSeVU3ZW1ORHd2VEJ3dVBERGduLWdJLWFjeEdCRTRKR21HQ25zeW5CWU1Fcm5lU0lvbTJaX09SVlE3WjllQ0JiSUpvSjJtei1GdnI?oc=5",
       "source": "Onmanorama",
       "published": "2026-11-29T06:31:36Z",
-      "category": "india"
-    },
-    {
-      "id": "67228affcecc",
-      "title": "Middle Eastern crude overtakes Russian supplies to India for first time since Iran conflict",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXhtbzdHUUM4bzMtZVpjRGduT0VURFhtU2lLZTNOU0dNd0lRZDdHN0JlUjc0WGcxcmpSRWZZSms5MkNwdTU4M0Zvd3QtU0I2XzQ4eDRCUDBsZGJRTXBSOTlwZGVpUE1YYmgwLXZraG9rRHVCdi1EOXdrVEYtYVBmXzdlXzZvSHlzOVBqZm9YTGI3dDA4ZTdxU1hVMVUtZDZ0c3NQQlZPNTVoYXZObGhvQjRiSExFYmw2OUxjcy1md3UwNUFM0gHUAUFVX3lxTE1pSm1SSS1acWVOVHFjbzRCOEZFSUVadkJ3cFFUWVhySGk4WFJKWUY1Y0IwLVkxTGN0TnFJTlRBZnY3Z2ZzSWxhN2hIVUFBVFdHN0RTbzhnR3RfdUxSeVNQWVZTUEU3aFEycWZDa0RLOGJ2azU0N01WYnF2ZTVhNGhUdkYwR1p2c1F2TXpnMUsyMDVBSVpTTjh2SDJHNmhBSXBnNFMzTWh0YlpnMXZ4am1wbXktemFDTFR5YXhQUHJhLXlVRGZ6M3NKbE84X3hfNXNyVHRZ?oc=5",
-      "source": "Swarajya",
-      "published": "2026-11-29T06:29:04Z",
-      "category": "india"
-    },
-    {
-      "id": "e0c2bcb3e6eb",
-      "title": "BPCL approves Rs 1.27 lakh cr refinery in Andhra Pradesh | The Business Guardian - newspaper",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzlUMUgxRF9UUGhVWk45T0UzTWd6b3pINmd4ZjNtM2tIaUt2SXd2UFBHQTJPbGEyRmE0cDdqNU5TZjBVeWl3Ri1uZ0N3bEkya29iWmdmNHdUNU1QT2VqSk1SOWN6eFJZQkl3YktDX0RrdG9VSVpPQjUxSVRZX0RuOUJhaTktMENVVEM5QTJRQ29sN1hoRFUxdF9vNjNHYTVWTGdwMldIZXdTX0VJZGpPVlB1RC1lSVdWS2ZF?oc=5",
-      "source": "Magzter",
-      "published": "2026-11-29T06:24:24Z",
-      "category": "india"
-    },
-    {
-      "id": "249848bf7297",
-      "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeUhZVVlTcC1WeVhIMUlsQVlqSG9lRUNfUFhkaUY2RTEzcWN6VW8xcDRaM2U1VlE2NGJna1pEQVJIUXdScUFWYTRNQnl6VXYyczJEd25BQ2RCOTYwMHRoYTVwMndsNE1kSDRmaFkxcGVsN21QdzNNaWVIdjBrZnBNYklhWVh2NnFMSWR5NFhYT2JLR0ZuQ3VTX1VpQmVHS0kwSEdmb0lRTmJ5bHNKa2lVZkNjd3l6QVVnYkhiSTE2TEYzUHhfMlZ2SVJMTlBLVDh1QmVQOUp5ak9MaVRlcXc4dE1ZR3Z6MXE0VEJ4eXNOTzZ0alnSAfoBQVVfeXFMUDhqMjNiZ0p0SW5jdW9sLW90VzhGLWJtS3FMbHZ5cDktR2ZydmFDQ05vR0ZLQWllSmZQQ3F4eERENDlzb2RLTjlaa0xaOUtQVkRKaXUyaXZBX2VFWHVLSEEtWXBvTzFUa0NrMjFZcXJBT2pXU0FWaXk3NmVtMWhselZHUWZqcEM1d3B2VXdxdkZtUDFpbVV4SXFYcXdERUZuQnhwaG5TRkl0ZnczQm1hZl91Tmo0cWw3UGIwRzYyWXMySldkRVZDaUZJdHk0eEJzUDJsZHhFUGV3ZWRURlRSQkdVUTBxNS15aWVVcUNfMlRmRGpWWFUwc3ZOQQ?oc=5",
-      "source": "BusinessLine",
-      "published": "2026-11-29T06:05:00Z",
       "category": "india"
     },
     {
@@ -395,19 +355,19 @@
       "category": "india"
     },
     {
+      "id": "61bdee2e33bf",
+      "title": "PETRONAS and Tokyo Gas completes first Bio-LNG delivery from Malaysia to Japan",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTFGckdrcUt2a0lRNmVMM3otZTN2dVkzeEtKLWRLR3ZWNFR4dUZkbFdpX0NwcUdHa1YyZ21raXRjM1R3dFFTX2wwN0Q3b2tUWXBHNFVLTWVpMzlIay02UEY0OFNBMjRPLXNSOVlqQk9vUW5fTUFxVmw4enhSYjlsOFkzZjFocm9rcjVXaUc2NnVfU3hTbnRkWlExRVNvTUZOekJpUUIwUkdUWlR3dUk2bHBuRm9CZHFwckNhLXBDMGLSAccBQVVfeXFMTzk4OFRiNEF4UWJNN3dtYndJallNTHlEd05OREQzLWpWUEdnZmhFaVZ5REk5QjlJd05WUzk5RGZhSElDNExlZGNESkJ5MlN5VlR3WTdDeTBkdzZiOUxNSXFfdlNNMDQ0aUNrNTR0NmtYeURhU1VnRTY4bTFDbWxpb0gxeG9kczNkOVNvdWdoN0w3Q0Y5SEtsQ0tDMnk2VUpRTmxMck9GeGItWU44YzFxZkxBRFBkNU1RbzczWmRXaEtLZ0QwWHNzRQ?oc=5",
+      "source": "Indian Chemical News",
+      "published": "2026-11-29T03:46:04Z",
+      "category": "global"
+    },
+    {
       "id": "1388cc741eef",
       "title": "NSDF, SAI Partner with Indian Oil to Strengthen Boxing Ecosystem in India",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHNVB3S01QZEVOT2haVzdtZGVEN1NONG5Eclc3eVZXRXF6YU5oT1llLWw4QTBjWVV1ODdvMGFCbkRRSkM1cmdNTDY2NFJuRklmUTJFX19fTUQzT2xjYkgtc1Q5eTJIblp6V0ZfQTc5WE1pdFBxUHB5WkN3?oc=5",
       "source": "www.pib.gov.in",
       "published": "2026-11-29T03:27:20Z",
-      "category": "india"
-    },
-    {
-      "id": "fcf0d49e1129",
-      "title": "Surging oil prices could put brakes on rupee’s spectacular rally",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeW83QUF0ZzY0WHUyX2RMcGllUGt3UzV5bDVURDJnWW1fa3l4aHZBS0d6dEJ2NFdZXy1CRklpaFo4bmY0ZFFxbmRBQzQ4aXN0WEU0X0VLajB3bEdiRmRWT1ZlTHcwMTZ2b1Y2SEVUREZOOUxUU1dtT0FicWJMZDlyZWVwYXFqdjBaX3dYNy0zWDh1dUtPNk1NeWVHemZkZzc0d0lENGRZSFdIYXZMb0poVVIyaDgtUdIBuwFBVV95cUxPWnY0ZGhxTDBFaGNGU3ByaGZzS3dXWGtPNEJuQVFsZUpLM3EwbGY0SUVuc3RabkNldE1Sb0FQeGZ1YWxIWXhqRE1XalZjV2ZiNUFBYlcxdHNJVkQ2MXZmSDVHOVdRQlNOSUhzRHBycDh2bEtxNHlCRGpQZFhfZGp0TGFRN3Q1SFpFb1FOMXBhdUQ0LWp3UzdzeS1lTG9UMHhGajNEOHBvNVdhMDZIV1BzVW9LTFN0RllwNmZF?oc=5",
-      "source": "Telegraph India",
-      "published": "2026-11-29T02:31:02Z",
       "category": "india"
     },
     {
@@ -419,11 +379,11 @@
       "category": "india"
     },
     {
-      "id": "b83d65559e00",
-      "title": "ONGC appoints Bhaskar Chowdary Nettem as Key Managerial Personnel",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlEtcjItNklCNXdZcWlqekpRRHZlZWNJNzZCRHBBWnlPd3EtajVNRVhrVkpJOERfSmZmZXVETm1Ua29QUTA5V0tMaUVvbXpGWllmQkkwdTFkV2VFeUJ5MW1fc2J0bnhuOXBNTGlXYUJLbmdkT2U5NF9RQl8wQjUtQkZWZFFxcDlUS0ZKNXFoRVJsRmp2ejRNRjdWTTdqWnNndDloZHVtM1lPTFI5cmE0NVhyNnNDX1NGbzFF?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-11-28T21:41:11Z",
+      "id": "a45866f5d71b",
+      "title": "India expands crude oil sourcing network from 27 to 41 countries: Union Minister Hardeep Singh Puri",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGJiUF9CTl9sMjIxVnBKVHVGa1JPUG0yb0doNU5CQ3RQOE02OUtBN1pjNnNRb0dydUdKR0pOb1NrZXJwM09SdjNDcy1hMmFQMFdVMHlmWXNCNjlHQksxR2VxVEJPT0hpOWRfMzQtNTRoUE1yWUJ6MU1UQWYxOW5SeXRXUU0ybHFhTV9fejNEOHROcXJCcjhNcjdwSWxZNHRzVEprWF9OYWplVWlvUExiTm9VTkdKTEdPMTRyUVJTNm9iZw?oc=5",
+      "source": "News On AIR",
+      "published": "2026-11-29T01:25:33Z",
       "category": "india"
     },
     {
@@ -499,6 +459,14 @@
       "category": "india"
     },
     {
+      "id": "ec1221491114",
+      "title": "BPCL board approves ₹1.27 lakh crore refinery & petrochemical complex in Andhra Pradesh",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXRpcTYzX1ppcUVSWlhKNm5NSHFhODZCcldPNG82emtjLUFYYmw4TmNqd0FGVWkxWHZZclMxZnBMUVhtUmRINjROSFcyd1JXa1RqaE5yQmZNb3VmczI4RFhGanIxdkt4c0c2Uy1JTlFVWlU3eEZjN1lOU01fMjB4c2FLcTBOaHNIRlgta3BIbWd0Y1liMkxyZzItNnphb0gza2Q3bHpOcEcyUHNhalhqUTg3U1gwZ1FRaFhWUEppam1ZdWNpdF9fY09OR2lDc1d0TkxPSnRyT3k1cUVhdXlIVjdHZ0RfcUZZNV840gHwAUFVX3lxTE4wXzJ6TkJMRFMzOU9DUTVPR0EzTk9PaTlwSlBoWFdKUlp3YWdJaVhtTUlaVGEwQzBCY01QX0xBdGF1RGhlYXBfckNQbzFaLVJmZGg2UEg3R0NIa3Bqb19HMlpWUFAzYW1xSEk2MG8xV3hYZFdPZDJfRmdLaXJHZFNCRVNzeFlYM21PTWw4UHZMWEFUc1dvcnJ0eHBXSmVLZ3Q1cjRVd29CUi0xLWtYQWZiR0dlaFc0T0JiTEhLUDlsWlRRRzlEODA1dkFLMTl4Q0FfOFdNZFFRMHdFYVNtTjN0RGFKRk1FdTNGUnVhbU5ubQ?oc=5",
+      "source": "CNBC TV18",
+      "published": "2026-11-28T08:03:01Z",
+      "category": "india"
+    },
+    {
       "id": "33885355ee30",
       "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR29xX0NSRXBVcnY4X0h1OVAtYS0tMGhyUlVrNHd2MmJVME4zYU05b3VlUC00UEptZGM5elJCa29paVNXYVJ2NXVPZFd0a2ZNcl9DX3lPZHE4Y3ZiWmtvRHRKYlZjYUFSYWx5bXNSZV9xcFBGNmdvUXBuRV9tbkZDQ3RZbU9ZUGhwdGhtTFduaHRobHVwa2lYV1RVQ1VWT21vOHZ6bGc2TnpidGZZcUkwMkU2N2lKZVJmTXlHV2t0M0JFOTMxQnlvMnplb2VJYXJySW9yNFVjdUxRVlpLSC1tUTVUa1pFS2o1Y2FZ0gH4AUFVX3lxTE83dTRYV0gyMDhKcE1CYzJScVVTa2F4cXNmd21aQUZubS1OcHZkWHhLX3loSldiWGlPLVRfdUJWU3dfMVd6NlpvQTFuN1dGZENaMFhiX2dfdFRxRmJBNXNHbXJob2d5ZmRTdkF2MmdqSTdNMTcwODNkOVFUNklpR25wUk54YUNzT0Y2SXBrakxuNTZUM0Fka0dsN0NmOE52RzBZZFFRV1pBNVRBTmctTjZFTnNid1kyLTlLQWI1YmhUZi13MFlMV3BfQWtjMWdXbnRmc3YyUnhZeDdYMXljSER1X1pFbmlVTG1VNEE2eFZvUHBMY3BSZWdF?oc=5",
@@ -552,6 +520,30 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wdklFdjVkWllQRXhvR3NyZUNqdXJ5Z2t4eHo3Q05LaUprY2RFZlBDNmJURVI2Rnk3ODk3ajIyR1B3dWtKSjBzZ082X00yM0RNT0l2YmN0OWhtOWhRT1dQVmdtUndWaEYtaENnUGQtZ1A?oc=5",
       "source": "Upstox",
       "published": "2026-11-28T00:53:45Z",
+      "category": "india"
+    },
+    {
+      "id": "30a6c81c62b4",
+      "title": "Karnataka government serves show-cause notice to IOCL terminal in Bengaluru over ethanol measurement discrepancies",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcXhRSDR4VVNNRnp2LWt2STkzYkc2ZWVwSy1mWUN3VUVsQjNPQWJXSGZseVRXRUtaaXJYdWMxYjJUSmJucVdwY1VsM2M3Q1Bpd1dYNDloTFI4bUMzeUFZdnI3a3Qxd253MXFvVVpzdlczY2plMWl6NkROd3ljc1dvNTJIZVQ4QnZhZm5CeG1wcFNXajVoVF9CTC1NbG1XTE1NTkpMVFBBRFJoR3VvSjVSWW44cjlLQlhCeHV3LXpMY2JjZWM2TnQ0TzR1ZHZmQW92cXlheW9WczdoNS1BUWhWTURVVkVBVklJZnk1MTV1Y3NYT0JGb2YwNjJURjREdlVYSFJkaWtQTnlJSnpxMHlQUtIBlwJBVV95cUxPaUpITTF0bDhmeEl1TnRPajJEcXR1dXlRU281LWdtLW5yTVBlamJablRvdFpZcm1KbkFSSG5tQ0ZmMS1MbEZUOUw1cUw2TENCZGtqSDBNekhValhaLWd5SzdkcTBlQnBEVXFtWE5INHY0UTN3UE5Sb3lzS3o3TjdDV2VKNW5QMFNtQ3ZORzVmWWl0WjJENnhvWE9GQTdSMVZwdmRZSE9obUMxV3luS2xBUnZicHE4bkltZTBXRXRONkFQRWxSRzhWTnJ0ZVh6bnd5OXhha2V1QmVOVldOcGRsRGVTdnlNeTJOa2g5QXdNclhRajlsLWRTX1Y2c1pPR3VfTzVITlItVnc5cWpOQzZxU2o2UFVlWlU?oc=5",
+      "source": "The Hindu",
+      "published": "2026-11-27T16:04:02Z",
+      "category": "india"
+    },
+    {
+      "id": "ee1131bef5db",
+      "title": "List of Oil & Gas Stocks in India (2026)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81VFpQTnBGb1l4dTFnMTJSWHJGTXlBVmxFU0tQSzJHX3k2QzUwYXlQRUpZYmE5TXNsamd4QXFrOXlMVzBvYnk1Y0JCZkZoTnQyUlhsblRFR184SVU?oc=5",
+      "source": "INDmoney",
+      "published": "2026-11-27T10:31:17Z",
+      "category": "india"
+    },
+    {
+      "id": "b3a0a617f6da",
+      "title": "BPCL inaugurates new lube oil blending plant, base oil terminal in Maharashtra",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnk1anY4emJzNVdKc2dvTENMcVROYjZBQWZVRnNSMFZja1BSUEJVRUxUX0FjYkpqbGItbEtDSnJtT0ZKb3FoUHhjVENvZ1RYMnVDeUIzOC1pTU9mZWEyUzNTOTJuV1QtSnpURUxoRlFFaXpSbXkyNjV5Vmh1QjBQT01LdGN2MzhqdHRTMlFseTd4cXNVMVJDeE40SVNvTXh4RGM5TC1FN0xGYkY3S1JCTTdVQk1iTWROaWpmMnl1cVlGTV9GazF3bDRUMllaTzJOMGpfYjB6SWJxd2tkTUlvbzNn0gHnAUFVX3lxTE96OGVRQnU2TDh0eUg5UkhrN0xQLWV0VzdjN1dNMl9pWkp0b3l2NExES2xUdGFrNUtURXlZRVVaVFdqckNhc1k0RUZySHlWdC1tMkJwazRqWDJrS2x4SXhFLXNDNV9Fck1oSlEyQVktWE82ay1hTW5GajV2dUVhS2g4SEcyOEdBT2hQQW0tZ2NQdXNWLUhsVlJKclotbkRzVWdhcXRoR0Z2cnIwM0s3U1VXSGtrNXJLXzVFU2IyU3lvd3lYbjkwd01adi1QTlg5OEFlaUU4cUR1LWJPZkZiNFd2ZlE4aC1zQQ?oc=5",
+      "source": "ET EnergyWorld",
+      "published": "2026-11-27T10:06:59Z",
       "category": "india"
     },
     {
@@ -659,6 +651,14 @@
       "category": "safety"
     },
     {
+      "id": "05f7cebf58c8",
+      "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QVzdQRm5JX0FodFkxaENUYldLNk84a1hJcGo1MHkxNVdaQ0drcmxVZjllVzdXczl6LXFad1VVcmNmT3l1Q0pKU0FkaUJQMUFYT0l5dEx1Q01ZRUZJX1E?oc=5",
+      "source": "BBC",
+      "published": "2026-11-26T10:31:19Z",
+      "category": "safety"
+    },
+    {
       "id": "116a61b2643c",
       "title": "8 injured in oil refinery explosion in Bangkok",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5icjdDYnRRaGtuR0VoNEhpTGl5MVRhbHJDWGpWellhVUNSaHI5VWNGWUVoYldOUFlpMTJwR0piM3lzQWo2WXcwNGh4ZDdzYWxJT2lualpxdzM2ZnBicl91cFJQRzN6U2w2Y3h6cXdlTnVvcXl2aVh5eHN1Zlc?oc=5",
@@ -696,14 +696,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3VMR3k1dXhjbFI0c0l6ckw2Wl9PTURBOUhJdjBGb2JTZm1IbFVnX3B6SXVGVnFZVFF2YWx4YlZKS0wzRGFKeTVUdWROSDh2UWNyNU05RmRQX2VIam5HbDZIMmFVcTZ4dDl6V1ItUFlINmJUQ3hONmU5eXB1SUxiX1EyS0puejhCVGVmZFhnTXhxQkFFR3QybE93UkRFcnJ2alF6NGJB?oc=5",
       "source": "Anadolu Ajansı",
       "published": "2026-11-26T09:35:59Z",
-      "category": "safety"
-    },
-    {
-      "id": "e2c36e54b226",
-      "title": "Fire at Bangkok oil refinery triggers evacuation alert after explosion",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlpPWXRCUVNlYklGSFRaT2NkVTV5dmVBcll5blQzNDlkR0d0ZXBJNVJKaHAwcGN0cXpuWENrU0VNbWNwckZKQ21pYjJpNTVMQW8yRlFQWDlXUGFzUzl5Q1ZTU0xKZG9oZGJxZ3RrZ0ZHcE0xWXdiWkhaUVhEajNoRkNsR2dHX1lFeVd6SE12MTh5Y3FFZkppZHllc3Y5S2VWOU1zRW5TWFpna0poZThkRDA4XzBTemM?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "2026-11-26T09:35:20Z",
       "category": "safety"
     },
     {
@@ -809,6 +801,14 @@
       "source": "ThePrint",
       "published": "2026-11-02T08:00:00Z",
       "category": "ppac"
+    },
+    {
+      "id": "1635e7cb5577",
+      "title": "Assam: IIT Guwahati joins hands with Centre for High Technology for energy research",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1U1VGVRX2dLVnE1djJ5YUFjQTNrSTliX0hGQkFSNVlERzdsdG9yQWlxc1AzWUFfdWxfUXRfQTB4R3p4Uy1GRlM5NXRUQzdoRTFzY2ZBVFNsTWVLcVRjcFJZMXZxZUMtaTBxb3VuN0JHOFpvdmdDSHlVX0FEdU1fcXRhNTlwVjhiRm5CRDA5VkhsYlBUUjlCWnFUS0hpbmh0Z1BwZTZmbVh3V0RlbHlEb1BUYmLSAcoBQVVfeXFMTWpaNnVRMGp3WHhsWUU4LWExOW5nUWhCdEFjUnpfM0RMWkpNNGJHUXdnOFJoRmo5UGpBMUc0QV91QXFBV1k0cFBLNG5HYi02dklLMFVteURKeGNtQ043NXRqMmVqMGM4R0E0YktzT3dhejdZSVMtREtfYWlYSjRpNVIwUXBXZnBQRDNvVjVoZkdQY2JXcENvOHZuUXNDTThtOVpJQTRBQV9UMFlXLUJ6WXlxcWYyOVBfSEFPQjJIZ0FYUDNLRUdReEFPUQ?oc=5",
+      "source": "NE NOW",
+      "published": "2026-11-02T08:00:00Z",
+      "category": "cht"
     },
     {
       "id": "c8b52a91d384",
