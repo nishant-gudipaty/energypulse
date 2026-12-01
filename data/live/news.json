@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-11-30T23:28:43Z",
+  "checked_at": "2026-12-01T00:21:04Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,30 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "7727c311579e",
+      "title": "Argentina LNG offshore project reaches FID",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0RoY1FRMWY2b0RMQVNidm1TYlUyNFZPLUtVNjV5aTE3T2oxdVVZUkpaNnA5MU5rcE1GSWVUbldjalhjSF9mVVFvMUNFdzhpeUFVYndwSW5GdE8wVUpQY2JkUEhJclJINUFSZWczZ3lScVctMjhCNUN1ay1rZnU1RDNLSW1RU2ZwV2M0N2dsYV9XLVV3bndkWC11S3pzUE5BWGxBZ1otODluMnU5WDlhSWFwVUo1QkE?oc=5",
+      "source": "Offshore Magazine",
+      "published": "2026-12-01T00:02:03Z",
+      "category": "global"
+    },
+    {
+      "id": "9328b68811b2",
+      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-30T23:06:40Z",
+      "category": "global"
+    },
+    {
+      "id": "d76d646b0d5e",
+      "title": "Argentina’s state energy company to build $24 billion LNG project",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1VkdzdyX18xbUxPZFRDbF90VklVUS0tckdoZGQyRjNGUHRlMVJPcUtYZTIwRjJIN1ZIYURFYnZUUnUtS0E0THJZOVZzdlpEQzk0LXNQM3BuYnJtTHFlaVo3YW4zQXVzdnF4YWJQRXFqNkpaelZEZ19TWkhaR0RnZnRfcVJYZkhQQ2FkckhGczk?oc=5",
+      "source": "Mining.com",
+      "published": "2026-11-30T22:47:35Z",
+      "category": "global"
+    },
     {
       "id": "49084e648585",
       "title": "Opec-Plus Defers Baseline Decision as Iraq Pushes for Higher Quota",
@@ -33,14 +57,6 @@
       "source": "EnergyNow.com",
       "published": "2026-11-30T20:36:00Z",
       "category": "safety"
-    },
-    {
-      "id": "82d19504bb65",
-      "title": "Recovery in Middle East Energy Exports Knocks Crude Oil Prices Lower",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa25xYTUxQlVuTzlHVlhxdks0Sm95bTU5ZlotQ2RuMnN3bzdEMEltMElEb2ZrYzNON0FLdVlsM2xUM0k1SG9xYjN0bXNNSWw1WGVWU29VYkhlakNFbzV0bDBNUVJyT2VPVWV4dXgzNjlVSTFDN2NVaVFQbDlfQzF3VTEwUW9OODgtOWY0X2ZWdmdyN05WT01Jc3RYdENjZlZFc24xX0xGZkF0MExQUlhMY2J3?oc=5",
-      "source": "Barchart.com",
-      "published": "2026-11-30T20:14:20Z",
-      "category": "global"
     },
     {
       "id": "1a3bb4226270",
@@ -123,14 +139,6 @@
       "category": "global"
     },
     {
-      "id": "9328b68811b2",
-      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-30T17:30:18Z",
-      "category": "global"
-    },
-    {
       "id": "bdf164dbc99e",
       "title": "PETRONAS-Tokyo Gas Bio-LNG milestone highlights opportunities for India’s green chemicals industries",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNHVXcFoxRWVhZ1F1UDNiLVNkWE9kYkVuZ1p1SEN0R0xMVllIV3laeTJaSWFjdHNmeUhLNlplX3ZaUVhFU0dKMGxfVnIxblNYcDVxZ2NVMnlHQmJMTEdnemgtYi1EbnBQYWowV2EwNUVEcF81TjJ0STVVOWY0MXh3Q3B6YmhORm9XMVVkcmZuLXJLdEFKYXI1U0ZfVW5ZM0VQNVB5NlMzUlQxNHNsLW9aTlFnMUNzY2VmMFNlOHZ1eWJaNWpQTDNqckZaOW5DbG9Bc2g4Vk1ZT3Y0SVJ5ZGpWUmRaVnU5aGsyMnhQSTdSQXk3cFh6OWVGNmJ1RGVTYzlTbkVtNGlFcV9GSl9WS3fSAZMCQVVfeXFMT1ZtbkdoYkJ4WWJUb2NBdG9ScFI2YXR0X1Ruc1c2MEl1N0xSRXpOeFRoMGJMYWpHZEZld2R6SVk2QkhxOFZJU3M5MUpUaGFudXA1UWplUHotVm04eUhHOGpnd1lQN1czemJwREYtZl9QVG14d0NKQzQ3czR2TnRwTDA2azhxTGd1eW9tekg1NmhpTEM1a01rbXJJTjJwV3hPSzZHRkREYXRQdU9EXzJsSV9OX2NUSE4tX3NLOWFwNmFUYllmeVh6TVBXMHR4aDBsOVZuMjY0SkdBajZ2WW91YzJjS1djYUhQVE5FR3E2Zi1Gb0h4TkdkTV8tVHdOd3dhdGdRTy1PNWVDVEZ4bUlUZEZLaEU?oc=5",
@@ -161,14 +169,6 @@
       "source": "PSU Watch",
       "published": "2026-11-30T16:45:21Z",
       "category": "india"
-    },
-    {
-      "id": "f3356cd799ba",
-      "title": "Saudi energy minister insists OPEC not breaking up",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXp2MkE1R0hhYXZvdVR4UVFxQUZhd3l3VzU2VGRMNlN6ZkcwRVFTNHVxQmdpRVVObHNoekNzbFVGX091MXB4aE44OW5sLWhqTm16bWMya1ZiT3NXVktaYldOcThpTW8tckRhYWlhWnBqdEoyMTZ1X3VVcnZ4X0V1QlRIWUtPYUV5anBNRnhfUno4Y0FCWEF1WA?oc=5",
-      "source": "CNBC",
-      "published": "2026-11-30T16:29:10Z",
-      "category": "global"
     },
     {
       "id": "0ad204c682a6",
@@ -467,6 +467,14 @@
       "category": "global"
     },
     {
+      "id": "72dc94bee30f",
+      "title": "Soybeans Price India, 30 Nov 2026: EUR 0.85/kg FOB",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjAyNzRCLXJDNHQwU2hWRDBrbUJ3R3VGWjlmQlVNMHMxVzlwRFRyc3VGR0ZFX3EzbnNuM1VXQjZUUkZHbkVYMTNQc3g0UXdKRGczcHJ0QmJTZ0ItZkJuSUpiVkpyNXRQa2VUdzRISFJELWI5a1RwZXBjWnpEMEFUWTNPX0ZtejVLWkZOMA?oc=5",
+      "source": "CMB News",
+      "published": "2026-11-30T07:41:26Z",
+      "category": "india"
+    },
+    {
       "id": "25951bf4334b",
       "title": "BPCL Approves Rs. 1.27 Lakh Crore Refinery, Petrochemical Mega Project in Andhra Pradesh",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGx0dHRpcVdWZVR6R2R0TEJjaUl1RnBNT1hNc3JJSXdaWkJCSm43NFN0Nk9LVl9rSVRTd3hpU2xsMlM4Z2FuYUZFckRYZmJXVHdIUmVJMExlSjljTWhhcnZoYVpZWGwtQUdYeUQwZXQ3eUFvNW5wMGg3OFgyM0pUVjJHeUUtX0ptV1JTcS0wQm5FYkJQVVJmVEFSUUNWVDBKTVZJaXU1cWY0Z0lVNXVYOFBjWHRnSjlkbUdJ?oc=5",
@@ -523,11 +531,11 @@
       "category": "india"
     },
     {
-      "id": "c383429149cb",
-      "title": "India exempts oil companies from revenue sharing for five years to boost exploration in deepwater fields",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOajM2ejBCYXRhOXU2QzdvNGo1U25iUjhfSi1va2lrTFVqcDRSeTY1dGN5WHZXMUxmb0hJU2lkWVJ0VzZuVkw2aGUtaTNfM2FPRDVyUGpKamlJeXBDTjJfR1Z0MURpLXl2UV9EYzhmSEpSQWJheFlJVzdlcWEzcGxjVVBUMGYydnRlRGc2eDZ6WjdUUW9TRzZiMmFENl85SE42RkhHTzhOUlpiLW5FTlVZRk03Q1A1em42dkRnSXhTWkM2Rm5SNFpTZlczOVFLWG84T3I4Y3NHTDV6ZXpFNEU5SFViYXFpQ21CZEhack54ODBzS1ZyTUVtc2JRdktHV05ZZ1Zyd2xR0gGLAkFVX3lxTFBPX0cwb0NHZFZ6ZlAzYWVvUWJpV2ZPd05PTFhvVC12eGQzNHVMSnFsLVVLRG9VeHBJTjEzZlM1cHRjUDZ3WlQ2TGtYbmhxclFOcXE1NWk2UnJlVFdxU1dQamM1RjVlQ3VzRmU4OEJyMHh4RnM2ckZHQ01vd21WSUE4ck9Cc1BOVGlZVVdsSjdMcU40clpNa3d2OG5pUW5YTlJmRUVPNEc1dXB2MFJVbEFxWlc5cXVmSVpocDFZMU9xRlJSMXo1ZUVKT0gtNS1LR0NCWTZsS0lpM2Z0dlh1RDMtM2YxSnEzNnZWcTJYaTlWUEpjWnlpa2dRUEkxVEtzMm0zd1FEd2w0aW1pOA?oc=5",
-      "source": "ET EnergyWorld",
-      "published": "2026-11-30T02:44:18Z",
+      "id": "74a9bce03b9d",
+      "title": "Indian Oil Corporation Limited (IOC.NS) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96NGNHRU9YQXRlcnQtWGh6OUVrWlNySUx3Y3FIeGRzWDE5Z281Qm5tQi1sZHFUVUJMWmE5NmR4N0M4NkN2ZmU0SW12eXR6bFVnQ3hrNg?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published": "2026-11-29T22:24:43Z",
       "category": "india"
     },
     {
@@ -553,14 +561,6 @@
       "source": "Головне в Україні",
       "published": "2026-11-29T07:43:00Z",
       "category": "safety"
-    },
-    {
-      "id": "74a9bce03b9d",
-      "title": "Indian Oil Corporation Limited (IOC.NS) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96NGNHRU9YQXRlcnQtWGh6OUVrWlNySUx3Y3FIeGRzWDE5Z281Qm5tQi1sZHFUVUJMWmE5NmR4N0M4NkN2ZmU0SW12eXR6bFVnQ3hrNg?oc=5",
-      "source": "Yahoo Finance Singapore",
-      "published": "2026-11-28T19:50:29Z",
-      "category": "india"
     },
     {
       "id": "f129dfe72a9c",
@@ -713,14 +713,6 @@
       "source": "Nation Thailand",
       "published": "2026-11-26T08:26:00Z",
       "category": "safety"
-    },
-    {
-      "id": "565c0a2ed004",
-      "title": "India's oil, gas import bill jumps to $16 billion in October",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVNyY0d4U1NwTFBkRTROUF8tT19oOTRGVk5VY2p3R2lWNTc1d3E0WUUtTnBQZU1RUzhMUVhvU0o0UFctY0I2NWYtMnJXdk9VUDFlQ2dGbGFmek13SjI1UXZwdk4?oc=5",
-      "source": "Daijiworld",
-      "published": "2026-11-22T10:42:22Z",
-      "category": "ppac"
     },
     {
       "id": "5a877bf9db4c",
