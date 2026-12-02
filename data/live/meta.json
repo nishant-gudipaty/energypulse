@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-02T08:06:05Z",
-  "generated_at_ist": "02 Dec 2026, 01:36 PM IST",
+  "generated_at": "2026-12-02T09:25:25Z",
+  "generated_at_ist": "02 Dec 2026, 02:56 PM IST",
   "sources": {
     "basket": {
       "status": "stale",
@@ -13,7 +13,7 @@
     },
     "news": {
       "status": "partial",
-      "error": "safety: HTTP Error 429: Too Many Requests; ppac official: IncompleteRead(261535 bytes read, 1304980 more expected)"
+      "error": "ppac official: The read operation timed out"
     }
   }
 }
