@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-04T19:15:08Z",
+  "checked_at": "2026-12-04T19:54:04Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,14 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "3d75eea6c597",
+      "title": "Will LNG Supply Be Able to Meet Demand in 2027?",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2R3NW1iejN2T2x5OW9OQkdnTkJBYURWOTJhLUlHOUFlU1JvcVlkSUlVY2ZJLUpaZTV5YXhCS2FySDk1RDBxT0g0Z0pHak5wSzJqbFVwNEh0VWx3WU1hbHFZdjg5RnMyZHA1TG1ya0hyQUVocXFFUlBQbkZ5dmx3NmdtUHBrc2JhUWJ6Q0RBNnNsV3pkY19V?oc=5",
+      "source": "AAPG",
+      "published": "2026-12-04T19:18:08Z",
+      "category": "global"
+    },
     {
       "id": "f7fef0da2444",
       "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Close Positions Ahead Of The Weekend",
@@ -35,11 +43,19 @@
       "category": "global"
     },
     {
-      "id": "a186d94f4a91",
-      "title": "Dangote seeks 700,000-bpd North African refinery",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnJoa2hHOGdLX2pxNFp1OXRJcmRLd3RabFBlMGhVLXEtNUFsZkdXT29rbExZb25SdHUxRkVZaHROTzlQdFVNbkJYQTNhR25DUHliUF9ELVhETHNXaE9LQlVWTG1fOHdpcjRNU2dTT1ZVa21hM3F5OW9DSTJuQVlReFdLdHJKVUo1LURoV25YR1lUQ0ZFWlE?oc=5",
+      "id": "352535bbcf4b",
+      "title": "Dangote plans 700,000-bpd North African refinery",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGVtTm5RazFrUFZoSGlYSmJhNEU3R1J1TTJLYWFraDFyRUl2OERac005dWFoNVgyTDV6MjBxYnlfaG81bnJlcUNpZjNWSm1aeHJxTlY5OWxjVlVQbElzSlluVVo5M0hpV0R4aDFYOWVvSVg5T3dqRGlTWVd3NDVyWDhnYUdVN1pfT2JjbHlNa2dZczZUS2c?oc=5",
       "source": "Quantum Commodity Intelligence",
-      "published": "2026-12-04T18:41:56Z",
+      "published": "2026-12-04T18:41:53Z",
+      "category": "global"
+    },
+    {
+      "id": "c68597a32beb",
+      "title": "Brent Rooker's $60 million contract extension in 2026: How the Athletics slugger transformed his MLB care",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQUlZ6Ynl3NWFxMmEzWkRDUGdUX1J6Yk5kUU4xeTF4SHhZQmp0azZVMU1mWnNMZGRaYmhkQlJ5MGtzLVVybGJGb2FqeGU5b2dMajFScDA2VGE3b3RBSDNrV25zakxuQWJZU3hPX0xCQlJSb19RWWhlTG5jRzRScFBNTUJFSHA0X2NUZnRleWdBODFod1k0T1J0dWw1RmpnTG9MaDVpQ1FqaWl2NW1yUnMtanJsakVsaUNzT0FjUWxRalhKMENva3BqcHZWUnp6d1JMVmFubEJyTG05WktMOWQ2Nmg3RVFpMEQ5c1J1R25YZV9iLVZhVW1BMW1ySEdrRzBsOTk1WTdKMHJZVDBvVmxhWFhPSmhpV3pTcFc4NXdQSnE2b1FKOGRfU3ZlalRkcHBqbkNWRGltMENPeTBUR25JQlR4Y2NQR1lhRTViQm5CNDE3UWQtTFg2RWNHU3kwSHRselHSAecCQVVfeXFMUFhOUkZteWViOFFWZnRHVHlxdG9LNk5sZDRwMHotQXVYUlVtX1o5MERIdE5JS1NGRGt0ZnJSRjA2YWY4NmYxbW1qSGdDcjdhQWZvUzFHT05sR1ZwVWNQeTB2UFFnS0NSRHpBakhIUmRFQzBfS2FWbmxGRkdVOF90akhzSXRmV0hrZlNyRDZDTlBYYjVwb1JaLURLeEtyck14Ulc3Ql82WGlQbHlUVzJ5cVJ5Z2dMWkptRHk1YnA1eFNwNEpnbzNhekU5QUR6Q1BqR0xGTllKSEt4bWtkaUdEVnU4YTB1R0pQVWFVaUsybVhmaURPek1fdEZVMWg2V1k0aUI1WFJxbXVUR0h1c0ItcUpUVVpOREtnZHozZG11cnVpR1NmXzk1el92eEJneExuVDV0MmljMVMzUG5OYkoySGNBWEoxS0JMVThaNTZNVVBNYkZ5SVFyNnVkMjJ0Q2R3dS11bEhxMEU?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-04T18:30:00Z",
       "category": "global"
     },
     {
@@ -89,6 +105,14 @@
       "source": "ChemAnalyst",
       "published": "2026-12-04T17:08:45Z",
       "category": "safety"
+    },
+    {
+      "id": "2c97fcbcb849",
+      "title": "Venture Global Benefits From Strong LNG Contracting and Expansion",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGJuSDJJQkZMR080dUdydnNONy1CdzZRRm0wdC1zeXN1UWVKS1ZiNTNoenRsX2JOa2Z2RlU0RkE2dS1NMk54WDdBSmphVFdMNnN1Q29NaURSZDV5QVBpbVpnVHZfcUlKUjdDOXhHVkl4akUwR2dSOG1mT0xZVmI5RVpHaEVLdXRHY1Fzd1B6dXBFalV4UTlROUlKQUNwNTd2c1VuSk4wbmZFMnYxeUp5bm5ETmNXSm5ZcHNybUtB?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-04T16:59:00Z",
+      "category": "global"
     },
     {
       "id": "daa03aa4af56",
@@ -187,14 +211,6 @@
       "category": "global"
     },
     {
-      "id": "dd6ee0cd9591",
-      "title": "What could an oil market without OPEC mean?",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVIxUWFQME1La09JWXZyYlc3d3MxOHlITFhhaG52Z1hFdmIwVXFLMHpHWV9vSmhWVGoxeV9MYzVGT21iY194a2pwQVFxMzRyVHVBa3BiTlRBajN3RU5BTEs1c0VFekI0ZjRzdlJGREtXeENJSmExeGxLM1Fyb0NWV2RPRGJlNTV4cDBXdU1MQ01rSE3SAZgBQVVfeXFMTkVlN21aSjZ6aXQ5ZWg3WnZudzExMHhKT1ZIZ2RwSjQtcDVpZE9aRlE2OTFmV3ZNYVdBaFo5ZHV0VEZlZENFLUw3UnEzWDNxeXpQVjNveEZzcll5ZHNPMk8yNVFTSHl0NjA4NGMzZEVIVG54NUlVM3RhdEJqX25VTEVoZG1GUVktVmprNVRfN2NqYmJadVdobjk?oc=5",
-      "source": "Al Arabiya English",
-      "published": "2026-12-04T12:53:00Z",
-      "category": "global"
-    },
-    {
       "id": "cab318f4ff9d",
       "title": "India Scraps Refinery Green Hydrogen Mandate",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0U0VjBEUGZzZExxbnFPQ3J5TlpGQkZjeFkyVENnb19WZ3FxSVQxdWV4dkdRVGI5bHlrSVZ2ODcyR1FSdHQ5WXFtZ0dvV1JvTHZ2MnM4MExzLTlOVjhsMS1kZVdSN3J0d1V3NWRhaXRrVno2Xy1VU1JBME9RSW9od1FZd3NZRGdLRmU0UVNHY1dXeWFabWxhaw?oc=5",
@@ -216,14 +232,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjhlN0JlWUtfWms3bGQ3c1VzdjZOZ09KUzNhbmllb3ZNMG5wa28wOWotVmVLR05vemJVUUJSdmpnQVFnWmZBSXdtcS1Zcm9BbUpVRlRqQmY4VGpRZHBkUE5OdjhvOV92dDNXT1VydTNhUjVGSGRzNWRYNzYwc21vVWFDVGZJSWcxZTltV1BlWGFwXzZvRENaMFcxa0NMbDRET0dkZ3l0VHRqRG8xdHhLam9WcmZSMHNTZmR4ZEtR?oc=5",
       "source": "Construction World",
       "published": "2026-12-04T12:07:50Z",
-      "category": "india"
-    },
-    {
-      "id": "a00a3376446f",
-      "title": "BPCL's Ramayapatnam project to diversify India's refining capacity, address supply gap",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlhfSnhYczFnRERsaUdsdFlqWHpGX0g1NTRHN1dTOFRreHgxUlJIRGwxZFFWYUtuTlNUbGNvYnZkRnloZHFCRXJUN1l2QzdPMk0yVDlXbXBBV0pXaFM1TTJhczlQU3UtcmVXeWpCV3FZa0F3SGxhM2x2d3pZMXFOOTFWcGtMMzlSME5EY3lmV3EtOHU4YWlSNER5RDNmc3Rfc1JDVVlFM3F2cEFKMDk2LWZJQk9UMzZOQ2w3MFMxN0tCRkpzSFloUEliTkJoczA?oc=5",
-      "source": "Investment Guru India",
-      "published": "2026-12-04T12:05:50Z",
       "category": "india"
     },
     {
@@ -285,7 +293,7 @@
     {
       "id": "923e56107455",
       "title": "Brent declines as rising US stocks ease supply concerns",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZrY1lYOU5ZQzAzTE5aSjJ6X0RHcjF0X2kwMXBOOGF1WWdYOGdMZ013UGp2RkhKZ2hEdGozMENjb3M3aVBWd0lWa2FFTEQ3bkNPMEtENzEwOE9yVlQzdE5NdWc5NHlnZXhqY3luakhNVllXUFVFbmc3TmxvVXV0ZkE3T2tueXhlNE9jbmxhQVliekRCSUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY1NRZFF4Z3pOcjFJSXUwWmFaVUxwaGJlOVlaMWJnT2hFNDJjQ2VZN3NDM1phdU9CWGtsYWI0QWpRd1hDaVAzNmsyWVZsTkI0bzBoODNvcWR1cjRJdVN3WE40dFpEenlhU0xNMnF2eUQzaVJRRnBsQUlMVGVOYl9CallFbW5LTmI2cy1EQTRYQ0Y?oc=5",
       "source": "https://www.engine.online/",
       "published": "2026-12-04T10:31:07Z",
       "category": "global"
@@ -403,14 +411,6 @@
       "category": "safety"
     },
     {
-      "id": "83cb9e73778e",
-      "title": "E20 petrol meets prescribed quality standards, 893 samples across 27 states and UTs compliant: Ministry",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlBlWXpsbzNybTBvbkU2dTEyY29MZ0VZSDYxU1A0VHNIRjE5UlZ5UlV2M016eGlad0RsQ1p0cnNXV240RTg0SkNNV19JUUhOS2M2UVRVZEN2LVc0Q1ZhVkQ2LUNYOWFTYlhEaGJUcFlLQXBDUzZHTXFtc1RHcmZoT0lHckdlWWV1MEVjS0IzaE5URTRURktQb2cwNEZhT2p2ZkJualNQbF9wR0dNNXlGOWlfSFZPVmZzaW5PQ3ltQ1FDdFNYa3c?oc=5",
-      "source": "DD News",
-      "published": "2026-12-04T08:35:36Z",
-      "category": "india"
-    },
-    {
       "id": "9e06ab5cc855",
       "title": "ONGC moves toward an AI-driven digital era with CIPL",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdV9OSExNQUdXNjA5QXFNaG5oMDVjMjBJMURVSDZGUmhGTmNxZV9CeTMxdV93VWR5WnBqR3hyUTFidmxvdjRQRXctS29ic1AwaTdBT182NnJHLXNKZWl3cnlqMVREdnpBdzgtWjh2R2stT3lwNHFoYmIzMHpHVG9xaHlCbTU?oc=5",
@@ -425,14 +425,6 @@
       "source": "The Times of India",
       "published": "2026-12-04T08:03:00Z",
       "category": "safety"
-    },
-    {
-      "id": "0e94b40c4ae8",
-      "title": "OPEC power to control oil markets weakens as 2027 surplus looms: Analyst",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGt4OWZ5dGpnYmNoRXJQeU85TVNkRm9CMTNQVDlnRWs5WFJzc1VYLW9YNENQN0NydUtIckVkcGFLWExOZW1RNDhFS0dWbjVzNnE4UkdmSlFYa2FleUZzbDhvRmhsY2lmdWtXUU56TE9Pb0U5WVBRMWZUOHM1cEkzVW43YTA3WUZHazdiZGNpRl9ZaENQZUx4dXNIVEtPZDB6dy1yblNTd2E1WERXR1ZBMS14QnBsTTBuWm9aVFJXTUxxVzFPVnIzZXB5bERzRTRaT2hnTtIB2gFBVV95cUxQNGRXa2Izb1g4azZjUWtQdzJDTVRfOUlOcjVKRU9sNnFvRVpqVEhSM1pQeU9QSkNid2ljSnVYRW9wUnRkMjdwRkgwbEF1dHpaVE1HT0V1MmdJSVdXcy1XeWtDMDM1amRNcVNKR29DYVVVSjRzQlRVc2FHbktQSWVpdmJ4cU1QUmhsWUVTSUlBNnlDSmdjSTlONEdnRzBpSUFDOXJNYXRmMER4UkdTSnN3VmRHWHE5dW9nSXRsMzRmQkVNTzRHYlpqSjBDNzJiYkswbF9pcnk5bzU3dw?oc=5",
-      "source": "Business Standard",
-      "published": "2026-12-04T08:01:29Z",
-      "category": "global"
     },
     {
       "id": "2eedac1aab7d",
@@ -515,14 +507,6 @@
       "category": "safety"
     },
     {
-      "id": "6397e501d45d",
-      "title": "Indian Oil FY26 net profit rises to 368B rupees",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc3QxWmRlRlgyNWZvLVhobk15X1NjNzl3TXFNR3VFUEZ1TVBDM2RyMXdOZ0dBeXBFUndVbTE2WTFBM281VTJOaTd1blNza1pES0J0TXIxM1FENFlPMEhrUVRqb1lyWjczZmFwWnVtVVU3TVFSQjBnUTJJN29qbWF4Yk1ySExBVkE4ck1OMDZjYnRXMnNvRXlHRWNPWTNTQUZuZDZlZExSV2c0bzl5NndtZnUtcFNxN1ZRaUJXMjNjSHcxVnhQQTVsenZjbDNCSFcwLWJWb1NkRkhUcVk?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-12-03T17:28:58Z",
-      "category": "india"
-    },
-    {
       "id": "b972f7a4a62c",
       "title": "BPCL Share Price",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wdklFdjVkWllQRXhvR3NyZUNqdXJ5Z2t4eHo3Q05LaUprY2RFZlBDNmJURVI2Rnk3ODk3ajIyR1B3dWtKSjBzZ082X00yM0RNT0l2YmN0OWhtOWhRT1dQVmdtUndWaEYtaENnUGQtZ1A?oc=5",
@@ -544,14 +528,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aUmVTWEJaSExSa3JIamZFdTJSWE1WWWQ5eHp3QzZjdUdHbi1PQU1GOWhkOTlheXJxcUVaY1JnbEl5aTZORWQ1bWFJRnV2emdrSGxnbEd1enpCOFg2QTduaUt2N3htbGxzWGc?oc=5",
       "source": "Yahoo Finance UK",
       "published": "2026-12-03T15:08:52Z",
-      "category": "india"
-    },
-    {
-      "id": "35b5be39a0aa",
-      "title": "BPCL opens Aramco stake talks for Andhra refinery project",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkt6TTZZR1hIOXF6SGVEX1I5eGZvclM3aXRGNE9vODFVNGRCcS1NM0xzVnF4RHhKdENselRYWlBINC02X1ZBWjNWVE5NaGFNNGZ2SUtqZ0tUZ3dxV09nbVk3U3BHRVNyQWk0U09PV0UyNklyLTlLdG9jazBjcTJKSnp5ZW5rUGpOcGV0eVhkeG83R1NnZXo0U0JoNWU3WTJOQnZGUklISWNBUFpxcFU4Ui1veTNJZGZqN0NkQjZrVkNyNEs4SHVpblZDcy1USkHSAdQBQVVfeXFMT1dwRzRiQ0F5ZVNHTnprUEExek1qdUZyMlJHWE1uelZncWJJWG1GLUlDOHp3N1J1MXFnZE50SllaRUk5bGp5X0JoQU14azdfMUlFRjJISmVudkNLeUhLdkRNc3BUZ3JRNV9sd1NlaTF6QVJlYTR4LWNMVkh4OElHeVNaSFQ3eE5aX3BMQmtfeVdKd005NnYxRGRrN1N3Ni1ZOTJmaVpnQzlWSV9aVmkwZUtwLWJqTG5rM1pJOGxEZGlmZ0tMdk04Z0d2OXpjNERfQzg3NGs?oc=5",
-      "source": "ET Chemicals",
-      "published": "2026-12-03T15:00:00Z",
       "category": "india"
     },
     {
@@ -683,6 +659,22 @@
       "category": "ppac"
     },
     {
+      "id": "35b5be39a0aa",
+      "title": "BPCL opens Aramco stake talks for Andhra refinery project",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkt6TTZZR1hIOXF6SGVEX1I5eGZvclM3aXRGNE9vODFVNGRCcS1NM0xzVnF4RHhKdENselRYWlBINC02X1ZBWjNWVE5NaGFNNGZ2SUtqZ0tUZ3dxV09nbVk3U3BHRVNyQWk0U09PV0UyNklyLTlLdG9jazBjcTJKSnp5ZW5rUGpOcGV0eVhkeG83R1NnZXo0U0JoNWU3WTJOQnZGUklISWNBUFpxcFU4Ui1veTNJZGZqN0NkQjZrVkNyNEs4SHVpblZDcy1USkHSAdQBQVVfeXFMT1dwRzRiQ0F5ZVNHTnprUEExek1qdUZyMlJHWE1uelZncWJJWG1GLUlDOHp3N1J1MXFnZE50SllaRUk5bGp5X0JoQU14azdfMUlFRjJISmVudkNLeUhLdkRNc3BUZ3JRNV9sd1NlaTF6QVJlYTR4LWNMVkh4OElHeVNaSFQ3eE5aX3BMQmtfeVdKd005NnYxRGRrN1N3Ni1ZOTJmaVpnQzlWSV9aVmkwZUtwLWJqTG5rM1pJOGxEZGlmZ0tMdk04Z0d2OXpjNERfQzg3NGs?oc=5",
+      "source": "ET Chemicals",
+      "published": "2026-12-02T15:45:14Z",
+      "category": "india"
+    },
+    {
+      "id": "43b13953481e",
+      "title": "BPCL weighs stake sale in Andhra refinery project",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVh2cnd5UEd3SGpCc1dGU09xWE43MTMxTGVLWWxOR1V5TmxfTFlQYy16dHo4Y3NMRFVXZlZRdVVaZHRHZ0szdmtOUV9ZWVlGZVlPeUl5NVVNNzlPT1RlQ1BISkNFbExvSktZdktnVDdOSWMwaFFtN1lhMnF4aFFSQUJNMnVJdTlwdmQ3eEtmemtpUGhQaUk0bjZDM1dRWGZSZWwtbTdGM0w3cWpadV9xVHVkNXk5Ujg1Y19EazByazNaZ2xMM2ttbWxB0gHKAUFVX3lxTE0xWHZyd3lQR3dIakJzV0ZTT3FYTjcxMzFMZUtZbE5HVXlObF9MWVBjLXp0ejhjc0xEVVdmVlF1VVpkdEdnSzN2a05RX1lZWUZlWU95SXk1VU03OU9PVGVDUEhKQ0VsTG9KS1l2S2dUN05JYzBoUW03WWEycXhoUVJBQk0ydUl1OXB2ZDd4S2Z6a2lQaFBpSTRuNkMzV1FYZlJlbC1tN0YzTDdxalp1X3FUdWQ1eTlSODVjX0RrMHJrM1pnbEwza21tbEE?oc=5",
+      "source": "ET Chemicals",
+      "published": "2026-12-02T15:19:43Z",
+      "category": "india"
+    },
+    {
       "id": "5ac55b03d779",
       "title": "QatarEnergy Signs 10-Year LNG Supply Deal With India’s Gujarat Energy",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaG1zWmhXMWd2SHNfcmlOUHY3UzFEV0pwX3lCY3h5Nlp0TFpWalNVdm9kMFZDbF8zcE9aNFRBdC1zM3BSRlB1eDJTN3pVckYzaWVmcWF5dUlQSFpTMVpVXzRuYVBabTlyQ05WdEJJd3hWdEtIendZOHh6LVBVYWJNalEwaXFkOTR3dGh3bjFmQ1IzVmNlQ0txUmlBRERac0VD?oc=5",
@@ -713,6 +705,22 @@
       "source": "Polymerupdate",
       "published": "2026-12-02T10:25:42Z",
       "category": "safety"
+    },
+    {
+      "id": "ddd4828f1c72",
+      "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZDZGF1OFhNTlhBY0VNYnVuTmEtRnltWFZWdnhzeFRaZXR3TGUwSF9SQzl5VkI4NHM1YTRnb00xYWROUC1mUG5UQ0dHUWRWNnljaWJhMlhsbE9JWDFXcmMtMGRVTzR5cVREWWpoZm9seEFEcWhQU2RuLU1HZF8yejlnUHR3ajluNWM1bjdzYzZyVzhKXzVLQkpud2JReVJlY2R3VGdtanM1ZEVIMmZNYU9fNXNpaE9kb3hDMFhpbUxFbFFLaU9sbUJEam_SAdIBQVVfeXFMT0NQdDA1dFlGQ2lpWmlQT2hfLWlMU3czbTc1bk9SbzJacXNqak50ZjlPbHVZS2kxZmZjQmdrUkF6N2NJVlZRSWxMMzZsV000UWltZ3N2TDFJeHVYQy0tbmFIcXdqN2F3eDRxNXoxdktZYlNDOVQ1QTM5VGlOTHNoNjVET0d4TUpXOFVleXpfR1dMZnpCOG1qVnIyUWphb1JpOE5lZlVpc3BadC0zaHFIcE81LUNhNmFQMnphX1F6MWtaMEJSRkUzQ09PR00yME02cWxB?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-02T08:35:42Z",
+      "category": "india"
+    },
+    {
+      "id": "13c1fe94f81d",
+      "title": "Crude Oil Price Crosses $95 per Barrel as HPCL, BPCL, Indian Oil and IndiGo Shares Come Under Pressure",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW52alp0bmNBMnVCQ2JBM0ZTVDlYZWNIeGNDTTNKTXJHX0hwQllfVjdoU2c0aldMaDI1UEtRU0RMUXFqb1Q5ZWpleGF1cnRKbWRHSEtPQ2FBYTFyck02M2E2VGFfVEJJaXpkYWl2cC1sZFYzdUQ0ZF8tOElpWDZvdXBpekJVWHFkaWtzMnNiMWNfVk9Ud1VFS3BsOXlaSTlTVW5hZjlNWENrRVZWV1RFeERBU3FfYnU2RmtiZVdpWQ?oc=5",
+      "source": "Kotak Neo",
+      "published": "2026-12-02T04:49:04Z",
+      "category": "india"
     },
     {
       "id": "f0427f8ec30e",
@@ -809,6 +817,14 @@
       "source": "Business Upturn",
       "published": "2026-11-20T08:00:00Z",
       "category": "ppac"
+    },
+    {
+      "id": "37af327b5241",
+      "title": "BPCL clarifies E20 petrol testing procedure, assures quality",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHE3NDRCX0p5U3RERGRKTTVuZThnT042bUV4YjBRVFYyQ3BHcjF4OUgxdmxyZHl3aHR2WXpCdy1tZF9mUXhsNkZjV191RTFrbkdmRG1wWWs2LU00Tm9oc0xOV3R0RzYwXzBxSGFRRXZ0OTY0QXNrNXpRbURfaXZfUE5MSmt0OF9EQUJlaHZySk1YdVhYOXNLaXlfOA?oc=5",
+      "source": "IANS LIVE",
+      "published": "2026-11-13T16:32:00Z",
+      "category": "cht"
     },
     {
       "id": "7338f6679c7f",
