@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-07T23:53:30Z",
+  "checked_at": "2026-12-08T00:46:43Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,38 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "0da0df5f980e",
+      "title": "Middle East Tanker Attacks Can't Stop the Slide: Brent Crude Falls Below $90, Both Benchmarks Drop Nearly 2% in a Single Session",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Xb0hKUWlEQk13Qnd1NXAzaXFlWGRjblNoQUZkcnVxVlItZnlKYXZYR01vMGRwajhIVzJWdUo3Y0hISXF0Y292QUFzZ2dCaWh2UHhEa1FqVjloNXlJbjBHVW5RYy02ZmdVa1lYUG9wd3hkUnJYUmc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-08T00:36:00Z",
+      "category": "global"
+    },
+    {
+      "id": "ca4808c7ea60",
+      "title": "US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market]",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNY0ozWXdwbE5CS1ZUaVZXN1Bsc01hejA1Y2R0Z3c0ZUhwUkhGb25TLWtybXhKWi1SYmVjZDIyVjFnYlAwcmFBUEdMNlk3QzZkLWRsRS1kVWdWelhzU24yTUZVZHcwQVpTZ003cDNhN0xrUWpfM3ZfelphdVNlQkdIUWVRdmxKNUtabG9BcDBsUURSRVQ4VnZtbEZaUGdRcUNZV3RKN2wzZXpRR191LVlUWm1taVU2MV9UQnpJeGlzbHdGcGctdzFsV2paR0RQNGZpNDh0OFU3Ujg1WGVwVU1tR1h6UGR2dmlHYnprSVpjR3YyRVlBblhUdndLM3FhOFJSdHFKYXQ1amh1TmFacENzT0V1VEdLdmhXVElsNFFEV09iblRaWnJadzNBNlpqS3UtUTJUUFpNNUcyUVZ6dHdFdUpwUkpVNWpYUFhYeWNkWWdaaXNVMFBmZDNMRlRfbmpLNWRfY0h1UkdWWEVrSGNWMG5GZHIyQQ?oc=5",
+      "source": "Shanghai Metals Market",
+      "published": "2026-12-08T00:25:00Z",
+      "category": "global"
+    },
+    {
+      "id": "8d7434427092",
+      "title": "Qatar LNG Squeeze to Extend into 2029",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGsxYmJ3eUI3RVBMTGV3N0NOMUM1dmZVZ3lwNVBKdkZDSF9Hb1NIZHBOUEtjOVgwSVdOTFgzOG5Fb1pTc0hSM0p2Z0oxVy1vLU90SHZjenJyMXE1VmVSVEg2a0poUFF3NmQ1LUgyS1dYbXNzNzB5QlNTXzhhYi05U0dNZlZXRmlrMWfSAY8BQVVfeXFMT25aS09NWUY3WnVzOUhRdDVCVUVlN2RNQ3pvTVlDbmdOTlBsX3JmMVBFb0FKamMyOG03Ny1ROWZIemFsbWx3R1ROT0Y3UXA2U2daWHhVbktoRnVDX3lWdVFveTNjaXFxbUJJVktHMU5vQjJBaGRJN3ZPa3NOQTdpYndlNkp3WUhCb0tZamNyQWc?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-08T00:00:00Z",
+      "category": "global"
+    },
+    {
+      "id": "a49954b3d0a9",
+      "title": "MISC firms up floater contract for Petronas",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOck9IVlJQRGJhS3E3QXQxZWZoeEVhcUw0eDQ0RzM0eHVHOEt2RVpGQ2pxcFMxdHpRTzFFd05fWlpmSG02Q3Nub2pjUGVwV0RoZUVXckJoeng1VngwX09ENUIySUdqTmJsZWYtRGpHMzJ2Q0g3eUlTNWRsWDdLSmlfZFAxTFNoTWY2VGlMYnZ4ZVJIMGts?oc=5",
+      "source": "Upstream Online",
+      "published": "2026-12-07T23:58:47Z",
+      "category": "global"
+    },
     {
       "id": "d23b218895e2",
       "title": "US-Iran War Live Updates: Bessent says Iran will lose all oil revenue this month for first time in 47 years",
@@ -48,6 +80,14 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzBRdEl0Q09WcTBvYm1oVW1iMXRrclVzN0RCTVBILVhxREtzZHU1cGFpVjFVNmpjbUxJdE5uOTBjY1FuSmh3TU9iTkZzNVdqWm9pb2toRm13YmFRYWFRVTlINDkzX2dycTB0VkMzc2NCbkEyeG42Mk9qM0V2bUN4YzBWc1dLeWNOWkRwbmFkT3liNksyNHdpbGxyaXoyRVJ2MW5yaVlYNVZzbFpnSmF1Z0llbHpYOXVFenp1R3pyekRFcjZO?oc=5",
       "source": "FXEmpire",
       "published": "2026-12-07T22:39:32Z",
+      "category": "global"
+    },
+    {
+      "id": "bf8c783a90f0",
+      "title": "Nigeria’s jet fuel export earnings double on Dangote refinery output By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1I4Z0NHVjJtdy01cVBNcG1tdmMzX2wxbkhxRWZJYU1DTXVhRFJnSTFCQkFTSE50bGRwRVJuV0NOdmtkWkNBZVhISm5ET2w2a1NWSlBMYnR5ZHdCWVVQdmhsc1piMnlOZFp5d0ZpaUNUMkJuRDgtSm4zM1pmdnhYWFJ1ZXFadjhOUlNFRGw2dHExN3FtdWhhMkdnc1p6dnpfVk1XSzNteE1ISENLTDBUckhyVXI1MnJmR0o2T2RTYkhQSWpBdkRJ?oc=5",
+      "source": "Investing.com India",
+      "published": "2026-12-07T22:30:00Z",
       "category": "global"
     },
     {
@@ -235,14 +275,6 @@
       "category": "india"
     },
     {
-      "id": "f40bd1d4001a",
-      "title": "Dangote Ships More Fuel Across Africa as Refinery Runs Flat Out",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQllIWGxtWmVuMDdrNUVQZG5odXQyMzRsWlJrZENqclhsMHhFRHlrcG4waTRBWDB5MXo1cllWdnk2a2JULWxGdUE3aVdMRlM1MzVXLTBLcS01R0t0bzZ2Q3JGT0Q3NURkREMtdi1PaWtaMVZDNWp2c3BLWXFjcjZXeERWQnloVTZzcC11SGdqNEZFR05PTUF2YXZEdl9LbzI4LXVpM0xQQ1FJbmJEckE4RDVTcWo?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-07T15:55:26Z",
-      "category": "global"
-    },
-    {
       "id": "a3038c38db55",
       "title": "BPCL awards Rs 39.45-crore order to Loyal Equipments for Bina refinery expansion",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlpXbF9IWFhpQ0lseXJ3RjJMbXY4RjRrdDZPQzViX0tTeDNLanpUbHRtVDhXWFkwUjRSWDBfNDhZYkh6cmlxTFF0djBudkxJMWlHdjhYeGtZd1I2bXoxSF9WdzdyX0NGRllQZkNDMlZVaVZ2YktGWlA0Z2pDSmNtb3ltSXpNS2VxQWdhVVhMemlkUFlQc0xHTGwxNVZzdjFtdFh2Tmd1WDJnUFFUT1F2SExn0gG_AUFVX3lxTFBxX0ZfUlFiT3BteWVKbVhWa2xUYnREd1prNkhPcURjLUs0LUc2bTNjMTJvVE1tdUgzZHFOQS1kamkyQlBCVGFFMEFLcnJJYmNic0dqdHU2Y0xUSksxaHpwLVJiZFk3dm9Ra2tyalpkR0NrbXVHTFNuVERqSkZobTdDVFJlVy1vaWVoMlRpdEo4aVdSRWc1M3RHU0YxZlJpbVMxVzNfU1JlLVo5ZnpqbWE0LXE4Ti1aUWN3QXRST1M0?oc=5",
@@ -257,6 +289,14 @@
       "source": "Hydrogen Insight",
       "published": "2026-12-07T15:23:12Z",
       "category": "india"
+    },
+    {
+      "id": "2cddaa79875e",
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-12-07T15:15:56Z",
+      "category": "global"
     },
     {
       "id": "6a50524534b2",
@@ -291,19 +331,11 @@
       "category": "global"
     },
     {
-      "id": "e5f8ad83af70",
-      "title": "Oil Price Forecast: WTI and Brent Stay Range-Bound as Risks Mount",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmVBRGtHTDNBT3Ffc2JTR2FSNmR5THV4Z1FTelUxSE5yckVwMkloS2FZcFM2X1d0SEdDeXBVbXNjNmZtS2xPZ0R0a19jMDRvSTVCd2VTX0xEVlZfZ0hLSUt1Smc5SWJiWmNMd3NHY0dqM1FOTXJHWG1VYXdGai1Fc0xUeU9udWhVUEdqUy1Xc3U0SVdDUEo5UE9Xdl9kekdmWUNuQ25sOExFVnFCX2hwcDhRMHNWQQ?oc=5",
-      "source": "FXEmpire",
-      "published": "2026-12-07T13:25:32Z",
-      "category": "global"
-    },
-    {
-      "id": "2cddaa79875e",
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-12-07T13:21:51Z",
+      "id": "2edafcb1d8b4",
+      "title": "Qatar Delays North Field West LNG Expansion as Hormuz Crisis Deepens",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVRhT08tc08tUWRaRWNaWnFwN3QwamdsZ2FXd1lyNTlPa2owRk5MTXpjbkc3QjZZUm5IUlhTcXdoX2hnaXJIcnFxTXdMQ1dDOHJOWEZQY29QOXZKemxlYm1wbWF4RGFrWGlMcjFEMXpoY25JV3gxOWo1NXNEbEFvTndORlVqY0s1X0E3cURnWnV4VXlKeWtGSDFEcmhuQmVjaGpRSERPZFFCT2hsbW5DXzJB?oc=5",
+      "source": "ChemAnalyst",
+      "published": "2026-12-07T13:23:31Z",
       "category": "global"
     },
     {
@@ -321,14 +353,6 @@
       "source": "Business Standard",
       "published": "2026-12-07T12:38:29Z",
       "category": "india"
-    },
-    {
-      "id": "2edafcb1d8b4",
-      "title": "Qatar Delays North Field West LNG Expansion as Hormuz Crisis Deepens",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVRhT08tc08tUWRaRWNaWnFwN3QwamdsZ2FXd1lyNTlPa2owRk5MTXpjbkc3QjZZUm5IUlhTcXdoX2hnaXJIcnFxTXdMQ1dDOHJOWEZQY29QOXZKemxlYm1wbWF4RGFrWGlMcjFEMXpoY25JV3gxOWo1NXNEbEFvTndORlVqY0s1X0E3cURnWnV4VXlKeWtGSDFEcmhuQmVjaGpRSERPZFFCT2hsbW5DXzJB?oc=5",
-      "source": "ChemAnalyst",
-      "published": "2026-12-07T12:09:57Z",
-      "category": "global"
     },
     {
       "id": "d2aa8660ffce",
@@ -411,14 +435,6 @@
       "category": "india"
     },
     {
-      "id": "f2577f3ed010",
-      "title": "Rapid Depletion of European LNG Reserves; Inventory Levels Remain Low",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCQU84MTB3QzNFVkxvU3AtTHFZYjhyMnRmZExScGpIUkVVZ0dyUUtJQ2tmbU1ERmMzc2VDT2tpUTJwS1BidFQxYzBHX3A4VHdiQ1lzbHhaRU1nZHVkOUE?oc=5",
-      "source": "Sunsirs",
-      "published": "2026-12-07T09:13:02Z",
-      "category": "global"
-    },
-    {
       "id": "f09c25d224f1",
       "title": "OPEC-IRU energy dialogue: 1st high-level meeting | IRU | World Road Transport Organisation",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEx4VVlHazlBXzBfeVhIU0ZkTXJLOVcxTHZoZ29tV3N5VnNCODJPek53WldhTUM3ME9NN3BtTGcxVzZzdnFhVFVUOU5fWGJfd1U3M2FBck5NQ3QxaFpPU1BMVVczbGlXSEZIMHkyT084YnZNWWNhOVM0T0N2ZVlZeDBab2UxR0MzOHZJTGIzdzBBWjMxaFE?oc=5",
@@ -475,14 +491,6 @@
       "category": "india"
     },
     {
-      "id": "3e774259f10c",
-      "title": "EGA alumina refinery reaches full production",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVd5SFBZczM1dFNoMkJYa1pKMGFYU0Z0NFRTcUw5clJPNzU0QXV6RVJyNWlGNjRLR3NrelBPRS1laU1EV1F1UWRNZmJKS3dxVnhHSDRRNGYwZGtheUwzTEpsMWRneVVEVkpwa2lKQnZuS0Fkd1dheHhwRmVTMkpaYXVn?oc=5",
-      "source": "Aluminium International Today",
-      "published": "2026-12-07T07:50:10Z",
-      "category": "global"
-    },
-    {
       "id": "54b496f33e2a",
       "title": "Crude oil fall could be India's biggest market trigger; S Naren favours banks and bonds",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTnpIcnJoMUJFcEVoekRheEtUOVBaV3ZxYjhLZEYzZ1o2ZDF6NlM3cVp2Z2ZCY2xWU19fNGQ1MGhrcmZXR21GVzhxUTF2ZlhhcnpVak1DS19SakJEZi00NEVISzJ6RHQyQ3hqMUJ2SVBvbzUwNzNSUDhLQ3U0N1Fqc3VKeVRjemZOd2hpb0JPMGwzcTh0YXdad3FhM3lGLU5xQzJqRU9xY2tiN2w1QUhrZERUUU9KSFJJR2YxRVFlTnpqYzYzX3p4Y2FoOFBFc043Y2dBV1hLTm1FVnNkR21PWW9ndjVXTGFCOFZFSzlzYm0zb1VyZFhGX0NyYWhPdEt4YUFMLWxZUHZ1ZFZZMTFyQ1ozU0ptbUFZdXNmaUlnOGhKZXp6NVhtTUN6NGJVb2tfRUppbXdB0gG7AkFVX3lxTE9JS2dmV3ZZSTFKTlZPTXFoaW83LUZaTlFOenJUZGJOTWRTbEJVN2pkUXltaXVJdXBKazR2cWNEUnJZazM5S1RLbF8ycUhCSklmSFJjYjVkYWdtMHdmdkx6eVo5ZjBIblhmeVkyamxSR1RqOGliWG00S3V6c1VvbVFnT3RLM3VpME1Hb0ZnNXdYdzNtd1BJV3hVSnhHaHU2czZjaTRQWWZtRGdVQ0hPVVhZVE1JbDdXc3hOVG1UXzFZUnJaTmZsNGVZY3lJV1lHWXktUXpfZmktZXNvZkljRVJsWTV6dDhrM2lPXy1SR052a3E3MGQydGJLaVZxandMWGk2UXp2QlNOaFlWU3N2TGRrX2o3QnVYRnFrNTd0NHZtcDNGMmFQZlFJbVdGblFQVWswQTYzYWQ3akRoVQ?oc=5",
@@ -531,14 +539,6 @@
       "category": "india"
     },
     {
-      "id": "56341cd75a61",
-      "title": "Crude oil price today: Brent futures gain on fresh reports of attacks on vessels",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcG1hRkhQQi12TWFYcTdObk84VXZYVjRCNWJyeFE3VjJndUJxSkNrTTMyZndhWC1nVFlkUmJLZXNoTFZLczltRkRodlUxem85QzlTTWNiY0U2VzlwaEJ5UFBaTURIOFNhbjFaSHMxNlNfQldtNWpVc0tZd21CVDhmTDJzZDFTMU9meG12azZYbEJ4cmlwN05xRWpPM2Q0N0g1N2N1cGdjWlE3S29RRTliLVZRdXBCdFg5SHE0ZzJwLUF4Q1BpZWtjdHNxdnQ1WUJHbXRJUlRGenJUakluaXBvT005cS1zMU5ZZGtOLdIB8wFBVV95cUxQbV9yWl9QREFkV2xlLWJtNng0cUxydjhHbnhILXhidFZ5SGxZbTJLMTlLSkpoT2hSRTNoXzJSOFdwd3JULU9tWXVWbk9EUnl5NDlyNV91NW8zVnR6WHVzTVE3U2RJNWxJV2xpcEhRZGJOcTl6VTVLTV9lbHNoQ1YtZnliVHRXUUh3OWlyZ1ZQZUdILWtvUWFvNXNWZjJsSmoxWEF0eTZ2cDlaSzh0QUJieEZVUDJ5czNrYjk3SnJjT2VtZFd1RG4yYUU5dWR6eVBoSEdaZGpDc0V6Yk5IZFVvSUhPNHFNb3piMGtYdXpUTUNuN00?oc=5",
-      "source": "BusinessLine",
-      "published": "2026-12-07T04:20:05Z",
-      "category": "global"
-    },
-    {
       "id": "5e2833cfa4f9",
       "title": "Indian Oil approves $1.8 billion green ammonia, petrochemical projects",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ1JPcjlBc054Z3dhTFNfSi1BY1RhbF9OQVBrVk43YWlUY0dTSjJDcm9KRVhrelFpUk5FUEpFQ0pZNUVBbFFWb01BbmZGeEJpYkhIZ2J4NG1UcTVDLVZoMTBFM0xhWFhHTHR4cy1IZjFzcklWVXZxZEx0VFFNSjRSWEtQNlBBVDNHZXdUZmx4VC1oenBuV2xtWWNma2ZfZ3FuTTI5V1ZzVlM4NXNETzVaWktEZ1JXdDUzX2VUeWdoclVkMTVkTVppeWN5ZHA?oc=5",
@@ -549,9 +549,17 @@
     {
       "id": "c148212d5985",
       "title": "Venezuela's PDVSA restarts key Amuay refinery unit after fire-triggered shutdown, sources say",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeWJMYldheDJJZEdOVFJnNFY0SURraTFUTlBFdlEyMHVZQXdTTEl2ZkVLanFXUVc4MTFyTjNGSThRUThtVk9abzl3R3BiemhnNFUwczJSS2gyUXg5THZ1RS1jbEVUSUF4X3ZhbnlnMHJqcTBLSU5GUzhVSmEzLWF5RUl6NE5ZMHVmX0RZQXFjbndzYnZBM2dvQ3Q1QVRwSVctOUlRc2JHeHNfa0JhTmpuNUtyQU9XWDNjZUN3YjRNVUttTWFOTE82V0NoWk1NVWtyODhvVXBycjFwUVZrdERDdTI5X0RZNV82S0tTVGpmcDBsRmtL?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-06T17:43:17Z",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObklkel90WVpsNVBHVDlBUmVMbWM1MjRPVW84Wkh5bkRJd0wwU1NiNV9oRER1QkdZN3haejJMNDlpemNObmxzWXlCd3VpOGZDYmNPZlpIUW5zdkNxSmNjQzVHTF9ILUZ6YzBEQ3lIeEhWcDFsQkM0ZnV5Q3NaOVQ0M2JCTXUtTENYby1lY1hoSmNoSWoydlZSam4wa2UyRXlZcU1rei1aLWd0V2xTcGQ1a3hWbUw2UkozQ1lzSjRrWDZLb3VTVXJCMjVKTmlHZ0thV0dudDFGUmJKRGJ0RHc?oc=5",
+      "source": "marketscreener.com",
+      "published": "2026-12-06T17:59:13Z",
+      "category": "safety"
+    },
+    {
+      "id": "ba9818713f32",
+      "title": "MRPL announces ₹1.20 crore support for family of worker killed in fire",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2ZkQk4xbmFKeHVqOWxfZjFkQ0p1WGZQdFQxSnNIQS1ZZTUyeHIyZjk3V0RobW4teFhSYmlmdmlHcE5say16UTItMGtqa1ozcGZWeFZ0Y2Q0LVRhQVFUaFkzZHRFU1hjRzFxQ3NLSXNYMUN2VktELVVZXzdrRXlpOW4tOHpsd2hVRUdZVUZXQzJSQ0ppNDNIcERtbXE0cG9vUzVIdFM5NXlTQWZPOW83MXhvblpkQXZuNUE4cnItWQ?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-12-06T17:58:47Z",
       "category": "safety"
     },
     {
@@ -561,6 +569,14 @@
       "source": "EnergyNow.com",
       "published": "2026-12-06T12:46:21Z",
       "category": "safety"
+    },
+    {
+      "id": "586bc2245165",
+      "title": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY1ZETUg4c2NXUDY5eVFEd1RQUG1GT2tsSFlZNm95ampWcHJQdWV2aUVHLWlLS01TYVB1b2JEY2NQZjRjY3lHNDNFbFRRanFpZWlSXzl3YkxQNjFaY2pYUkZsM3gyWE5SZ1dFMDVlZzdWcVJBX3otS2EzQm8wZnRsOEdiWVZ1dDRxRGd5ZjEtczV3TzRWQThzMUZ5QzJ1QzBKUUpNOWU1dkVXQ2NpM1I5Q0NVOTRoQ0NTVE5TbTc1VUhxWkl5ZEVVQ01sV0FBdk92ZVZJV1R3Ynk3QdIB4AFBVV95cUxQb0ZiWmNBZnRucFFsX2VjLTJGdFFUVk9mTE9nVFVIVXBJQi1TcTZFd0N5MDA3Yk81RkJZdllVRzU4N244RzZENGsyUl84ZWhhVnU3Q1ZnSmhNNlUzZjJoOHBrUmVRN3JDOUl0aDR5cWZvTUhJeTVyWDUxOWFIMTFNOHRiZGdoM3Nueld5VURRLU0tQWJ2T2RqazV4WEtmSE01N2xSak15MDFqYm5BQWl5U2FFclhwTFlGa1FxU2tvUUNNUE04SDViNlRFUE42UjVGNHRlRG42aGhhTkIybUphQw?oc=5",
+      "source": "The Hindu",
+      "published": "2026-12-06T11:59:19Z",
+      "category": "india"
     },
     {
       "id": "4733e6ea6b18",
@@ -576,6 +592,14 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmtrbWtndDRRMlY4Slk3UkRVSEdoZVNDRDFYWDg1aldwVXc2ckpNdTNVS3g5Ulc5Y2dyb1hmb1RQZEJObXVORElOYmViTzVyOEpwSFJWeHVSeWliY2tpeFBwSGtmT3QzdXljcnY2LUlaZ2gyYTNKNk55VGRvaGVUSjBCVHhUOXJMSUlfUW1nNGd1bGVTWllMQUFubC1xekdERzFXWjJR?oc=5",
       "source": "HazardEx",
       "published": "2026-12-05T23:34:08Z",
+      "category": "safety"
+    },
+    {
+      "id": "93d20a9da6ad",
+      "title": "Argentina probes possible env damage after chemical plant fire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUUhWWUNLTVlpYnZrRHExaGxsQjVnZ2p5U3YtR2tTUExPLWktQ0NZUjVNWUJ3ZlpMMGpFZDl0NDJCVFJnVFRfLVhJZW1YLWloMmV4Y2drVDFIdkhJVmNhOUtPaDZiT1BzUk9yckJvZ2JaX3FPbl9aMTI0dDllT2I1ejJiN1poNUZMUnhNd3c3OHRpNFdBM0E5VlJLa0dQMUtYTHpnY1FscjBSaUl6aW5NeG5Ycw?oc=5",
+      "source": "New Age BD",
+      "published": "2026-12-05T10:38:00Z",
       "category": "safety"
     },
     {
@@ -743,6 +767,14 @@
       "title": "India’s net oil and gas import bill surges 60% to $16 billion in October",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXBENmdrd1RySkpsVnQweVUzOW0weEF0QjgzRjdSdDZQUGVQN2dMRTZBbWw3LVZCYUpPU3Jza0o5RjFoTHhHdnRzdXJHTFc3NTFJYWpYYzJVV2pMT3B5VG1ENUVPZ0JsQVMzMUdpSDZIVGY1ZW1YRlpYdUU3ZXJVeW5pMEdndE5KTmhlTGpzNlF5V2JyQmo1amtTdXcyemZ4dkVhRXRvTENBSDNWWDNnMk40UWJhWU9sUGhiWDQySDh1WTY4Y2E5NFFSTTBsYnNJdVVrVHJUUdIB3AFBVV95cUxNeDRiRXpPTjhoXzBaYkl1VDlFd0tLZ29NOEpEQkw0RDFkaFdMU3l5bXdfeVJaQm1UWGJwam5kNWdPeTRTbVBmdWs3V3ZxMnBCSWw4aFRsSi1TeW11a1dRWG41OEwzRU1yWmM2SDdsZXhGRUZublpqWW83MDJtQTZ0VDhQQmRWN2lRNTVTcWx2bGUxaEQwdDNxVVZhby1ORWg4b2czZG1zcGhZYnBrMy1ZUDdWd1kzdDJnNFV6VmlHSlFBYzlRZWNYbVJ4dGtJUWo3TnN5eGs3MS0tR1Jj?oc=5",
       "source": "ET EnergyWorld",
+      "published": "2026-11-22T08:00:00Z",
+      "category": "ppac"
+    },
+    {
+      "id": "b500fb41eda7",
+      "title": "India’s Oil and Gas Import Bill Soars 60% to $16 Billion As Brent Hits $124.77/Barrel",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmlaM0FrVkxGdzZhREg0VXlFdm9PSlZnUmVjUkUwYVpLZk5OVTlDNmZjWHFHVmVacTdYRXh4em85M0dJSkFaWTY0bExrSEpOWEZQejFDeWNsSzh3R3ZNeXhUNzg4eWZvaUg3YVdzUFNZZ1hFUFRjYXg4RUdOS2U3T0lzOGRqLW5DTUpjSVlCbkZpT0tZSU9LaG9uSjBGenZvRFg2Z2d5NHhCNVJNZHhnZWJFbnFNcnNvbFFmQUx5OTd1a0Y50gHKAUFVX3lxTE5ua18tU3ZCWnpIMHNIN194VXl0ZkFrZExVZHVaQVNSU2tQX0FSOVNyMlZPdEQyd3N3WGtLSVNaa2pMVmhmYXlYRDd0anRKU1RYMzZlVUNzTDE0STUwTEJudXFHaktQeGt6WUV4RWZhTV9Qd0RzUkJUQ2wwMEpadnNsNWNvS1lQSEs3c29BVWQyR0VDUUlpb28zb08xaURMR3ZHYWtnWUgzSEo1RV9adXZfbC0ycVpKMUJyTnd1VW1GMFRoVnpTZ0Vvd1E?oc=5",
+      "source": "Deccan Chronicle",
       "published": "2026-11-22T08:00:00Z",
       "category": "ppac"
     },
