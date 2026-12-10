@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-10T00:59:27Z",
+  "checked_at": "2026-12-10T01:44:06Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -15,7 +15,15 @@
       "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Retreats As Domestic Production Jumps",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXdHOGRwNVZDTFE1MkZEWDU0cF93eTlNeno0RUxZTGtYeGtjb0gwMjk4T0hDSmNmSDEyMDRYeHRzTGJDVEx4SzZNcmp4bVRwOVVvMEFRLVFNaFk2ZUEzdVh1Wlp0WTRoNkJXS3R6dVV6c0NPNGRVOF9nZFhIZ3NBY05UUmx4aEtNbzZhZU53RTNUOURfTW45T3FBTGlVS1B0M180U3huQlJCRFRzVmZ2MDhpX2ZnVWc2UGJqdG9RdXR2NHVRNTRJQldpN1M1c3QtT0E?oc=5",
       "source": "FXEmpire",
-      "published": "2026-12-10T00:59:14Z",
+      "published": "2026-12-10T01:25:24Z",
+      "category": "global"
+    },
+    {
+      "id": "0db672651947",
+      "title": "Brent oil may test support at $88.99",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWhGT3U2bUViTjBCc0U3RExkNDZna0tOOWNnUFp6UFltb2sxLWxyZzRlNVBEQUV0c2VKbUlsNGZweFprRUJQRnhWR3NsX3o3STBCV0MtU2tjYXNKY3hCU1BYU1JwVXVZeEJyUDNEYWxGSnJFcUtuLVJ6Ty02bjdkTnJkTnpNR0JkQngzM0pxQnZwZURKSDQ3VUFBMU04V1NBQ0ZLMjlwNGY?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-10T00:59:00Z",
       "category": "global"
     },
     {
@@ -24,6 +32,14 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWhISVVBdUJ1VWc2NmNQNFVobVdOSkhSWEdTZHV2VnJRVHlvbFJyUGdya01XZmJDY3FGR0liREJYczFSQlgweko2amhiMERnWHN1WTNRNkowcjBLbDFUN0NPMTNQdnR5NDBpNkphVWloTm5IajU1UmxjVHdITHAxOVl3cGpzTE1HS3JYalI5THBzTUxKb0ZacGtNVHY5ajFXdGtIUllVSlJ3eHl2bzZndDFJV2NLM2t2ZndpSEgxdHFSeUpfRDc0UkZGMHVaemNHczdJUGpsQU1rM2vSAeABQVVfeXFMTUFMUmNtQkVKZDNBbUdHY3Q1aWl1OFhzdXltN2Q5YkVDV3ZVWFQxb2FFSVJVNldnb2R0aFNuTGFURXAxRHdRMktLdGkzQk91SmIwbmJVOTU0aUtsbkRHLXA2bFloaVotQzVGeE5jUUV4bTVGbmlrYS1TWVdqc3otTXVXV1JjeWxUYWxGZVNCQkwxdWxlSjhlNGo1aGI2czd5VHhkODRaeEhWaTV1QVZNQWVuTHR6aXlLbHVlVHl0X3dVLUdyUkJmTWdETGpCNXc2dFRSZmxfeTFxZzVrTFJiYnk?oc=5",
       "source": "CNBC TV18",
       "published": "2026-12-10T00:55:05Z",
+      "category": "global"
+    },
+    {
+      "id": "245b92844612",
+      "title": "Oil Prices Today: Brent Crude Near $90 Despite Persian Gulf Attacks. Why Are Rising US Inventories Keeping Oil In Check?",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPenVZMmtyZld5Mzg1ZzVmR3lvRDBKTjRzdEhBYWpUOTBBc1JtNmxzSDN4Mi1DeEdwN0pCcFlNZDZyRXdCM2RwYzFDckh4aTRuRzQ3SFVkcWxlb3RXazF1MUNEbG5wX0VaMkx2eWxoQXlDSDBJR0pJajYyTjdLUWJDcFplbTRGWEg2SmM3RGFhbnZZTkE3Q1J2WmFnZzFVcmFhc2VsSEcxRURRTG5Hay0zRFNLYldiR3JmcTAwOTR1dEl3WTVnMFZBaTl5U0Rka1JZbi0xbFVmVUxiUU9CdFltc2Z5U3oxTl9rLTJmbDBQbFVDbEIyVmFJaFJVSU90V2FkaVkxUWpHb3QzQlJ5SDZucE5KUXc4QTNBN0gwbEt4a9IBpwJBVV95cUxNYmQxMUxUeG9BbFRrNG9QeGJycXc5NndOQW5US0Nxa0d5ZlJBWWxtUkUwempzZmNLYjZ5UzliaV9xa0RiTXE1ZWdTWVZ4ZmNZaTFoTnA2VFRLOE5tVE5wMlhsaWtZUzF1dzN3Y3hqX0Zldk1UaWVmX3Z1YnVfU3ZNbVFzZzdzakZWWHNMcXQydFQ2MGx5UjlSc3dmLTFLZG4xRU1icWRKQkVQcWZvUmxPcjFtRU55Y3QwRjBnWDBMZFZhYUdGYmZtd1J0WVE5VTNSaUxvN0VMX3cyakpiU1F3U2pwZ2JydS1TM1Z2WUNfbmFIX0l1bW1POHIxSU8wTGYyaGZwWU00RGc3eWdzNHZ0V1B5TzBfSGhTSWRLTnI3cC11anFwaThZ?oc=5",
+      "source": "NDTV Profit",
+      "published": "2026-12-10T00:36:09Z",
       "category": "global"
     },
     {
@@ -115,16 +131,8 @@
       "category": "india"
     },
     {
-      "id": "754d7a7cc1ef",
-      "title": "Crude Oil Roughly Flat Amid Persisting Supply Concerns, Higher U.S. Crude Inventories",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0ZBSnBmdUx5WThxWmtXajEwbjBkNGplUUhXY1RZalNCNzFEeTV3NkFDUkM1ZnhiT0FhLW1HY3VfSFRHWkViQ1BHc1QxUnc3UWtINFZZTVVhLWE2R3BTbV8tdXNvOTVGMnBUVl9YOVg4OWctUTZkRGJOOHdySWpCbEpfcXJuSWRrd19XaEpjdC1ndjJ4aEN6VWIzUGdXTzFQX0pfdjlSVEZ6TFRlVFcwbWxtX00?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-09T19:39:00Z",
-      "category": "global"
-    },
-    {
-      "id": "aa4690ca7a52",
-      "title": "An oil market without OPEC would face extreme volatility",
+      "id": "b91ef83d6e13",
+      "title": "An oil market without OPEC would suffer extreme volatility.",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3p5NFJSQU91cEZRbmRDLVpRZXdqUFBwbDJFZXB6X0JabE9Gc01uZlE1eUc5eHM2c1dOYnBBRnhqcF93dHNWVzJjLXpsQ0RVV3MzNEZUUzhrci0wRzZoZ05wWWFhOVZQVXVKU3I5Q0o2SS1iYmhCT1Nsa1lqMjQxYg?oc=5",
       "source": "Inspenet",
       "published": "2026-12-09T19:31:25Z",
@@ -201,14 +209,6 @@
       "source": "The New Indian Express",
       "published": "2026-12-09T15:40:09Z",
       "category": "india"
-    },
-    {
-      "id": "abd83643a234",
-      "title": "EIA weekly US crude oil inventories +2361K vs +1313K expected",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0lhTm12MGdVRlpvTVdOS29ibFdMZDN6ZGVLQ2FQSFBJaW1zX1JLd0hVeVpUdko5VG54LW1KRG1pMHQ1cmJDbEVRRmJ2VFRHQUJ1YXJLdERBS2NabjB2djczeExvN1piblVZOHJmRE1xS1pJQ0NvVEc1bjhTWEdPclE3X3RwTkNpUy1waU5kamJwSjgyVk5aNFRMSmNiWTg?oc=5",
-      "source": "investingLive",
-      "published": "2026-12-09T15:30:17Z",
-      "category": "global"
     },
     {
       "id": "c6180867a69b",
@@ -475,11 +475,11 @@
       "category": "global"
     },
     {
-      "id": "f7a9b8e85272",
-      "title": "Day 1 Results: 6th Hockey India Senior Women Inter-Department National Championship 2026",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbW1IUjdTMTQyOW8xUTVWNTBGMWM2NFc3UVBEbm1YSTA2SXNZS1NMQmZzV3pHY3Q5Q0gxRU9MOGVPQzlGNkJqYlRNZ080aFprdkNHUEptS2ZKRzNnMzE5UzVPcXFjcVdhNjlUN2J6a2prWmRpX1lqaG4wMlhpTm15MlRid2E4aUlmNEdpWWZUMVY0QkFCVktzZnN4WEp4MUJKWDdfYl9CVkJ1bVU5VUJtUUJzclJVa0ExOXNyYw?oc=5",
-      "source": "Hockey India",
-      "published": "2026-12-09T04:43:57Z",
+      "id": "2663c7ec65ad",
+      "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-09T04:13:54Z",
       "category": "india"
     },
     {
@@ -488,6 +488,14 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0VnMXdJdUlCS0hhTFZiR0REclBTdlB6NjUtSVptRGNnYjItajhEa0JmOUxBX1RKSHBOQi1YWlVPU3RjWkRsRHRaOThlamVOLWV6RDhicHZMTkFnZW1JSUJEdXZjNzZZVkxtVEE1SUdTVlJnMGFsOF9mRlBqYlh0N1pfTzNLb2NUODhVWW9tcTd6QUd0RzRYRTNNekQtdw?oc=5",
       "source": "Whispers in the Corridors",
       "published": "2026-12-09T04:07:30Z",
+      "category": "india"
+    },
+    {
+      "id": "627116926d67",
+      "title": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZVNnY0dLam9NNTc3Y2MwNzgwVEV4Mmo0V3lpcHp6MXFqT1l6UGlLNWR3dFZCeVRIVjI2bm5lMmdWQ3pfbkcyckx0Tkh5elZhd2dkQVN5NEhTRWswVmliengyU1hYRjZudUE?oc=5",
+      "source": "Upstox",
+      "published": "2026-12-09T03:50:06Z",
       "category": "india"
     },
     {
@@ -515,14 +523,6 @@
       "category": "safety"
     },
     {
-      "id": "627116926d67",
-      "title": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZVNnY0dLam9NNTc3Y2MwNzgwVEV4Mmo0V3lpcHp6MXFqT1l6UGlLNWR3dFZCeVRIVjI2bm5lMmdWQ3pfbkcyckx0Tkh5elZhd2dkQVN5NEhTRWswVmliengyU1hYRjZudUE?oc=5",
-      "source": "Upstox",
-      "published": "2026-12-08T21:34:43Z",
-      "category": "india"
-    },
-    {
       "id": "158f2933e68d",
       "title": "Sunil Kumar Becomes ONGC Chairman After Serving As Mehsana Asset Manager",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2tGRTZKcmZLa2s1OHdNWGtYVmI3OGlEZWpVa2ExWkxjaWpwTU5TVzdaV1RyT0hjRzRYU2hrWmd0b3hkOGhVT3I2NWE5dFRGdnc2djJfMC1WeG1jcmRBdXJKWFQzY1FwOXFtVFBXT0Y0U2s5b0hHZWZ0V3lESkx5VlJwbjFXc092VU5pZ0tqdUJmTENKOS02T2FHLTU5SGR4dzdMejVsVnd0OG9fQWZyeFhQRGpTdWY4RXRCMA?oc=5",
@@ -536,6 +536,14 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wdklFdjVkWllQRXhvR3NyZUNqdXJ5Z2t4eHo3Q05LaUprY2RFZlBDNmJURVI2Rnk3ODk3ajIyR1B3dWtKSjBzZ082X00yM0RNT0l2YmN0OWhtOWhRT1dQVmdtUndWaEYtaENnUGQtZ1A?oc=5",
       "source": "Upstox",
       "published": "2026-12-08T17:36:54Z",
+      "category": "india"
+    },
+    {
+      "id": "4db03285ddc9",
+      "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUwwdHM0UXdobXU1Yk40RHBkTmNwN1NadFFGUEVUbkZ2X0pmdnpoWTZuWjEya00tU0ZJSFp0SVlIRmxSc3dGOXE5T2ZMUFdCVThrU25udWc0TzdFOW9YRkdqX0YzOU9BR2NQUnlPUUNmcjJKWExJYlRPaVh6OTRBMnlTa05LT0l3aUZjUXJidmxOWGJHNmRYaWFxS2RnLVFUMEhqdGpnQjVRX2JO?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-08T15:46:16Z",
       "category": "india"
     },
     {
@@ -553,14 +561,6 @@
       "source": "Facebook",
       "published": "2026-12-08T14:35:12Z",
       "category": "safety"
-    },
-    {
-      "id": "2663c7ec65ad",
-      "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-08T14:16:00Z",
-      "category": "india"
     },
     {
       "id": "3faa54d8af08",
