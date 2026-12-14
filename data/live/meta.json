@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-14T02:01:52Z",
-  "generated_at_ist": "14 Dec 2026, 07:32 AM IST",
+  "generated_at": "2026-12-14T02:39:38Z",
+  "generated_at_ist": "14 Dec 2026, 08:10 AM IST",
   "sources": {
     "basket": {
       "status": "stale",
@@ -13,7 +13,7 @@
     },
     "news": {
       "status": "partial",
-      "error": "india: HTTP Error 429: Too Many Requests; global: HTTP Error 429: Too Many Requests"
+      "error": "india: HTTP Error 503: Service Unavailable; india: HTTP Error 503: Service Unavailable; global: HTTP Error 503: Service Unavailable; ppac: HTTP Error 503: Service Unavailable; cht: HTTP Error 503: Service Unavailable; safety: HTTP Error 503: Service Unavailable"
     }
   }
 }
