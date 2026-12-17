@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "status": "partial",
-  "checked_at": "2026-12-17T10:30:08Z",
+  "status": "ok",
+  "checked_at": "2026-12-17T16:43:43Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -11,11 +11,315 @@
   },
   "items": [
     {
-      "id": "9cac173f2f29",
-      "title": "Reliance to enter Venezuela's oil production business with ONGC Videsh, Repsol",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOV9IckZoWHlWN2VPbXVWcjg1VGpES1dzT09SUUFLNlpIT0VWLWZZWHNVcVhDdkZhc25penRQcmVlU1h5ZXVFMlZ1Y0NrMk92NFRsRFFqaFlxcUI2a0dqV0lNUzlSZUVnZ21maXFUQmNWT1pXLVVMblVfMm1yS2FiRDM3QjdZVzFvSFM2RzRqeGV5c0IzVFRJUEo2S2JkVkJoektlUk5oV0liZnVXcElLR1BVLWpuMmpHRHdPdHJseWlqLUxWcDMzQTFuQW0zZWx2SGlGdDJDX3g4UzB5ZERv0gHkAUFVX3lxTE9hWjV4QzBIbE9Sc1FrMFZiRklIZDEyRXl1MC1GeHY4OE9qUG44dXZTVWlNejhXNFVkV0pHVWFpa21VOVJEWXZLbmg0R2ZsMm9RRGlkOW5WcnRXS0J5d0tFMjZtenZET1FfUHAwbGVYd0xTZ2VoRGlxM2FfMXR1dkVvLW1uNnJhQXgyS3JvOTl3R291OXEyUUIyZkpSVW5aSkNReTlweTZqLTZFLWFrVHAxVzZVa0lXTzZwLVU4VzRhQy1uWFY0X0RMVUMtbk1BUHBaTGdjVURoR3VDMk9QSUhPbTVEdQ?oc=5",
-      "source": "Business Today",
-      "published": "2026-12-17T10:09:28Z",
+      "id": "a99bad09a402",
+      "title": "The EU let Russian LNG tankers off the hook. Now they’re back in business",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUi04SlhMNXRZOWZVNDlra0FmcE9rMnhvTVRQRlRzV0ZEUERDbVJZVlNGNlU3QW51RVExTEFSbUtuU3k5Q2xrdm9QZUlDMm05dV9IeFN1NkVCODU0QTFDMzZYUzVFT2pKMTlrMllsa2o1dUpsbVJYZEJ0Uk4zR0MwWV9QTzZraTJpWi1uRzVxMEhJQXNHZ0tFOEdicWplUnVMbkZHNlRzUVBzTmJQazJUWGx3VVlKcUZSWW51eHlR?oc=5",
+      "source": "The Parliament Magazine",
+      "published": "2026-12-17T16:38:09Z",
+      "category": "global"
+    },
+    {
+      "id": "bf7df907591e",
+      "title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-17T16:34:03Z",
+      "category": "global"
+    },
+    {
+      "id": "d15acda61ea7",
+      "title": "KN Energies expands its operations in Brazil",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGZKZnhOZENPOGVGYVFjYkozRll2MWVJaWpjUDVaSTlBbXZhcVFQQ0JaRnF3Nk80OW5vSmkxX3o4VUxwQjFZUFJuMV9LdmZ0QmJ1c3B6OVp4QUFnRjhaREVNMFpSeFBtcF83b0hCTGJEMml0N2hWWGFkcnlUTTl1SVkwcWZ0UEJ1T2EyRzVwZV9maFBEMFVxWkVSNHJUUQ?oc=5",
+      "source": "LNG Industry",
+      "published": "2026-12-17T16:32:20Z",
+      "category": "global"
+    },
+    {
+      "id": "9688667f6572",
+      "title": "Reliance joins ONGC Videsh and Repsol in $7.5 billion Venezuelan oil project",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRlBaRXQwNHZnRTBxLWRjcEd3SnU2aHhqMEI0Z1ZCLW5JZDNkZHV0SE5fWHZwdHR2em9kUDZFVmRBQ2s2UWJtM1JhUnByclBPcUk4d013TV9VbHNEOW5wZVhBSmxPYy1hZHJ5S1FxZS1wTUhLNFR3alQ1dHBmV2NtZVZPLVNIN0k1QTdSNXpB?oc=5",
+      "source": "PRESS Insider",
+      "published": "2026-12-17T15:50:00Z",
+      "category": "india"
+    },
+    {
+      "id": "fd7d2b443699",
+      "title": "Crude oil futures climb another 3% as Middle East shipping attacks threaten energy flows",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYV9fc0lXOWVIUGRMYmF6cUlQazNhMVhlMWxrWFkwaVoyYTNqNUxESktGRFpKNXpueWM3QXFzeVI3VGMxRXVTRWNFTU93YzZqRWVEcEd0cDlDaE81SVE3c2pGS3JtR2wxT1lFZVM1T0pyZWg5V0ZXSVducTN4LXFVNk9ocktCaTBHRzdnUm9YMmx2VXRBcV95bjFXTjJfU2N1M2p0N0pKM18xTFZ4N1R6d1VKWG1Ub3BaREN2WHAzNlp1b1hlem95TjRGRGNmS0lRVnhidGNPYTdvTVRvdmVISnRjc1o?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-17T15:40:25Z",
+      "category": "global"
+    },
+    {
+      "id": "ec5ba79ff4a6",
+      "title": "Egypt, Jordan Extend LNG Regasification, Electricity Exchange Agreements",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGZobjhCRkt5RTNiRDh1WUZSM1VudFdpYVNuUS1jZVNrMXdObWFoMm81Q3ViSlV1MjVDNldmaE95aXF5aVZtSlZKZzNMTkppOGtrUEZPeE1VTFQzZGg2YjN5Ti1BV2pBZEtVYmEyenVsQi1pY1JJREN4ZmxUSnppVjhCcXpvLUJsVnp5WU1tX2lHU3d0R1JSbzFOeF9xZTR6OEJV?oc=5",
+      "source": "Egypt Oil & Gas",
+      "published": "2026-12-17T15:32:26Z",
+      "category": "global"
+    },
+    {
+      "id": "a682730a8539",
+      "title": "Salt, Oil, And Chana: Yogi Adityanath's Ration-Plus Pitch In UP Ahead Of Polls",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWJ3YnotWEZFX21La0U3d3QyR1d1dWVpbUoyeFdWRzNiS0p4dlhmTDVXUklZN2xnMGxjQVRrWTdrV29Xazhvb1ZFLVNlcUF2WTZsejRCaTRDQVNpYzU1ck1oM3BqUnFFZ3FMei1BQmI2MjVfY2hXT0RKT0tlNTFZWFcySFREMHprV3pzX05JSk5wV2h2YWV1V1lZQzZ5cTFEUmdLZms2SzFIV2xHWUZ5ZtIBuAFBVV95cUxPOFI1aUU2NkxHYlZCTUZaa3lPRlRxQXZXcGQ4QmVEX1o5QmhkRGlFNVhPOFJPWm1LZFlNRlJIMUdxZnA0d1JzazZrdm92M0ZIWW9yRGhKUUVfTHkxN0JRckxiTWdfcktKa0FRUlVGeTFqNzZYQXFHWDc5QzdoLV9zdW5VLVFzQ0hzUDJRZTJiaEhPYWNudWt2ZS1Ca3hqcVkzZ0sxbEZMYWZXaDZxUGxaZTRYaFc5QlJO?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-17T15:22:30Z",
+      "category": "india"
+    },
+    {
+      "id": "8029cad3dbdb",
+      "title": "IEEFA updates North American LNG export tracker, showing murky financial prospects",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVR4NC0zSEgwOFJ2MklGY2h3MnZqd0I5aXV1Q3NBR2pPSjNMNFluYXpVWGFTVmJFdnphTVFSd3dCY0pMXzJyTUZ0Y2xfNGJpN2VCNGhoYnJfdzlMRVY3Wl9GRlBnbmxnVlBFa0pOajdSNXJMWXlWOFNzYzhDamJlbS1leU15VjA4c3ZuVFk4SUZxZTNQNGhRZmFFRWZZZ0R3RjBPdGVDQUVwMGdU?oc=5",
+      "source": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "published": "2026-12-17T14:51:40Z",
+      "category": "global"
+    },
+    {
+      "id": "3dfd8408fbbd",
+      "title": "India coal mine rescue grows grimmer; 33 dead, many missing",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-17T14:41:15Z",
+      "category": "india"
+    },
+    {
+      "id": "84c1840fc05a",
+      "title": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-17T14:39:10Z",
+      "category": "global"
+    },
+    {
+      "id": "66c6b5497e20",
+      "title": "BPCL's ambitious capex cycle may weigh on cash flows, limit stock upside",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ2U5aFBvMDBweEkya3FrWUFFemN5R096ZGJJcjVtNm1jVzRNS2tMdzBiMzNHX3NkRUliRi03SW01WFV6UjlYb0dVcGxhdGpGYkVjV1ctRU1UNWpJcEFZQ3lKRGZCalZ0cE9hZDFyS0xaOTcyaWJUTzAxQURqaVhpaG9tWF9YQkNXSkNCOXFDZ0NfUFVHa0c4MkF6SnJVVHczUF85S29neGFKYzZ2LWRmME9vX05hM2FFZXg0S2JrYk5XWXN4MDJrTzhNOU44bVZ2M0xyZDljb9IB3AFBVV95cUxPc2FuX28tdTZlLXZvQVFSTjl0Z29CeUYtMF9xcXk1OWpvRkhJRDF2UTJCZk1uMHpJVXBRZ01lMGtiZXNwNUtwcTAzbVBtbmgxcGo5WU1lUmo4VVhncjFucUZVMEF2U25hVFdMaDFyRWVqWGVrQzhLZEQzaUZlTFA1MDhqV3hheG9YbWFyMjM0dm9LQWgweXh2NFMxXzZseUdSTDk3dDMxSXdDbHV4aHl6cElrbjg1TGI0QmFsTE5aYzh3a0ZYSHJtQXRiY2x6STNHSEk5blNxM1lxSTdh?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-17T14:39:04Z",
+      "category": "india"
+    },
+    {
+      "id": "5e2b096cce50",
+      "title": "Crude oil futures (February) are trading higher and taking baby steps to the upside. What next?",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVdoTEowaHktM3h4bFZWWUZPNHdIenVOYzRzU0JQWnZ5NWdBV2VRZzZKWXItNC1jS0lvLVdWY0NGT25OZ0lTMjViUTFHYWNOQm9HQld5a2lKcGhtYkJxa250cnA3c1VOM2dFVXprX2xLeVUwb0p5dG1TcmFhXzh3WWgwLVA2c1VLNWJDSEFpM0dLa0d3VjJ6WTh4T0p2dlpQUHFaVVViTC12XzEyS3dFZTZJY0RSWEZ1Vmx1ZHhIT3VYOHA1WU4zcUVB?oc=5",
+      "source": "investingLive",
+      "published": "2026-12-17T14:31:30Z",
+      "category": "global"
+    },
+    {
+      "id": "7f09de203507",
+      "title": "India widens oil supplier base to over 40 countries as Hormuz crisis exposes energy vulnerability",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmp2blduMHlBUXgxNlFUZXpESmNMY0czWmpfaDlVM3RfRXdzdHFpVndlWDExTWtqQWFVVWtUamYzZ2ozWC1zMTEzNDA1WE5hT2VFTTNuVzZncGNVYnM3cHpYN2ZzbVFaYk5mWjREMmN2cWktckI5VjlZVDVtTGQ4eGZKMVN2SlRIektiTFppQ3pJQXRsb1dLNnRTVWZtR3fSAZ8BQVVfeXFMUGFoQ2hmUlBSRHZBRDlna3hjS25GeFZpYW9kXzFOMEZ1a1YzSF9hcUNYSEVvT0JCUWhxWndUVEpFSjdUQTZvbnlhb1hTYUtXWEVHUzZyYUU0V3RsV1V6XzVGTlBwSzl3WHJHb1JleHFWRVVLLWF6dEdxaFgyVERCbW1NNExFVmtjUlBELVV2WmFjdmxKVU9ueDYwNW9ab1Mw?oc=5",
+      "source": "DW.com",
+      "published": "2026-12-17T14:30:01Z",
+      "category": "india"
+    },
+    {
+      "id": "703dfd906cdc",
+      "title": "IOC, OIL India and ONGC Videsh sign CPPH with Repsol and Reliance for Venezuela block",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcExFNzU0U0dvdHZjYlhfWVh0UjNQSzVoZmpnOE5mTTRUaXV4YnUzSlRPbFN3UVdxSmVoVGotd0tHNVdZeHdxdzl5X0w0eGxWeEtfRG4yQUJvMF80dHNDMVdZdTZ0RjhvU3ZOSzQway1CeTRQalNqeVJNbFhVSGhvZHVvNXRDOEswLXNFSENLMGxqNll2NExHQ1Q4MndWZDRWbzczR1E2bHVRNzc4U0MzMzBsQ1pCM3FYZVE?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-12-17T14:23:23Z",
+      "category": "india"
+    },
+    {
+      "id": "b5e2f96b791b",
+      "title": "India: Nearly 50 edible oil vessels await discharge at Kandla amid port congestion",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONldIMGFrRDFWZVZxOGlsY29haVFPTENkOUNvZHRrOGxxdDdsOEZYQ0NsdE5wTnF4TGdnRUhldmdnTENneXg4Y05qWU80OTdKR296QlNkT3BjRHVTZWpaQUVITkl0MGdyTHNsR0hwS0R6UUdObFhmazhUOXZNSWxfNExhLXhrLWxxVHlyZDJyNUZFM29ES3k1S3hyUUlLaDk3ZmNSdDJmVWlZb0FVY0F3WkNUOGlVczRJYy1hWmxMcjBfQlZvOHc?oc=5",
+      "source": "BigMint",
+      "published": "2026-12-17T14:20:07Z",
+      "category": "india"
+    },
+    {
+      "id": "22b01ee2c35e",
+      "title": "Seventeen Ships: The Chokepoint in Russia’s Arctic LNG Trade",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlFyb2h5SUo0MFE3ZDR0Vm85T2N3N20zODJ5Q2ktdTFvYTI4UXQ3ZTU0UzBoZVJfSjNPclhFaUdYLVJONG0yYmtpakpnNXlXOXh5RVB3X195azR2MXZCY3ltZkxqODlHaDFTWFFwSWx6U2d3YjRZUDRGMmo3aDB1TzlySWQzTVNn?oc=5",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "published": "2026-12-17T14:15:07Z",
+      "category": "global"
+    },
+    {
+      "id": "20493790e742",
+      "title": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0tsT2NXemJwb2k2UnUycUFqSGZCNGN5cG0tS1Q5MDBQTHF4VWIwRU5HUEVzeGN1VTVCOVpVYWtpNDIwTGs0S0VWQVhFVkpKcU1iOHFmUmZjb1ZwME90RndGRjRRZDV0RDAyWDMwUnctOTl1MVAtX0h0Q2hndXFzQ1V5am1jYm52TXh1Q3hZTlZfTllSa1ByMlhLb0YwcWNLRXNVUTFIeVJNNHF1N3lNR2l6WENnUjdqNlZ0Rk93?oc=5",
+      "source": "Kitco",
+      "published": "2026-12-17T14:13:12Z",
+      "category": "global"
+    },
+    {
+      "id": "60c5dd40f2c6",
+      "title": "ExxonMobil takes final investment decision on Papua LNG",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTU1aMFh2YXowM2x2YWZwNnRrRUxTeHZtdzE0VjlSSGVpWVdHem1RRTRVRmhpN3JVd2stSXBxaVMzcWxqNXFNUGF6RmlwMWFQa256OUhHVmtPcXNvazdvbWozaGNKUC1SXzZPU3Q2Wi03ZEk1N2xOQnBadzBKVTJ1aEtOWTNYR2hOb3JVc1RZT0hKbGNJMDNBMG12Rm1WMVU3TkhLeXdWUWxJSzF4OWw2X05sZw?oc=5",
+      "source": "Oil & Gas Journal",
+      "published": "2026-12-17T14:11:23Z",
+      "category": "global"
+    },
+    {
+      "id": "a3dca74fd11e",
+      "title": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2FuLWYydUdBRUxsNTFULW15a3RfNTRCV3BNSkNpVExmd3kyNF9ONWpJbWJJVV9ET2NUbmxKdHZFdXk1RFJaeWJzeG5zSy1ZZDFlUVk3a1ZqS3FrR3NBc2V4czRJVUNFNy1ESFhWNFp3SXVETjFFWHFUc0x4ZlMxSVl4RmkzVUV5NWtHTDJ6aw?oc=5",
+      "source": "Мілітарний",
+      "published": "2026-12-17T14:08:42Z",
+      "category": "safety"
+    },
+    {
+      "id": "db4b7370ecbf",
+      "title": "Black & Veatch awards contract to Alfa Laval",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkZhNGtZOFNnVjZDZkhtM3JJUEp5UWVQbmstVi1lTER0c0h0ZzlLckxjOXdkUUZGN1hPdXo0LU5hbDdHTC1EaUc4ZW9rQW5GU2tCeC1HWHNDdTJvalZyYkxNemlvVk0zSkRDU1RNZkplVDVuZzhsOV9MRFRpM1ZXeEFpMll6aU52dW4zTlNkOWJ3V2p3XzZ0ZQ?oc=5",
+      "source": "LNG Industry",
+      "published": "2026-12-17T14:07:36Z",
+      "category": "global"
+    },
+    {
+      "id": "aeda852c9610",
+      "title": "Oil Prices Rise as Gulf Shipping Risks Disrupt Supply Routes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWhYcGowNjByOFBjazFvRjE0N2xOUjVGcmM2TnliYmF6VFZ6YldOdENDTFpSR1VxdmZzR2VPa0xJa0cxdTlIWkU4WUFWQWdubEFyRmpCcE5fWTM3U2xPcTFqZEJ0TUFfSlFOZl9hcVU1SVFlcDRaOG5zRmF1VU1ScVdRWXNmeXBzVGJ0YlNGYi1GSTZzcHhMZjctQlJrdnMyYjBDcVZ0cGZ2dDFOSU8wSw?oc=5",
+      "source": "FXEmpire",
+      "published": "2026-12-17T14:02:51Z",
+      "category": "global"
+    },
+    {
+      "id": "b1060789b1c6",
+      "title": "Oil India, Indian Oil and ONGC Videsh sign agreement with Repsol, Reliance for Venezuela oil project",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1ZkN25zLWhnYy1kUWV1VThNV3ZHVTVGQ1c3NGlucUVNalBHNkRrUGxfTHJzTnIzSFBSeVhScU81YnBkaGVFUDdIQThIYldHVUZha3FmczFxUndwNU5HX0llWEp5dk1VY3JwdXpBZUNNQ2VnQTJRN2o4ZU1ZNGdwWjJDZDBPaHJBcmo3d21NbG1oMGxfM2xxcm9lMEpqRG5hOXRydUFPcnFVemk1d3RTdkpPVC0xeXdvRkVNZWJUc0hLanYwLXhoMEdLY9IB2AFBVV95cUxPZXNNWTJibXV2ampJMVhneFI1WURmWGlXTU9BNDJrLXdUd1VqQTBxMjRTcDVEd09JZnhNXzdjVG1HR0hVcWhkWGFjRGxuVFpzTGFHSndqaTZTVmNGb1Q2YXgtVU15Tk1xSXhkLXhYeTVzdXZsZkc0T3JWSDVLakk4S3psdmJFQ1BGakpHT2F2RVZ6bTNubVN1ZG1Za2p4aDVrMlhKRHlsUnpUd2M4VUVaYXNpTWNFZTBQWV9xb1JTR1Z6Ti1GNElqVVhlbkM3V1Rqb2lFUk1tRVI?oc=5",
+      "source": "PSU Watch",
+      "published": "2026-12-17T13:53:15Z",
+      "category": "india"
+    },
+    {
+      "id": "949d420c981c",
+      "title": "BPCL-KR wins national energy conservation award",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlJjV01uLWFBS2lwdlFSclVPb1hUa0FXV3RFYzBncDA1MXJVY3RFaE0zeTVuQmhrclVDSElOZ2w4djlWMkVnZ2w2eXhXdFpBRTFsYkZraXk3YmtFUUV2eVNBZ09EM1dHXzVsdThpVFhGRk0zanRjQ0VmeUlRMGdfWDJwV3d3RTNQREc3QTBXaVppUVM1VHg3UnZBZTZ4RXI0V2NPNFRwdWFrX0FxUjc4SEZaTdIBugFBVV95cUxNem5WWVRRRjNEdU5mYVp0WDlEbmZVNnpBNTQ0TEhVZ1d1cmtXRUd6SW1nUkZVVjN4a0VnVmY5cUs1SHJlYnc3QUJiV3hvME9tWXpXLWo1MFZmeEdzcFRBdjl3T1EyLUdqemttUTVQQkpPd0d0eHBka0JaUFJPQmd4VWhmYXpvd0trTnBHVng1M3p0cmh0R0F6MkhCRUpzZUZGeUpMR2pDSG1meGNyLTFIaWx6X2czaDAwWnc?oc=5",
+      "source": "The Hindu",
+      "published": "2026-12-17T13:32:52Z",
+      "category": "india"
+    },
+    {
+      "id": "994829c72d73",
+      "title": "Orlen cyberattack disrupts gas trading, forces Polish refinery to disconnect IT systems",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmpUT2RMQjU4TGZ1TG90ZkI1OXVHaEZWVldXVUplZW12RU42N2pXOEZkbG5lRkpvM3hyOXlOU21pR0R2c1N6cC1JZmdaQ2MyRl9nemx4eURJeEg3bnhKZ1hDc0JEQUZDTzJJaE5wcGlQWFU0NDZ1dEF3c1FwWF9rdlJza282ZmFKbjd4NkV5Yk1sQU8wSDE0MkR3enhrYmVPcFdYSlY0RnZyUWp3aXdzVTZBMFpDMHYtM0xtYjBUbTZRZkpKbThPeGNKMNIB0AFBVV95cUxQOE5jYXlJMG1WcjBCNGJYWkNKbDBjX203dmMwZUpacndjcXJDZ05MSFQwYVBsTGctZkw3WXBRT3ZLeGNQbkl3MlVrZVd4aHRiM2pkR3R1blplRjcwXzFacmlLLW03ejZwRGs2bG9FQkdXUGxXWHlpanZzdmZ3UzlIbUZCTFA2M1JFaXlENUswS21PV2NGdXROVC1SRk5RbjdCS3FUa0l6Zk1nbTYxMUY3dmNEb0M4cVV2V1lVZ3hfVE5ySE91RXNGZ2oyZDVaZ2hp?oc=5",
+      "source": "Firstpost",
+      "published": "2026-12-17T13:29:34Z",
+      "category": "global"
+    },
+    {
+      "id": "b481c9adb1ad",
+      "title": "Oil India, Indian Oil and ONGC Videsh Join Repsol and Reliance in Landmark Agreement for Venezuela’s Petrocarabobo-1 Project",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Mk1lSUM2N2s5Tl9ObTVmeFUyS0xXSjhldUZWQkxxUG8xaUlrS0M3XzhVeHF4emJQSWhxb3ExWGxLekdTUUM1LTVBdXVYUWs?oc=5",
+      "source": "The Newsman of India",
+      "published": "2026-12-17T13:26:45Z",
+      "category": "india"
+    },
+    {
+      "id": "0ec333609dcb",
+      "title": "BPCL’s Andhra refinery to lift its petrochemical output share to 14%: Emkay",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ2tsNXhDNDRVVExRSzRIb2JPc192WVdXVXNUa3ppaUtOV3VJTnB0QjF1NXNQMVpqdjRTOVV6dnBfSDFfYW5tM3luSHhNbnE2aTZEVVYyVXRMaVpQd2NuZHBTbzAtcDBkMGNBTmxGbU1JaWJZUDdjV0tmeWVVYk1UYTdLUE1BZ2xoUzRzOHBXZ0JCejBjeFREV3FpUzZuS1RGYlF0UjlMMnhVRlBwZ01DaGlIczNJT19JdFN3YnkzbUU5WC00djVHNWZpcEVWVnFGbUtXNk1NVE5oWlnSAeABQVVfeXFMT2RBY0NOd0dQWk5odHlvb3dLUTBnN2lCNlYzcXNJd0hMazk0cW52Yl82ODhXTDlCUmVGU3lZeE1IaE9kNmljOVVXU0NqLWNONGFrNGNJTDdLa3VDMkpCNTFPeEpxZmRueTNNM0JmeXcxamlXY1YzNmUtWnUyWWVtSm9iTE5rZElCdXR1bGZ3U3JLOFFpdlR5eVd4ZzZyVllOQnA4MjNLNWJjdTNBeUtBY0pvVms1ZnRycWlXZkYya0JsWVJMM0d3SS1xZGZ2T0k5NlNseXhPVXJkZkF4OU1KSUg?oc=5",
+      "source": "ET EnergyWorld",
+      "published": "2026-12-17T13:25:43Z",
+      "category": "india"
+    },
+    {
+      "id": "c95391b63665",
+      "title": "ONGC Goes For Samudra Manthan To Tap Oil And Natural Gas Resources In Deep Waters",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWhsZS1SM0dtQnZWeVBGTC03ZTVCamx1TlVTZ2VHYW5rUEl0aW5kTm4wVW1yR2JfbDdtN3I2SEVHZ05TVWdueGZxWS1HbjdKdXFiVWFsT3puUXVpczBnaUt5U01OeWV1TGFUQnhJOWYxYzdXVGUzbWEwUXN1QnMzUFJRUXZGYmtuTmRrYTE2cjFoZXNHVnNuNWlXWXBvSHQ4SGpDUWY4bWZ0WGdrWVY3cWFacGlyLWh1SDRNXzNCNzNCYWhNbk5QVlBlUEdjdTZsQ2R4Y9IB2gFBVV95cUxPMHUwdzJ4S0pYVlRLVGc3X1ZCVDF2bkQ5dkQ3WFJtMXlCTEhuQ2NjcnJtQ0R4ektxTUVRZDBuSzQ3dUtYTTkzNU9fc000U25MbWJ2NklJWm1WVmRsRk1XRU9tVFNTa0FJWXhWNTFCd2x4eTBCSnYtUmk5ZnNISjZTVWpzVzFwQlJzRDhTZ0d2T1dwNzdVUEF6T1RwZ2RxN294X0xXSktYaWhvY3N1MjhRMzZHZEdxRGs4VDJZMVQxR3ZiTXJ5b1Fwek1aamE3MFdNVFpOVTh3eE4tZw?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-17T12:59:55Z",
+      "category": "india"
+    },
+    {
+      "id": "10ba048a6749",
+      "title": "Maruti Suzuki Cars To Get Serviced At BPCL Fuel Stations",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT3ZtLWgxZlVRS0FoRFJkaTFJODZBaF9rdW9RbnBvMmM0UF9FV0ZLM2dILVNLYkJfY0xzekJjN1FKY3BWbS1ZN2VaUTNCVWpzVmNjdDFpQ1AzT001VkdKTEhERERfMkE1YVZnQVJSX0hIckNJLWoyd0lFSk9FVEdmdFZlTG84OXRZSTd1UXpQc0czX0thTDZsM0h5U3BBQdIBowFBVV95cUxObkxQM1RjVzZHMkYwMG53U0dPV3VnZ19HcVV1UnpTMFZraHBfNVJvc2tpYVdjend0djFCSXFIVkhtbWNOb0RhUl9paEl4T1p4UEtiOC1MdWpGdDhjSkppNUFocHE3am11endaWl9QNndjQS1uZ3piX016alRFS0pSQVRSM2ZJbWhBazJGd2JlZ0ppWmtSOC1ESy16MGxJWlFhY01Z?oc=5",
+      "source": "Overdrive",
+      "published": "2026-12-17T12:40:55Z",
+      "category": "india"
+    },
+    {
+      "id": "0c4942b3a0f1",
+      "title": "IndianOil, Oil India and ONGC Videsh Sign Landmark Deal to Revive Venezuela's Carabobo Oil Block",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1pxMEFJYWR6VEJEdXBQYnlzZ1BTUngzTVFVUU5WOEpXQmF2TWktczhzbE1nODJPSGhOM2Q0aHJuNjdYSUk5UWVYYndSRWRrQmd2anBhaWRPYU95ZjBNVnQxcU9ZQkVzNVBXQm5DZ3Y3VmF3RGw1c0c1LWM0bWdWUVVmY0EwTURRTkJLY1JreFQtYlpZNldvdE1INzU5M0FRNGFDanB0MGN1VnRt?oc=5",
+      "source": "Indian Masterminds",
+      "published": "2026-12-17T12:07:30Z",
+      "category": "india"
+    },
+    {
+      "id": "abfe9fe1035e",
+      "title": "Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff – How did top commodities perform in 2026?",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejJ2Z1BaN0QwbUxJdTcyNmRod0FBTjRzZkQyTGx0MlllQ0F0T2t1MHE0R0RHZnNNZ0I5dE9vei1MNS1LdHFwbGw4LXJNNkZmbV95RXgtNEx0dm5FS3BKN3kyeWsxZ1I2TEpwVUVXMVJ2bUlubThzeThONWNEczg3R09PMVhRam5EN3pGQ2NZSEZXT0JPeGMxWGlZYjZBbFJTaVZpN0hiSFFMS2F2T2t3dXJnQWlMTDBOWlBaYk1ZeUZ6S2o1NjlHQTFWaDlxQ2w4SnRIY2ZCcVZBcFpreVcxai1LRzYyN1BIZVFOSzRKMHF5SjZ2S1ppQmFZUElvc2NEMkQ2dTlmelNHQjA?oc=5",
+      "source": "Upstox",
+      "published": "2026-12-17T12:04:18Z",
+      "category": "global"
+    },
+    {
+      "id": "e79030a07726",
+      "title": "Maruti Suzuki Partners BPCL To Expand Vehicle Service Network Across India",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHpScnZ2aUExTEh1MGN3QzI5UkFJMlVYSzNGZjJGUWp2UjNLZEc5b1lCcy16djBDcjF1VlpULU1DQnZBS1pXYnkxMEtoenR0anpvbnJheDJUSnl5enZBMHNoR016YkZWUzY2c3hrTUdoMXBnUjBNb2FTVmNfck04aUw3N0dNblJCWUVxTmw2U1l6enVsVVR1MFo4UU82WHpvRElmaA?oc=5",
+      "source": "ACKO Drive",
+      "published": "2026-12-17T11:53:02Z",
+      "category": "india"
+    },
+    {
+      "id": "8197f0e56b87",
+      "title": "AG&P LNG imports fourth cargo into Caip Mep LNG",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXpaUlhoemxXS2V5T0pGMzRNNUFNdUxfTUNVeXZwYjB2VkFVUWhvNmV2SFBqUjNacmxPZWJLTlpNd29vVTNmVldpS1Z2VEo5WVRTUHNjcHdTSnZhUnUyem1GUmpicnJvRVhQUHg2OFFzRjFaRm9KZ2gyTzk3dnRHOGc1YUNUbTg4MlBZNHo1OEdDd2lLbkJqSlJxVDJDYkdj?oc=5",
+      "source": "LNG Industry",
+      "published": "2026-12-17T11:37:42Z",
+      "category": "global"
+    },
+    {
+      "id": "6204f0a84504",
+      "title": "Reliance, ONGC Videsh And Spain's Repsol To Jointly Develop Venezuelan Oil Block, Eye Crude Production Rise From 7,000 To 210,000 BPD",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNalhjZUZoWVRhU2FFRkQtNEM5MWhVM29jaGdzVTFUZVVhdUxOMGFvM05mUEptYkxPTmk2VWhwUlVrS0tqYng2Ym5meDBrNUhVb0hpcXhUUWxpcE1BMnZFQm1wMUJraFJfZFcwT0JuYWRrSG83Sk5XaDNLbVl0TVdrbFJ4MzhaRklMb1pzWVZ1QmhHRWduX0xzZ000dWxRUHgxUUJybmxWMGRicXBhdi1lMmZDaUhFeHZUd0VoN2dnbkhfX1U0WUFJM1dNNmlBcllYaFVfRUszVEhCWGRyeXU4Yk0yUmo4MEZ2VmFTTjQ2NNIB_wFBVV95cUxNS2JaRWpqZ3J0aC1EMlFvTnE2bEpzNHpjSkQwU0Q4NlFDaHRIRVZVS21BQkxQSzZMM1dnQ3MyRUNwMWthcFFJVFNHVTlhODdTdllJM193d2dvQ0RfNkgyT2I3Q3ByUzdQRzJKTV9kX0d0QzdiNWlSSTBqTTFScGZmRXB0ZXhaZFdnQzAyTVc2d1dtelc4UWY3MExVcWpxTmp5YzdhSTVTMXFTV2tPYzR5TUs5a2FVNzYzMzVsZXd3Qkp2ZUxKTlJsSTVrQ1FTNFlCVUdMWlhnSHktam1JVU1uLWh6VmtmLTZ2OVBBRGJ0N1k3RkFURzdrX1JyMFFKeFU?oc=5",
+      "source": "Swarajya",
+      "published": "2026-12-17T11:15:12Z",
+      "category": "india"
+    },
+    {
+      "id": "6ad553435280",
+      "title": "BPCL And Maruti Suzuki Partner To Expand Service Facilities At BPCL Outlets",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdmFiQTBXQWVMWDJWcXBEN2FMVTU5UnRzZGNHSzFVNFBQUzFuWHFuZGdKQmF2dFE3b0g0LXAyMG1KMC1RdmJ4endXd0dTTThid1d2bkwtNzJlcDlLNk1ZWFZrYXRWeWtyVlF1bVo0QXoxLVhQT3BHajhja0JEUUktQm14cFdPV3ROVnZYSmJUckZpNDRYY0UzdnVQZkdTN1l1M2g5VExpb0ljU0E2ZHc4YlJQMjFLWXExRXQyUEhieVRDODZSMzc2OWpPQVAwMm4zVG81OVdPQjVYRmhUSEE?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-17T10:53:35Z",
+      "category": "india"
+    },
+    {
+      "id": "fd84d7adc168",
+      "title": "Reliance, ONGC Videsh, Repsol Team Up In Venezuela: What's Behind The Big Oil Bet",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaU5FelBlQU10ZDJWNWREUndLWDR1WEJOMlFacjFpUmE1UHpDbC13OFI2UV8zUkpScFI3U2JydVRpalBERzJDQ0dVSlNWd09NeUhHdHVldVpQd1drSGQzbG45NVFYVDFhRTl3M1Y5LUwzdTZPazIwcW9MRlVYb0t2QmtrYW5NY0lxOFFrLXg3RUllTDJhT1p4d3h5TGljVHF2QUd0VUdGVkFlcHJOODRJNm9LeEVydW5Fa2tnWkNsQdIBxwFBVV95cUxNYTdNT0NmTkJfdXpFcmd5NGlJdWtZZVJZRGxPeDVtbjVwLV9yTEhRdW9YRFI4cWdqWkpYS1RCX3NwVVNlN3l5VGo2c01uNGJGMG9fVUdCV0gybks0M3RXOWc0MHAtQ2xia1hrV3RPYVhERTEtdFpVR0hNSUxrV3IzUHdnc2ZMZTlDRmRNU1NxTFY2eUZzUU5tcklZV0xQZ3lVUko3dVJIc1FWRnRicWZWalMzSXFobkpyaUhLTUp6SkZ6ZjB6aTdN?oc=5",
+      "source": "NDTV Profit",
+      "published": "2026-12-17T10:37:49Z",
+      "category": "india"
+    },
+    {
+      "id": "9017342797a3",
+      "title": "India-US Deal May Increase Crude Oil and LNG Imports, Open Fuel Export Opportunities: S&P Global Energy",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2djNnZZM2F0S2J1QkswaFl6WVJqWERWX3I3M0hrOThtWmtKOFJnSDFwMDcyMXl0cEZXNDJ1emZFU25yMGoydUFLN1JwMzNCM0FlWUJvOG1icmFwdklUellxU2pITy1mcHNOMll5MGZRN2tkc3p2X0I4aUxxUkxVbnJVeW85d3lNUnBOWkRqNVNENnduN2tybDc1N2ZldlV2T1c4U016WDlvNFNFRGhhbkRNejJfZnRELTYyeEcxeDRuc0RLNE5DcmJ5QmNYWUlnN0lOaWRBNjBjWDlKbVJCYg?oc=5",
+      "source": "KNN India",
+      "published": "2026-12-17T10:33:05Z",
+      "category": "india"
+    },
+    {
+      "id": "114c8ae1c2a1",
+      "title": "Reliance, ONGC Videsh, Repsol Join Hands to Develop $7.5 Billion Venezuela Oil Project",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSDJPUzU4WEVzMUxQZ3JRalBlZktNZTZRV29WczA0UE00dWlESGQ3X21VREhmMzFJendkdk1ITTRQUnZ6dEs4eTI4VFFaLUJhM1RZa3RTOXQ5T0lDeEZydklxdnlyZFpSR3pXNHdrZW9oREozNVR0Z1N4SjhfYXhUbW1FQkNBNktFQUItcThvMjlBOEVZS0dKNUNkZTJKMXVmbnFFcktlTURGLVZJeVl5LTRkODFyNGg2MF9aYWxVVWxxcVhDT2RBWndqSkstdzRQeGlFVlREdXdzQ3NBbWZBZzVVennSAeoBQVVfeXFMTmZfcVpxbTgxNUxlc1pPNU9fQlRUSHRyRGV5bS1qcEVHWS15V191OFVKRHlPODVpSjhONWNjZDJNT0pSUDRDLXEyUEYyUHRtUXV3b0NlLUJHa3Q1WGZhQ1NBeXBnYk5vdDI3UTg4SzJia25qeUlrTGRTU3N0anQxdlgxeFdsR2dub2VpRl8xaEVSUEdYdjdNQ1AyQ1I1N1VvVW9NTU5xYUVwMTVvZWlTNGFEamEwRDh5RnZOeWxaYnhGRUFDdGNpVE8xTWpFaHpLa0FYaUtsTEgzV0NDeXdqSk9JeHVtY29fbEd3?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-17T10:28:57Z",
+      "category": "india"
+    },
+    {
+      "id": "494c805b1700",
+      "title": "Oil India, Indian Oil, and ONGC Videsh join forces with Repsol and Reliance in Venezuela",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUZoYmhSRFhNdVVpT1N6UHB0bmlvalR0dzBpZzNrNXB3cUZfQmRIaEg3djdMR2dRazVkVHBISy1zVUNOdXpUUXpmN1NUeDRjZjhKcHI5UlAwQVAzeEx4dklDOTAzNThPalJpTDVRbFc4bmJ4ZGQ4UzFkV3VZdzBkeC1UbFFjUjVtcWQ2YnNvVU91VjB3dndFa05jbHpMSkFmNkpXQXp1QmlCaTB1ZmdOUDF4R2NqaGlkNW52Q3YtbTdFSGM0Y0E?oc=5",
+      "source": "TaxGuru",
+      "published": "2026-12-17T10:25:49Z",
+      "category": "india"
+    },
+    {
+      "id": "0b903745dad5",
+      "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-17T10:22:58Z",
       "category": "india"
     },
     {
@@ -23,7 +327,7 @@
       "title": "Brent jumps as tanker attacks spread to Fujairah and Basra",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVEotdkZBR1RGRTZ2bWpocVIzSnJrWXlPUncyNmVvUjVPOGhiWDc4dEVJRFAxUk53cU1GVklfRktPN0NLSkxHVGNhcGtvdk02NFhuMWdyTWozSXlZUHNtdnMzZll1cmJSQl9pNnctOVdqWXp0WDBVUFgwU3d6cGFWU3JGVEFxX0ZTTklYS1E2R25sNnR2anJSRmhn?oc=5",
       "source": "https://www.engine.online/",
-      "published": "2026-12-17T10:03:31Z",
+      "published": "2026-12-17T10:18:05Z",
       "category": "global"
     },
     {
@@ -35,28 +339,20 @@
       "category": "india"
     },
     {
-      "id": "534a0e46f65a",
-      "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0MwZ05JTEFDLXRwc0RraU05T2Fab2cyVzlyVzByMFdDaERFa2dxV2kwYU8yRG4tZU5ITHlEVTcwM2pDQmgzNDJRZ2hEV21YM3hTeVJXRTZJblRsclppckd3Q00wajVLdWNCbmE3Tk16QnhWWmt1ZjBXeV9tQ0F1TFQ3QUVYZHFaY1JmMnUwVjY4NGYwOGhheHZCdnBEbUxuX0dWejJZLU52bkVrN1RLMEhzemZIeGE4QVZJWlVWelVCSW_SAcgBQVVfeXFMT1RpS1liUkJpbG1BVGlJMVZfVEZPUGpQNFFnRzdScC1XOGNqby1PVjYzcFQ4Ynlhb0NSYTh3UFpUaWhZVm1GUHM5RXpmbzdoc2FnZEtkckVJVnpjOTdCcW90RHNDaTdHTnB6YW1ESFRUb08weTBlZFRYWUVMV05rY1JKbDBreWt5NFFwWmxkSGR5Vjh6SGM2N29oWUh6LXpMRE91ck0tOVN1b1dfUVBYSWNZZER6UU82WlNYd1o2MWRFUi1zMlFXX2s?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-12-17T09:45:00Z",
-      "category": "global"
+      "id": "ada8555af6d7",
+      "title": "Oil India, IOCL join Reliance, Repsol in Venezuela Petrocarabobo-1 deal",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHViTUR4LTVHd1dfb3U5YnZVRUVtbnhQRTJVOXdtazJTYWNsa0ZqYV85ODVFZ0R0ZkN6WjBSaXBBT3ZqblAycVkta1ZwUGRWajdLSnN3NWRCM1NjSlBhWUdLVEJmb2lyT0Y4eVkxVWRYRmdnaFB2blpIYmxWS0JUTEJvd0Jqa1lOLU95R3plWEpKSXVrY2ZiX1VtS25kWWRIU0E3Z1ZKMEk1ZDRldDE2ZGlwaGhkWXZTNzMtU19B?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-12-17T09:45:59Z",
+      "category": "india"
     },
     {
-      "id": "5d5ffcd291e3",
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-17T09:43:17Z",
-      "category": "global"
-    },
-    {
-      "id": "b53438ce140a",
-      "title": "ExxonMobil-led Papua LNG project gets greenlight for 2031 start-up",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhJVDNaV054WW5fWEU5TlZxR1VGS21Fd1VTRGs1a0R0OFo2NnVCeFU4UjJnbUJDRm1NbXpCck9HbVFqMXE1cFVBN1h4SzRwUkJ5cHpLMzBIWTAzeFpaUmpiUEUzamNCa2NLdDVwa1JrQ09pYmw2Yk0zSmpxT3NDRGd4WVdUVlNvNEoyODRmTmJvRzVpUzVFcEJ2X2tfT0Q2V1ZBZnRtNmZ4VHNCVGM5SkxVdw?oc=5",
-      "source": "TradeWinds News",
-      "published": "2026-12-17T09:36:41Z",
-      "category": "global"
+      "id": "09afe8b51f62",
+      "title": "IndianOil, Oil India, ONGC Videsh join Repsol, RIL in deal to revive Venezuela oil block",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcDNRVFJzYkFYWThuLU1BLXM5aUFDYVFUcHRJblBkcGV0d3hfSXZYTlN6SjYzY1d4M0RlMmwtdHQ5OEhUaXMxbkZpaTZ6dWlwN0ZjQmZFUmxIRnZYOFR4clNBeGxTRHowUWdOREM4XzROWnE3N21WTFZpNVdtQ2Y3eHZCR2QtQW8yaF83YVg2ZkNWTXpBam1JaHRrYkV6QUFnbFlKVkw1QnQ2cHlzUDFIZE96S0kzbVFjMWVycWhBTXp3eVdEY1N5a0FHcUF6X05ValhoWVREbG5hVmZJSlFTY2pzaG1tV1ZfQUNiQtIB8gFBVV95cUxQRzRzN2VjSzk2Y0tBTF9rZkVaYzRnUTU1dnhmWUhIdmRMXzg1WG5LU3FUdmJPd2VXVWZTU09GS0JxYkRfaVMyTkx0NTc4S2JjRkx1Rm81NlZxLU4tN2puVlh1QXhDOXh2YjFjR3VoLVJEdGk4eWJFM05NaWFlNDRjdDB5OXpvM0Q5SHdlOENWVDctNzRmb3BVbWZJdl9ZMm9mODh0b2Z3OWE0dEpGaUtENVM1RlkwWDFSSjRCSjhRYXpfLVZLVWJMLWRxWXBReFB0RVBzdHlZZGRUYnhxSmNhZWF3SERwVE44bGxQbmRDRURvdw?oc=5",
+      "source": "ET EnergyWorld",
+      "published": "2026-12-17T09:44:00Z",
+      "category": "india"
     },
     {
       "id": "89de81dc21a1",
@@ -64,14 +360,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUmJFbWtwUURHVUdNQ1RRbzg1UXcwQUhrd24zN2NXcjR2MjlIenI2blFCaHNWaUQ1b2lvZnRjR3hlZy1iSDh3ZHJrZXd5OGtsc2ZzSVlLbXBwd3QyZVFYeGRRcnFSQnN4ZnJFUVNtRVFVR09fUnFVd1F2Mm9Xckx6bTh0UndiTjhKWnFDbTNBM19pT2UyYUlydlJiSnZjdGxjclFyRU1FQ0gxdzI0ak1zclJCREJnUjhxdkR5aVVUUEkzWXV4eEQyQlhjYldHSGZHVklzdWtOMXhHTTBT0gHqAUFVX3lxTE1Va3BlVklwdzNTa2NOcHk4ZUI2RDVzRFFTMW5lZ2MtQlB0VVJ0X3Z1NlVWeUlZLVptd0tNUGFnTXhPQWVPQUYtc285N2lvZUtEc1drNmNOa2dudkEwX3haSk9VWnRrNHJ3VTRrcjAwYWN3YkttVTJkSktnQWlfOEFOWXRKb3pjek5TUkZvRlpIazZOZmswQTUxTDJlOTRLMXpZYjR2SEFMM0c3SDZJMWdxSThEQk1nVHpfMVJrYkRjRnFiYmgyTXdhZ29TWEd0d3c3cFdEUC13em5IdFFtVk9vQjd5WXZHbGNCQQ?oc=5",
       "source": "The New Indian Express",
       "published": "2026-12-17T09:35:31Z",
-      "category": "india"
-    },
-    {
-      "id": "90bf10c467e1",
-      "title": "Why is BPCL down 3% today? Jefferies sees 29% upside but Motilal & JMFL flag risks",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3RlY1JvdEplcDV6cVh6X213LXlPUnlJdlhkdkFoN1BWVFY4Mlk1QVIwT01laTlXdFloSjBXVXpibjNpMVRxdXdpQko2OS1EWkRGaTA5dmJHZ2NabzA0eHJad29PbGE0MmhWU1lzcTROM0JFb1F1MUZpQjhCSk80RE5TdWJkbTBIbU4tZUZMQVJqTFJwUHJMcE5DRGF2Z0h5T2dsZ2JWQUcwZkQ2bF9qVzhSNDdQenZLSXl6ZWFtMndGM3VtSFB1R3d30gHQAUFVX3lxTE5MT0F1NnVyUVFGb1hOLXRnWk9xSVlzX3Ftd2xwTXhPcGg4MDVHWERHQlZBTkVLanNQdXFDemQ5YWktZkdOUHQwU202dW1PZkNUTjc3ekNWMDJ6OWF3Y3pkeF85dUhKMEdWZ1Z1SjdNRnVqVWxWRUthQjRkcTU3Y1NuMENJbGlSS2h1Vi1tVW1qMTFxMWZHOHpLQWN2czZ5bk90LS1ob1YwNm1KQTczY0lyNTRMUVVYa1lEUU5ESlBabUNNVmtVc1BJaS1iVmdxenY?oc=5",
-      "source": "The Financial Express",
-      "published": "2026-12-17T09:32:38Z",
       "category": "india"
     },
     {
@@ -83,35 +371,19 @@
       "category": "india"
     },
     {
-      "id": "9df9ce2c1019",
-      "title": "European Gas Prices on Track for 13% Weekly Loss on Improving LNG Supplies",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmxIR1FpQUdrbzRFRHRweXVjX3FEMllRa3Q1djkxaXdCRTNaaWFWVXpvR3NKa3dzdFRlb2wyZnhGeWJpYy1SNzRPVlhsV3hIWDJlMHljZUE3UUFYcFNDNk9VbEJiVHlWaXhyWndvaTFsd29tVzUyNllmSjRzeG0xVG5zSDY2Qm1McU04N2tnaGQ0X2EzR2JET1R1aXprZVE0OVFGRUp4WUN3bk9MNllnZg?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-17T08:58:00Z",
-      "category": "global"
-    },
-    {
-      "id": "9f72f72c0450",
-      "title": "U.S. LNG Attracts Another Japanese Energy Giant",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWozcmRQWDQ4RmVfU2FmVEMzRjl3dnRvQVZUZVBKQWhHcE02TWxUU01Mb25jcm1nTmZ3aW1reTRfYU9rMjY3Y1h5dEs0bS1rQ2ctUkM2SFpjd0tQdjdLNzZYYVV2c194TDk4Tlc4R0RlWmd2dmw0OFdKQWoxOW5ROUVGSmkxT3JMWFZFRWVJS19RbUpVUnlaemdiTUh0UHJVQVJz0gGoAUFVX3lxTE5ieTBLbDlRZjJGeEJ2QjF5Ym1tTXF6MG1xc2pIM0ExVmc4cVdMS09lbkFnb21EeTN6cW9GRHNUSzF4NGV0UEkwNm9RdzhIajdveHk0dHpIQ2ZwcnFQUjlEaEhPdTREWEZ6WjFhUFJpODI3SUNXbzVITUZ3ZFNodU1UVDdyUGxCQ2RzSlFpY1Fza25JTUR1T3FBRS1uQVFiOGtCYkF2ajI4Qg?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-12-17T08:30:00Z",
-      "category": "global"
-    },
-    {
-      "id": "e218988d77bf",
-      "title": "ExxonMobil moves forward with $13.85 billion LNG project in Oceania",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUlrLTVaSTNzNDcySkVzZjEzUHRuOW10X1dPQ0hzd21rSzFQOUVQMUJjbS1kUE1ZM2IyekRQUG1QUnJSX01IN2ZSMFRhVTNGSklUbnl1X0s5ZjdwdnhrYmJSUmJpblNwNWZPNlktUTRhOWJRNHRocmdNU2ZmaURCaHp0N0d6ZW95OTJaWnFXeVhWcDV0Yl9PUzY5c2JVVHllZXQ2YXh2T3htZC1kY2ViU1NzcEE?oc=5",
-      "source": "Offshore Energy",
-      "published": "2026-12-17T08:17:03Z",
-      "category": "global"
+      "id": "5d5ffcd291e3",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLW5xdDNMRmwzWjg0VEptRHZmbzhELUw2UVRBMmlyYmhzOGkybU5EYm9ZVkl6WXlRVkNPbnYxbWprM1NrSGdSNlloUmx4WHdzb2xoeTAxakk0Zk1qSFU0NVBMaV9nR1Z0c3RYTGRGdG9EM2lwbGdqRzNoS2pLamFGeVpVV1EzLV9BR0dvckZ1MVBhcFNkRDQ4TUtyOWtwYlpNcE41cFVublBiRklFX2drZjNWdXI0b3dDTzN4RkRkbXJtVzNJdzJsOWhPQ19iWTh2OTJkNjRQMG1oT0NE0gHiAUFVX3lxTE9xa2RuTEQ1VE83ZGJNSGVmOVdubllYRnF5dHlEQnh4b2dweDNrNnMtRnFJQngtb2taX1gzYUFYVzRHYlpjbFNiSXlmQ3c3U0dmM3V2cUktZG85NnBtTVVwc0hqTmZMVnBpLS1aVzVOQnJJTlVtQ1lMc3Z4WXZxd1NCNlNWenpNS0dsVFcwb0lpZ2VpWEZCUngwdVEzdlIxdUYtYW5zeXh4REJSc2lDQVhsZ1pHWnB1bEtCeDJYZW42OFM1UFk1Q25RMXUxWC03NFVCQXlVeFlTWFROcU9jTjlhNHc?oc=5",
+      "source": "ET Auto",
+      "published": "2026-12-17T08:51:23Z",
+      "category": "india"
     },
     {
       "id": "7bcfcd844af0",
       "title": "Final investment decision on Papua LNG",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2Y5Y244cVlGNlVnWE1ZRFlvd1ByRldoRzJ5SFFBMm9ZS1J6TTcxRzh2Z2RHeUdCUzliOHdoLUJLVFlnMExDRnZLNU1jeHpvMllZOXBFM1RyRVpLX3hSVDVkbG40MzRhbmNYNVh6WDNmQjBhaTQ2cktkY1FGclhnbGxyYUJacmhfNHRPejlVXzA0Y1BBWG8xWU5wS1M3b3R0YzNTU2pvWmp0X29NUWxfclItbDR0d0gwZGtB?oc=5",
       "source": "ExxonMobil",
-      "published": "2026-12-17T08:10:44Z",
+      "published": "2026-12-17T08:11:52Z",
       "category": "global"
     },
     {
@@ -123,12 +395,12 @@
       "category": "india"
     },
     {
-      "id": "67a598deebdc",
-      "title": "PESB invites applications for IOCL Director (Marketing) post",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUjI4RmFoWU9aUDZCeEw3SEM0M2d1ME9QV1VoOXJwR1NBb213cmtjNmdkZlhfWFNsZG15VlVhSkJOTlNqOWl5bFI2TTNRS2JhNi15d0JPUzNvRGFQQXhNRm9hbG1TUTZIQkJ5RHZ4dk5SWUZTX3BCMDg1eGROdmJreFRkQVpybktaOGc?oc=5",
-      "source": "Legend Officers",
-      "published": "2026-12-17T08:03:28Z",
-      "category": "india"
+      "id": "b6d3766fa960",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c3BJY3Y3Skt4bHpjME1SRjVXYmtqRmpLMnJhT1o5SUpZdnZ0dHZKYVVNdlpCOF9zb0hobFVXYThlS0JHNVFDdGo0U3Rsakdyc2N1QzhkeXhEd3B6cVNhbGNUQkZVV2JBVnoyS1NtZWRHeDRGVUllU2Q1RWJYd9IBgwFBVV95cUxPTVlPVWw3ZkhvTU9JZnhMY2R2YVY5YzY2QjJPV0M5XzlKdUtGQjJHTFY4OEtTd09sbUppVkpVb2VxSEJqTkt1RjBVY1BtT1VQOUdJRmhTUXd6Z2N5MTA3d3k5U29wVTJYT3NFb282Sk1aR0RQN1RLNXlFZmZDdG0tX3E2Zw?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-17T08:01:06Z",
+      "category": "global"
     },
     {
       "id": "fe0f409ed43e",
@@ -139,19 +411,11 @@
       "category": "global"
     },
     {
-      "id": "03e91c2eb31b",
-      "title": "Reliance, ONGC Videsh, and Repsol sign agreement with PDVSA for Venezuela oil project",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdzZjRlF5QU5QTjlENk9qSGg4TU9lMm9oYlZWcXNYVjN0M245amFlRUpXUTdlUVlXRzFQZFhYOXo2aTJuOEJfYTJwNm93el80aW1Sc0c2d1JuWTBaTzBwbl82RFg2aDltVjhrcTFsZk9heFl2YzBZdGdDY20tVDhORUhGbUpESHN0WjZPYnlJUzV4RmE3d1I4a1dtWkZsa0pfeVJRRlhYU1NXNVRGWkJDdF9paWJpX1hxREQwUGxNTDc1X2d3TDV4T0Q1LS1EUdIB2wFBVV95cUxOSGJXODJYVmdyZkowaVE2VEstaVFMOUhfNTFKcnhaVzVVbEE4aXRDRFkwQXRLei1GeEw0MThmcWZ4N2tBZEg2bHN6NlQxdFd0VDBsV3VJeDVlS2FrTGZjUFZMX3hzek9TQjVuazFSUk9LVVB6ZkExaUNtbXRvN1MzX0VSWEd2bGk5VFhvMmhLc2F5QkZfV3dDYTNHOEJHNFVYcEo2NmhmS01RYWl4NkwyRFFnRW45dUluRzZPTkJyT1RrdnlmM2ktR1NuOUk2MzZCRXE5LWN6YTlCNTg?oc=5",
-      "source": "Fortune India",
-      "published": "2026-12-17T07:34:49Z",
-      "category": "india"
-    },
-    {
-      "id": "6ef423ce2df0",
-      "title": "BPCL shares drop 25% in 2026, but Jefferies sees room for significant re-rating. Why is the international",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRmlvRW9iTG0tWHlVUElocC0tT3lma3F4NEg2S3RtRU5OT2FYTElCeUpOMUs1eWxoTDJnaWYyMktzbWRXOFJPUk9BejNEdTdyOWxOem53TnNTSFBtMldsVUJXcW9ZellfeUpFWG9HR2pQVEc3T3VuWnl6d0ctU2ZGY1d1U091eEtNXzhUZUhiQ1B4Wm5DRXQ1QzJQTjBfVjVtbjNrN0tTdWl4N3QtMllJM1RWZGprQU1XSlNNLWdzZldjaGpodmY2UW1vam9YSFVFcEJyN1lrNDF0cTlFNElKN2xwc3l2VHNmSk5lNGQ1Uzk2bG9TSUxRM2FKVVBUWHpLOTNUOUwxRkpfTFdjZ2R3b2U0ODJxSW9zR1FjZmhKd9IBpAJBVV95cUxQU0E0emgwb2xvblM2d1pqUTZTYWhjZ0oxWmozUU5MVHhHUUM1QktzY2F6eHR3U0p5RGVRaFlvQ0NOWElpdmZ0Q0dBbnA2Qk5UVEYxdVhTamctX2dGR05ZblB1RnFleVJsUzFhS2ZqLW54ZVc3TWtFejc5Y1VwaEJJUndrTjhFRzltc2tHZTZxTlZJdzVteWJ0UVRsNm9aaUstZG5fTXZqOUktSG9LNW9pa3VYR3A1akRJZi1DY0paM3dMcDQ1MUVoenYzeEI2dFhXb1ZSbzl0TFpaLUl6M3FDUHg2X1RWMExyZE5CdGFWVllpLVJBb0dOWS15b25vdmpKZGZWeGhTLUZwMHZzOHM0dWRfaGFZcXRZVVVWZHctUDJ6U0df?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-17T07:29:54Z",
+      "id": "8c2f739ce101",
+      "title": "India's Reliance Joins $7.5 Billion Oil Project in Venezuela",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVJiQ3pMdVJSLUR4ZzVBTlBjVkFNLU9faFkyaUVmOXNtZW5QN0NTUHhZVE41UW83eWdnS0VDQ1c2SXlINUYySDUyUlhBQ0JXUS1CYXlsY19lZE81QWhFT3R2bHNGcnN5ZG1FcklLWDR5WC1Hb01hTmswcTNLR0VtRUZkVVJYN0N1OC1IU3EwdllmdEFZUmRNazhDWXBMVG40V2hDQ3JCUlhaZWxkSzRhUE5xd9IBuAFBVV95cUxPYzM2c2ZPOFFEdnNDQjA2Q1AycWczWnhhc2RBTl9kUy11T0o0cTAyNGxIbXdYdDJzc1JHaTVfYWMxZTRFNWpCZFFMdHRLN0tLT2ZVTTBKekZNdHhyMi1OUHZOTVJNWUFEdTZyQkJDMnozdy1OYTZ4ZWQ5X1JuTEsyLUZDNzBwRm5fMDh3Y1UzMU1VWkppX3FGZnpCdExucjZZSVhmZWNjVTcybGNheWJuLVRSd2l1eEhR?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-17T07:30:00Z",
       "category": "india"
     },
     {
@@ -161,14 +425,6 @@
       "source": "The Hindu",
       "published": "2026-12-17T07:22:42Z",
       "category": "india"
-    },
-    {
-      "id": "7d2ad03f8ea9",
-      "title": "IndiGo Shares Fall 2% to Emerge as Top Nifty Loser Amid Rising Crude Oil Prices and Recent Flight Disruptions",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTmxTWC0xSGliNEtNamJjd1lyakR3T0FPME1HbU53TGZzUWVEeFI0OTlHak5GbGtwUGUyeDNDVnM3dzhnZHI4eExhTzJScDNKUlBrNWVXNVhabk9hcWlJd19uRHNkUGRjZW9sUXRyV1QzMWhUeXcxOUdBZHl0dDA4YjJJOC05VnpwaElDYlZVTjVZZXBnYURGdVJBdUZESEdlODFNYTV6c25zSDh0MzdiNk8yMmhGMndfbGcxTE1MY2Z5SzY5b3dkV0E0N1hveWQyUDZ1bC16X196RDlJc282aEJaQ1cybS0tVFE?oc=5",
-      "source": "Kotak Neo",
-      "published": "2026-12-17T07:18:20Z",
-      "category": "global"
     },
     {
       "id": "183336eb4c29",
@@ -195,54 +451,6 @@
       "category": "india"
     },
     {
-      "id": "ab0b7e0fcb9e",
-      "title": "Deep Industries secures ₹208 crore ONGC contract for gas services in Karaikal: All you need to know",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVnFxWmZyay1KSzljNVk5dV9zVG8ySTUzVnFWQmdtY1ZZX0tvcHZsVHl2M3ZwZmlremxkZldPRFdYQ1ZpUUFYaVhnRFNYMi1CQVVKMURYcnJTR1lpWHFKWkxFcF92b2NzQzg3VEtxUDFIelo5VmpkblJJRzBIMkM0V294QmtLM0l0WVViSDFkZkwwRzdmN3Ewbm5tM0tRS3U4cWdlbTQzSHAzbkV3QzVPR0tFcEVKM3hzb1VsdnJJRGhZREw5ai1Ga1BzdEVMcUxsRTh6T3cwRW81ZXB1Zk1wd2FMcGNpQnU2WEVHUnBXUGo0QdIB9wFBVV95cUxOY1plS09SUHNUTWdtaDBLRWxkdHNMVll6M21BNFFpX1RhTTBiRUJqZEhzNUdQaWQtWDlJTVlXNEx1bWJBbldBdTd1cXdkanFZYUJVOUs2UUJWbFlDU2tScmJJaDRONks4T21QRlEyRzBBNkZDd2tyOWJRZ1dZZTB1MjN2U2Jvb2JVLXlmNVhmWDRDZEFwRVMyYUVZcHloRlZ6V29ZdFl2TC0yNGE2Zk5fSzByZGpuLVJHRHJTalJCc2h6UDQ5U3hDQjdNLTVCOHlydElTMnRvWnl0elprYy1BcmdLWGJSc3pGTTVJX010S0U3ZWVYX0Iw?oc=5",
-      "source": "Livemint",
-      "published": "2026-12-17T06:51:02Z",
-      "category": "india"
-    },
-    {
-      "id": "c1a64dfb09be",
-      "title": "EIA reports a decline in US crude oil stocks",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEx1V2FIVEtGOVhaaXVVTE1NeWxBYThjcUEzSFFEdGhfMzJtemFxczIyUjNtUzd2UGZGN1pmOWpuMzlRVm5ONEtacnFSam53V1BWLXVqLTM4WjFNQ1h6WW9wc0twcFAtRkF1OHFMcGFRZEN2UDV6SlJ6T3ZlajRRSVFBRnBCSUU?oc=5",
-      "source": "www.engine.online",
-      "published": "2026-12-17T06:48:46Z",
-      "category": "global"
-    },
-    {
-      "id": "84a9ccbf7da6",
-      "title": "Natural Gas and Oil Forecast: Basra Tanker Strikes Lift Brent Above $86.70 Pivot",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFhWbUlCNlFNbkp0ZVZzQ0V4Z0w4Y1RkV3RfUVRnZ2lVRFNVQXduYzdTalJNSnBHbXBUVHhkcWgtcmtVUkYxSmNDNGVPcHhXMVNGRDZlcnp0emdUMWs0cHBaMDFXcG02a1gyeE5uVHlhT1pzdkpuS3AtUmFDRDk3Y0xsMmdSRHJ1WHFza0NFX2piYWZWdW9NWFFidDR2ekk5MnpOQUt4U3lPMFpjNi1lWm9RT0hYOFAwb0NMbkpuVWxnQ2EyUXJacg?oc=5",
-      "source": "FXEmpire",
-      "published": "2026-12-17T06:32:08Z",
-      "category": "global"
-    },
-    {
-      "id": "248a58bebee2",
-      "title": "Crude Oil Futures Rise on Positive Global Trends",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGs3bG5zMDZNM0pMNWxFVUdjVUxEQkh6ZGZYYm5heElodHhBOTZJWG90QjhBa2NTUzdFSVFaemN0U2Zwc0EwejVFa3ZOR2YxdmstdEN0cUE1LVpQSjY4QXJOdVlIRE5mSWJCR1dDTlF1eDlDWjdFbmJLQ1ZhSjNPRXZuaEI3dkpsa1ViVXNwYl85NndQMjlpZllLbkNnblk0SWfSAacBQVVfeXFMTndMX3JxU28tWkJpWnhPMjFneHo5QzBZcTl0LUVRSTN5Ujd0UHJEdVpNLWs1QzRoOFFzSHJuU3V6NExxbjRwLTRzOE9HT1dyV3lyUTBhN2RKSGlBVC1yU01Nb1VtbzBWWXVkVkNTNDFrZWxHSHk3M1VIRDBUNjhPNDdENXBvNDBjVEROeWtVY202ZUxFXzYtR3gtdFhKSzN3NFVCYnZhcFU?oc=5",
-      "source": "Rediff MoneyWiz",
-      "published": "2026-12-17T06:20:53Z",
-      "category": "global"
-    },
-    {
-      "id": "0ec333609dcb",
-      "title": "BPCL’s Andhra refinery to lift its petrochemical output share to 14%: Emkay",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ2tsNXhDNDRVVExRSzRIb2JPc192WVdXVXNUa3ppaUtOV3VJTnB0QjF1NXNQMVpqdjRTOVV6dnBfSDFfYW5tM3luSHhNbnE2aTZEVVYyVXRMaVpQd2NuZHBTbzAtcDBkMGNBTmxGbU1JaWJZUDdjV0tmeWVVYk1UYTdLUE1BZ2xoUzRzOHBXZ0JCejBjeFREV3FpUzZuS1RGYlF0UjlMMnhVRlBwZ01DaGlIczNJT19JdFN3YnkzbUU5WC00djVHNWZpcEVWVnFGbUtXNk1NVE5oWlnSAeABQVVfeXFMT2RBY0NOd0dQWk5odHlvb3dLUTBnN2lCNlYzcXNJd0hMazk0cW52Yl82ODhXTDlCUmVGU3lZeE1IaE9kNmljOVVXU0NqLWNONGFrNGNJTDdLa3VDMkpCNTFPeEpxZmRueTNNM0JmeXcxamlXY1YzNmUtWnUyWWVtSm9iTE5rZElCdXR1bGZ3U3JLOFFpdlR5eVd4ZzZyVllOQnA4MjNLNWJjdTNBeUtBY0pvVms1ZnRycWlXZkYya0JsWVJMM0d3SS1xZGZ2T0k5NlNseXhPVXJkZkF4OU1KSUg?oc=5",
-      "source": "ET EnergyWorld",
-      "published": "2026-12-17T06:15:02Z",
-      "category": "india"
-    },
-    {
-      "id": "ed54fc9efce1",
-      "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZlZyNFF6OXNHSjJCWGpsajVsZFhWazhnVkJuOWRYWXY2dkp0UDZMLWxNc2U0Z1FWRmtMdWF5NDlvc0t5MThwZ1pCX29PZGlVRkhCZEh6bkpZNDk5bzhISGE3UmJQWVBIMW00MkFNV1FZSmhtV0NkUWp1REx5VHBtckEwanpRaWRqVzQxVGdESUMyeVpHNmlMejVqRTN1ZVNFSERfbWp1VFdrZVRKekxkU21sbHBJSVptQ3o5YXJjTWYwMjhDUVg4QTJRa2Q4czBrV1FLallIM0lvNzFPZXc?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-17T05:53:00Z",
-      "category": "global"
-    },
-    {
       "id": "485ec94299ee",
       "title": "BPCL Shares: Motilal Oswal Sees 6% Downside Despite Andhra Refinery Growth Push; Here's Why",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGdlczBZWnZSMWZTVHBSOVNOMnA1bVlqODVzQVZ0cTF6dF8zZ3F1ZkNhdmJNWS1hX3Zqb2JaVUIzVlJnNmdLQkVoQTFnd3JOVV92aEhramFjV2szWFJKWVphU1dSdTZZbkJleGpsM0drV1FVYWs0NzB5RGtHN2lFblNING5KNVM2UU9hT2FkN3lhMlhPMjhxU0FUUlRiSzNRSHlGdk1KazQzVUNMREp6dl9tMVdDSTF4U1UxRGF1cHBLRHQ4Zlo5VzRwdTJLUEM2OFFtNHJ3?oc=5",
@@ -251,12 +459,12 @@
       "category": "india"
     },
     {
-      "id": "a5d854941626",
-      "title": "Santos, partners approve $13.85 billion investment for Papua LNG project",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-17T05:32:30Z",
-      "category": "global"
+      "id": "f830e06e3f95",
+      "title": "Palm Oil Prices Ease in India, 17 Dec 2026: High Stocks",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2prY2Z1OUpUcXVHRDB6UlZfVDItZnRQc2tYVlpPT3UyU0FNY0RZcFBrcFlHRkJoYmxYODU3TmNTTG0wbXZmdUpQNEN5UllOTTBJaW84cmdQVmZOelNPNGpOY1VDTDhnczlDZmlyOE5rTXpzUDg4aFMzSGltcjBtMmRQSFg4UDlCNXRtb1BESU1rR254Wm5N?oc=5",
+      "source": "CMB News",
+      "published": "2026-12-17T05:40:23Z",
+      "category": "india"
     },
     {
       "id": "45cc088f294f",
@@ -267,11 +475,19 @@
       "category": "india"
     },
     {
-      "id": "ca440b6aae98",
-      "title": "Reliance, ONGC Videsh, Repsol sign pact with Venezuela’s PDVSA to ramp up oil output to 2.1 lakh bpd",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR1RtQ0l0bEl4MHlnMmJKTzY3QzBTTEVLUUxvSGE1MXV4R00zNmFORjFVNVcwUXVmUnNpSEdYOGJ2b3BCTllFT3Z2RjhwZGNJRlQ3OEl2T2Y2VUc5NmR5ak9zWkhsVzRma0tTUmhWeDY1dUp6UTctVlhGM0w0cEdyci14SFR5MlNpcktFTTVZMHcxajlkV2JEa2RrVFU0SHRuRGkzV2ZDakZ1U1pxT0tUQUVSbWJHS1Y2dDBtRWNEQzF4SzlPWks3bWNJY3NkN2dHYl82c2J5MHY3czV2RUpUWVhsSlJzRDRxVmFMbUlKUXNpVzZTTnlPbGsxaw?oc=5",
-      "source": "Upstox",
-      "published": "2026-12-17T05:08:52Z",
+      "id": "5094e16957eb",
+      "title": "Palm Oil Prices Steady in India, 17 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDZHeWIwZy1DQ0xqa1JXRWJUQXVwaEoxam1pV29nZVV3d2F4aTFvR2JPVVFBa1dOZGtoZG1WUlEyQjZaUUdzSEVLUG56V2U3VmZoc0I1U3h3Um1nVkQzeUxNa3pDQ2lqOHRjRnlULUljS29iMng4c3RkbzhBbEVwc0xnRnY1QXlUemRkNkNQWXR6ZEF2VFlJVG5ySHIzdTdL?oc=5",
+      "source": "CMB News",
+      "published": "2026-12-17T05:25:05Z",
+      "category": "india"
+    },
+    {
+      "id": "81b996aa72ed",
+      "title": "crude oil prices and india's current account deficit",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWt2YmVzOHd3bkpYZlhYTzNJQVpVWldNanBNZFNNM1QwVFBJWnREVGRGUGRjeUw4WHFRcl9lbV9fd1BKbGVhWnpKYW5Ia3c5RDc1aE5rU3hVaEg5ZWkzdzJFWm1YT0JlTjFwNFB3cHVfRTdBQl9WR0x4WjlMUEZ0QzdmTkkta2NXemw4V1NtbmhsQVFUbnQ3Zjg4ZzV0MU0?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-17T05:22:13Z",
       "category": "india"
     },
     {
@@ -299,14 +515,6 @@
       "category": "global"
     },
     {
-      "id": "f7ea9e4b05dc",
-      "title": "BPCL has significant 're-rating' potential despite capex pressure; Jefferies projects 28% upside",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmNvSy1IYmdFVm9iYmdsdGNvdklKSVNJaEdOTWo2QlJhRThGdGotcFhEdzV4bGVVOTI1VjM0cjF5VmhqcnVjRm9sZW9ZNWpMLXhCM3c0WXBJTG9Kdnc0QWxGRkdYV01kdFI1Vk9GS2hTS3RuekExRGZqVGswOGM0SnNNSUNOQXM1ZTUweVU0OE9pWEJhLW82RG8xUWxpbEliUzBtZFl3dUZuMVllMW5ISzREMGVpYmg4RGJXMWduNVZDN3NGSF9JRC00Z3JIQTg2RmQ5bUJDSjXSAdgBQVVfeXFMTTJjb0stSGJnRVZvYmJnbHRjb3ZJSklTSWhHTk1qNkJSYUU4RnRqLXBYRHc1eGxlVTkyNVYzNHIxeVZoanJ1Y0ZvbGVvWTVqTC14QjN3NFlwSUxvSnZ3NEFsRkZHWFdNZHRSNVZPRktoU0t0bnpBMURmalRrMDhjNEpzTUlDTkFzNWU1MHlVNDhPaVhCYS1vNkRvMVFsaWxJYlMwbWRZd3VGbjFZZTFuSEs0RDBlaWJoOERiVzFnbjVWQzdzRkhfSUQtNGdySEE4NkZkOW1CQ0o1?oc=5",
-      "source": "CNBC TV18",
-      "published": "2026-12-17T04:01:19Z",
-      "category": "india"
-    },
-    {
       "id": "8d909c678d7b",
       "title": "Indian Oil floats fresh media agency tender after cancelling 2025 pitch",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHpXWVkzaDFlVFNXSXlCTm0zUTdXVmZxU050enIwNXplbDFVRFlpV3pYZF84a3I1YU9hbHhTSDVnREpFam1MUXFJTUVTYUM3UC1ZNmxCLTVFc1ZORzgtd2UxT293aWlLU2lBbk9meWRLVjdvclBSUDRaamJnUFJ6anFLLXJ1Vnk5SXVlOTg4bjcyM1VrY0ZHU2o1djJLRXJWRzMxTlp0SkhrZGNCR0d3Q0RKVVBENDZYemVqeklZS2ptWFhORkVSbw?oc=5",
@@ -331,38 +539,6 @@
       "category": "safety"
     },
     {
-      "id": "aff455e334e6",
-      "title": "Joint venture takes FID on ExxonMobil-led $13.85 billion Papua LNG project",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHV2ZkxmVDNicGJwaFk5LUJvSTJCQld1a2EzeDZyQ3FlYmNfMmhPeVNMVGp4MVlhcWh2N1lxRnFiaHNUcjMzUlhpeG9BaDNQV0xnUzM0QU41ekktekdveWZUb2E5S18zQnZWOWpyM3lwakNfUW4wYjJKdjZrNVBZNkhsUVJsblNCYkpGc3J6dF9FXzN0djNfZUNaVW5aTjdFaHdpb0lQWVU2bFNNblpFYkFUUVlNcGpmeFhRLVVRUkI2Q1RMZXJUM0wwcnU0c1E?oc=5",
-      "source": "Hollister Co.",
-      "published": "2026-12-17T03:26:09Z",
-      "category": "global"
-    },
-    {
-      "id": "52e9e5541153",
-      "title": "Reliance Industries, ONGC Videsh And Repsol Sign Venezuela Oil Deal, Target 210,000 Barrels A Day",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdC1jRkI5bzZQM3FxaHl0V0J0TU01SGlkc0xuQ2ROTmFYRDVVdGI5MVBwVVFXMDhZVHhkMW1OaTBkZThoZk9FemU4NWVGUF91M0VkclA0aVcxeDhnMWo1SzNmQmZYQmd0TUNlVWhoUE9kWGk0aWxfTnRhalVIUGRkNXdpazhMM01SQ3I4VU1vTXZNbnFDT25lVVd1YjlpYW5WX19SSG9NcWRhQkM3VFVRSTNMR0E0RHI1ZkxZQXoyNzQta2VEeFJBQ042Wk5BeXpFZGxYRUlR0gHeAUFVX3lxTE4xUUR5dEFjM3dqQ1gyWUUzTk91ZkxNT3V6UHk3U0pTZEw2dFlxWXJhX25HTUI5SlpVa2JnY1diNXRURm91X29TRkpqNkhCWEpQbG9IS3FvcFJGR1hYVlJDRThnTFZhVFZWQk1GQklodGFXOXd6WFJrSUxJemVoRUlZRVFKS09SUjg0OVdMdHg0c3pMUXY3OFBJNzRHam1ZUTJoMGNjd3g5dWltRzhZNTFpVDVxS1VzWE5WSUxmTmktMlZEaFdlcFI1ZjJUbVl5Mi1BNDFZMWNRbGlldmN3Zw?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-17T03:18:51Z",
-      "category": "india"
-    },
-    {
-      "id": "b6b0b5312381",
-      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
-      "source": "FXEmpire",
-      "published": "2026-12-17T03:12:00Z",
-      "category": "global"
-    },
-    {
-      "id": "fc0af92363f7",
-      "title": "Reliance, ONGC & Repsol ink pact for Venezuelan crude oil production",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbUQ4Y3ozanpHa3NIQlJBYzNXaUNaTlBCM2V0bzRHSWxPckRZUVVjZFVobnhaaE9ydkgyZk0yekVkbF81Wi1lM2E5MWxiMHlyU0J3NnlKRTVrVDdfUFB4YVJ5R29PdUxVRDEyZHEwd0FXel9DSW5qdzMwdzE5TGJMdXpTT2o2Y3FHUmNnalZXVVQ2Z1c0STNMZ0VpeWxsaFIxUTFDN3F2aVpGVFVWSzdvQmF2dzdDME1WRFpIMjQzVzVXQ2JCdUVOZi1FOGR5ZFlCc2cxaFR5RWhTOEXSAeABQVVfeXFMTkRiOEV0R05Lbi1UTVJEckh2dThXcVlmaGxYWmRIdTV3S2NEdmdwQUVfRXpKQzdUTU45UFBYNkRXNm15T2F6YjV1b0ZVbExVNWJDcWhvN0p0TGpJeEhBeVZVZ2dQM29fMG01aFBaaWlvREdmaDR1cWRtR18yLUtUY2pUSTJoOWxWZ1M0RVo5eVFiYm9CT1NRQld0NWlXNUJucUZJUWtheEZMZThid01TNFAtcjJaeWROaDZKU1VFeGdFUXAxWDFSS0h0eHdVWWN2aHJndVlWU2FUX0U5MzR2WHA?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-17T02:47:53Z",
-      "category": "india"
-    },
-    {
       "id": "58629f417e31",
       "title": "Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZ1VFTzYwdHM4SEpPa0JYTmlCTExVNDhwOFBKZzVjVjRUMUZDTDV0Y0FYakNxcEdyb1hRYWN5SjMzYXpvblZ0T3Q5Sy1IclVzU19JZV9YX2NBQnp5VFptcWNwc1JLQzFKWUhlZ1Fxb0lOUVRjTjk4VVBUM0xKX2lUZ1pPeFhyZjQxemQzNGdVZUFDWFU0SmF4NERTUGRhemtCcFQxX053NTdfbjRlZTZPTXhBUFREVEFhOXQ3Nm82bkhlOC01SDNXRk9kZ2ctNFlMVXMtUDFGaVRQVzZvWFVudjR5Q2ZiQTByWXMwcW42bEUtTGRMcVhGTXhCbEFoUUhFdkRlNnhTN1I3SVVwTlpYTnVqMmVTUGxFdTJEWNIBogJBVV95cUxQbDYwcUdKeTRUaEt2ZXNHTnlFQVFHVDlzTkV1LTJUYk55aDFiblNQa2pCT1JheGtueUNaQ094MnlCd1pWVjdSYjRBQzRoWmhidHlWSVNRSHU2RXBUSnVZeTRBc0VkWWNJUlRpbF9TbEh3YXZyMVdYOElpREJSQm9rQ2lvN2xDczh0NjY2OEF4TWhPU1pEWkFScjNGX3ZwLUdWejB1QnlXT0cyOV8ybjFqYnVnQzdQbWN3SVNuOWQzb2FmV0hZT1hYZzZRRWlYZFU5ZWx5eHZYMVNWZWh3bDdYMnpva0JHQ01FQk5rNmZLZlZkMGRwVExHcVAyb0NpMXM0RWxfcDdTS0UyNnRyT0J6NWphdXp3cTctN2FpVkszazN5dw?oc=5",
@@ -379,20 +555,12 @@
       "category": "india"
     },
     {
-      "id": "4710c12dd8c6",
-      "title": "Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmQ3amhxYnJZWlBvOEtvV0ZGd0xVTUp2bE1YN2VxdzhTS3BtUURZQmphSWp5cXJzN2JXOGpPd0ZneXJod29yZl93RjdDS3Q1Q1p2cUZjSmhCVVM2TlVZeHJmWHIwejNFVW53R3hjRnZReEN1eVdfSXl5aHFfSzNnVEJUNGdjdmthRmJkRDRXTnNDTGMtdmZRTGM0SHV3amNDTXZsOFp5N01CUVdwekxseElwVlpsZjdIVHlHQTFQOTJBaFAtWGhoRkFNRWREV3VpQXI2RHoxLXXSAeABQVVfeXFMUDFfUWNBNUx1cDFyQWpUTXh2VUVtRXFJeGVWWGJDTkZVLURieFRESE1uMzVvc3owdnlTRElGX2hxN2NiVENEUlRMM0dJRll2bzJJQm1BRWVPNGo5TlhjUkgxNVpMMzhzS21kZ3VwOEFwNzV3VDVPZlE2NzV6MjJTZm52SWlKdFd1M3p2S2tLaXg1bHlPcE8zTnpla05Kd2VKMGJ1b0hXeHFJcFVMNXYtYU9vSnFRWm5sUndFN3ZraHRvRmVBcXpEZ1dlZC1oTFBROVpOa0pWTHlsM0hRdWphc3I?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-17T00:51:43Z",
-      "category": "global"
-    },
-    {
-      "id": "c732e054bd91",
-      "title": "Maruti Suzuki joins hands with BPCL to set up vehicle service touchpoints at fuel stations",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYktJSlBmRkNQZ29WTEg3ejEzRGh2aVkwT1lCRktnZ2tnZC1temZDNEUyc2Zzb1M3T2F3TllPTXRkOEtBWnFabUNNNkdrVWt4b0RZUGJ2VlJKS01ubTVjSjhSZlNmdjVFa1VpOEgyYTA0X1MzLWJTUzExakFEYzNzV25fSFpwcjNOVTRUVWF0YnFyQkZBcHJJMFFIUXFnZlh3RkoyQzdjMHRkdlJiVW9YNGpvY3NrWDFDWmdCT05aZ3p2ZElRZVVScjFndzB5ZzY0UTZKX1lXWWFRcW1VcVZGZC05b1NrXzU5Q2h5M9IB8gFBVV95cUxNTjF3X0ZJSHdaRnozdTIzQ1ZSaUc5dmo3eVdKM0VsMC1felFwTnkzQmVsUm1pOWdudVI5a0FRclJTZm0wbUM1MDZ0eDZYWmJ4TGFGQ1l0TVlSSEYtUWpqdEQ2ZThtdVJMT3FWUTJJdHFUa1IzeUtYa0xlOFNGTklidS1vNnM5ZWw0eWItVXpSVW5MVjFLYUhDaDFNb2VHdjRDR2JNNXE2Umh5dnQ3TmM1bm5aVzBYS1lPT05SN25ULVBMVjZUQVJ3dk5FSE9DX0YyaHlGSXB5UUFZeVJnY0g4R3pqOXBpX3BMWm4zQUZteUtKUQ?oc=5",
-      "source": "ET Auto",
-      "published": "2026-12-17T00:40:00Z",
-      "category": "india"
+      "id": "8143958da778",
+      "title": "Video Chemical plant fire outside Houston triggers massive emergency response",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SQXRWNk1SMlg4MlVoTmM1ZVBpT1F6ZFZLUmV5amN3LTRCU2txdFZRUUo2V0lMbTMyRUU4MWpYc2h4bGV2a1A2RWhJOHI?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-17T01:04:21Z",
+      "category": "safety"
     },
     {
       "id": "8900e0611d4c",
@@ -435,14 +603,6 @@
       "category": "india"
     },
     {
-      "id": "640c9f80c177",
-      "title": "EIA: US crude oil inventories down 2.1 million bbl",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGxkUzlVM2VNSFl3UjJNb200TG1Gc2x3Y3JiWUk5UVhUeTBiNEhoa1NsNUZCXzVha2I4VS1hWEd3V2VIVmxIeDk2dmozU25CODc3VDA3YWx2bk1hYXVPWF9kOUlUeXBJYm9faGpLYmh3RnRnMEltWVVnOS1EQzhaTEhJQ1NkSlJKVHdNUzUyNEFlTlhncWFRQW9TV01zZ0RUb0tEWWRVUFdZeUQyWHNJT21nbEd6R1Jj?oc=5",
-      "source": "Oil & Gas Journal",
-      "published": "2026-12-16T20:56:16Z",
-      "category": "global"
-    },
-    {
       "id": "b5419e7c49f0",
       "title": "LyondellBasell chemical plant fire prompts shelter-in-place order in Texas",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fazllMk4xSmZzSVhraERrUWhXdXVpYUpaZ25HbDlVMmUwODk4MjBfbkprM21QbEdOTTIzZDd3QWt6M1YxXzlQcEJlVF80NjBTcFEwTzg4S1ZITVlfcnY2ZTYxZEdzaUFHZU41Z3RaQkN2bnNqOUE?oc=5",
@@ -451,9 +611,17 @@
       "category": "safety"
     },
     {
+      "id": "4fc5781aa127",
+      "title": "Fire Erupts at LyondellBasell’s Massive Texas Petrochemical Complex",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPck16RXNWRzRiOTZqeGVoR1hERktFdHJIbFVFcmthM2FhSXVOeFVuOUZvZEZoQkgtdWtGWDd5SURBVjNxcFBvdndNdHRCb2tDa1p3cEJVRUo5akYyX3d4ZS1zVHlGeWx5NldyLUY2ekR2eVo2bm9sN192RjFRaUppdW1CZEVpakpBS1dBRlA3WE0yQWF0cG4xOUZHWkU2blA1R3JhZmxYQlo?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-16T20:43:00Z",
+      "category": "safety"
+    },
+    {
       "id": "b560eadf0651",
       "title": "Fire breaks out at LyondellBasell chemical plant in Texas, prompting shelter-in-place order",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemUxdFdaNXpQT25BVGNPT0pWdlotdE1IVXAyUlZ5WkVBNGxwWXVqTWQ4SVVuSU9yR0VRaUowN2Rqb1NyMXlVVG5nTEFlcDRSVlhfRllCSlVKZUVBaTNIc0ZZbG5ZRjBlYlIyX1R2SnBRcDR0Qk5nNFpvNXJCbGVDSHpxNmhXNU8xM2IyMmwwYnk0Wl96UzlJWFh0dFJTRzV1YlJQNnV5VTViRFlLVW9ZamF0alhGa240eXpDakR4RjlEVGItbjN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0liYjZNYzhYSndKM0VmZW9oWExMLXNzam56WlVUZk5hZ1JYQ1pFN0VsM1hqSzZETUtfRXA2Z2tPeHlwenVuRUVMbWVFWER6QmoxdDJsR3RBS1dqaEJMYWpzSTlzUC1Yc0dCSEZlSmdxeTMwSVJKSXVQc3dnU2xvZGo5dFRCZVJCRGpoQVhfVTZLc09FMFUtY3Q4czlzNnFXbXBxUFhYdVFsYmVMY0JjR01VMk5Fa2E2ZGJyc1FWWVVxeUxIbXllN1h4Skk?oc=5",
       "source": "Anadolu Ajansı",
       "published": "2026-12-16T19:55:12Z",
       "category": "safety"
@@ -467,11 +635,19 @@
       "category": "safety"
     },
     {
-      "id": "758f61fe06c5",
-      "title": "THE GAS WAS ONGC'S. THE CHEQUE IS THE GOVERNMENT'S",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2RUQmF4c1FUbTNYenYzNTk3NlVTeTlYYW1KYVI2NThxZE9xR3YwempWOHVOQTB6VGktYVVhMVNvWFNNRTNBSVlKTFhDNmFFYmEzaS1QOGoyakRRRzBZMEttbXB0QmtRWDQ5aDlpdXhlMm9vMVNodFRBbEdYUElhY0o0ZHoxanhOa05iSmcxTHNWd0ZJZWE0LQ?oc=5",
-      "source": "BW Businessworld",
-      "published": "2026-12-16T18:23:45Z",
+      "id": "a764aa96970f",
+      "title": "Fire Breaks Out at Texas Chemical Plant",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1cxZnc1MDItNzExUEk5TW9KMmgwdlh6eE15YlZLTy11MXluM25fTmE5c3R6bHJWb1ZQRjFDc1ZPLTBOT0tUR1V0MDl4RlFPbEJodEk3Q2hMZnJaNjdDcHRxQ3RRbGJaSzB5SVN1VWRiNzRDNzF0Z3haTTU5MmhmOXphT0hlVUQ1?oc=5",
+      "source": "Industrial Equipment News",
+      "published": "2026-12-16T15:47:05Z",
+      "category": "safety"
+    },
+    {
+      "id": "42142671ea1d",
+      "title": "India's Crude Oil Imports Slump 16% to Three-Month Low",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGRGeHhWMVY2amNZY2Y3OXFRVlJQS0x0Y1haaU51TjlMY3hnZF9SU2E3NjV3MkVFdE9XTFhUMkZmMUM1aGg3Z3VJVmpLNVFZVE9mTWx1ZzQyX2hxVER5bEVzaEE1X0J0cENMRkVuYlR5Wi1lYUF6SFhrM1ZvUDN1aElIU3luRzhpc2Rnb3JtZFNHNzJyLUtNM2dMNE90Q3NtZ3FIak9HdDJvZVVO0gGyAUFVX3lxTE1DeUJIWmhrbHZpZU95UkF2NTF3bzFZYWJJOTlGR2wtNTlENjlpellpTkZRNzcwT0dmNjBLX0pSbGpCU29IOTZCVWs4X3RVNzJrVjJlLWhGdjgybHRtNTFmOG9yY05zT2o2Q1R1VzNPeUhOTTdaelFnaUxsOGg0RU1aMENwTnQwNTNWMF9KRFJGbGswelV2cUowRlFMVHF0TUFlM2w2X2gxQjVPTTdCQ0xUWlE?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-16T15:30:00Z",
       "category": "india"
     },
     {
@@ -499,28 +675,12 @@
       "category": "ppac"
     },
     {
-      "id": "9804c86a0405",
-      "title": "Fire erupts at Tamil Nadu chemical plant after boiler blast",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEllaTRVaF9LMDJTYkRoTmd5M2pFZnBtZGlOUFVreUgwVFlVcmc3T3drcWRBWHZLb1Z0UWlBdkM0RjdRTEtLa1RQcXZqS0k5WFZXR2Uyemg4LTYwalJxSnJDcmxMSWhjT0tJcTdCNGpMVnNUaXJIQXR6bUxrV2dMYVdZUmN4Z195eHduYURGVWF5ZXRLb0Rv?oc=5",
-      "source": "The News Mill",
-      "published": "2026-12-16T08:47:59Z",
-      "category": "safety"
-    },
-    {
       "id": "60c5a5c0f8a6",
       "title": "India's November crude oil imports fall to lowest since August",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
       "source": "Reuters",
       "published": "2026-12-16T08:33:39Z",
       "category": "ppac"
-    },
-    {
-      "id": "05b32bccbaea",
-      "title": "Maharashtra chemical plant gas leak kills five workers, eight hospitalised",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWVYVzM5UFFIX0FuWmQtZWctM3NWYTk5ZTBzRUxORVNRcFU2TmU4RzlQN0NhQkxZMk5YQjd6MzJfNFlNYmkyYW4wc0RVQUlsOUprdkZkQUdJdFNkWi02T3paNmlhTGVDYjZWZUZkcUZxcklCcVk0NWlvU09idXBrNDZabFN3YjgzSlI0MTFhSDN5UEZBdGRTMldKRlY0eXBJeGZSOGFMSjM0dUhfdE1tQ010M2lVTmp2cGRsT3djazJKN3pFWnFYMjF1TQ?oc=5",
-      "source": "Mid-Day",
-      "published": "2026-12-15T04:25:42Z",
-      "category": "safety"
     },
     {
       "id": "8b00e038aaff",
@@ -536,14 +696,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFkczQ0MWpDbllFMTI1NmxSYThLU1I4eGtjTEJWc1pWY0RzdUltdkIwR0lyZFk5b1FDWXZyN0FWbl9CRVVUekUwMU13cFZwSVhXdEd2OUlDaFhrMV9oVmZjRHFsZHV3dkxfb29YRVVNOW9fRndnSTdOZHM4OVZuZ3lHTExwdnlrRkhnZ2thRzE3REpIanFCaFVTdVdCZnF4LW5vTm9ubUJBNEd0NjFKTTZTSWF4VkIyNHJtSDBRbEZjYkN0aGVYSU1fQdIB2AFBVV95cUxPcldrZFVfMVcwbkl0ckgydXFPLTFYSnAzWlVFSkhaNEFsMHRaUy1PSzY5d3ZtdUxPVFJKa1p5S0ZlZ3ZNQ0w2TzF4YXFhSlR3UU11elB3ODc2UUVRcUJCOVNWS25OVnE0RjVqSGs1am5sNW5yeHp6U29xb2pjM29wRVZTOGl0b004djYzUUV6a2pKdHFEVVNYLXRwRG1Sdm9mc3NVT29rV0hoTHFkdHJvZE1KMlY5S3Q0LU1Lb0tGSXZRTG1sclE1RzZVclp6dF9DMnVRTzh3enk?oc=5",
       "source": "National Herald",
       "published": "2026-12-12T14:57:09Z",
-      "category": "safety"
-    },
-    {
-      "id": "046122f4a957",
-      "title": "Five workers killed in suspected Nitric Acid leak at Chikalthana MIDC Chemical Plant in Chhatrapati Sambhajinagar",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdlNkJFd1dQdXpJNTJGRTlybHRGWGdKbGdjQ2p4MGlvSndHMVUtcWY2V3hHazBLd0hraGxaS29TR0JlMmNzbTN3WndFS01wT19VaVpKTlRGMjRWSGNZS1FWMEhEd3lNNEtTLTl5SzFSdlJMNUliT0FWaElKMkNZNzF3ZTIyR05nV1dTaWc0OTR2TlFmZWNkMnJlY3I0UkpEVHRnMGw2eTVUaFJ3QWltLXVqS1dud1dlWTZkWGFjcld1Ti1XTGtYdFlxeV9HZ2gtckNrWHVkSjd0Y3UwMGtrZGlLSdIB8AFBVV95cUxOZVRhUHZPTmNUSzlmRHctb1NnQjZQUWJWSXl6cENNcnUtLTI0OEhEdjNDZkV1MUVIZ2hvc1M2cEJQV1pINEZqSWFRUWxZTHZxd3dYRS1OVlUxek1sa19BQXdfVGVybUozdXpyWklpOFVLRVE5UU1WbDZaTWRaOXNUMTVKTHZKcll2Q3N5c3dlRXgxWUhINmhsNFZja0VQcmtsZUJpaDVFRDdUWGxwaUgxbzdUZ0dQNk1PeDVZeWFRQ2syNm9FajViakZmY0dzZF9FQjdPeDhpc0kxV1Rad1A4VTc4QVNudDQyaUo4SC1XUXc?oc=5",
-      "source": "DT Next",
-      "published": "2026-12-12T11:35:00Z",
       "category": "safety"
     },
     {
@@ -563,14 +715,6 @@
       "category": "safety"
     },
     {
-      "id": "d9d6ce623b9d",
-      "title": "Maharashtra: 5 dead, 8 injured after Nitric acid leak at chemical plant in Chhatrapati Sambhajinagar",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSi0yR29XMXlJUUE4ZFB6cng4cjYzVDdaSlJKNEVoMVlkVTh5QklFXzAzbnJBek5LZjctSmVfNjhkR3RydWdDdTI4SXdFbDBBb3FyNzRUVHFnbDZOb19lYzBZNHF4ckpyTTdZR1U3RXBLMTlXSkdScVpMbktkRnpmbU80Yy1VRlYzMElYT3AzeGJfYlA2VVNqd2hxemJNcERSUl9pbGYzcU1PbUFfOHUwUVN2c1YwZnlHTTJNSzFobjQxLUd4M2xYMXlOSW5wdFNjSl8yVjFTYU9lb2F5LS01VDBlTdIB6AFBVV95cUxOaVdhVGViZVdpZUdrZDdVTk5Hc0dzSWZseHdwOHdjcWdVRzVhbjMwNjJpVmFZVWJWRjFNY096RFEwMlFVVG0zSHF5N3kyUmpRRWdjNkstY25ySHJVQm82YzVIaTl0NlJ4clo5S3lpMS1WWlU2LVU3c1JERzIwZl9ZUFpLVXRXYkRRaUdRV25tUDMzZ1RoSEVuenlQZTBRaGtxTWphYWg3U09wSmxOVW5BTUNsa2VwZUpLNk1TRS1ySUhXZjNSWHRIcHNldGJfdUVTMmJDVkhxMnQxajhqTXhIWFRSRXBsb19p?oc=5",
-      "source": "The Statesman",
-      "published": "2026-12-12T06:37:00Z",
-      "category": "safety"
-    },
-    {
       "id": "c97fba748d5a",
       "title": "Nitric acid gas leak at Maharashtra chemical plant kills five workers, eight hospitalised",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE1aeUpzQWs1VWxHODU0eExteEVkYk5Tdk9vbWd2eV93b1JQRmZTcWlFbXZwS2dfaVdrb2RzblhiOWZaUTM4MjlHaDBLN1pOdTBlR3B1aS0xZVJ2UlI2QlVGaGRrUzBlMC1fODhYWHVjX0M2R3JSQ1lWOENOUWgtSHNfNHExWVU3dFUtRmF5OHVPa2NfNWtRcEh3WW9TSGlkUHZfaHlwQmk0Sm55Tndjd19RUWJVWUJkbVlwZllVN2NPdzhMUXI1Mlg4NNIB0AFBVV95cUxQOXVYaFA1WlpTaUNiMlo2STBMdW5RakZRNExDRm8zXzM0dW1tYmZTaGQyOW1RVVJDc0I2bWpjR0t2dGxWelJfWDJUVHkwS0ZpRkN4a1JxamtKWjI4SWFTWnVqSzNEY1NFaE9MRTM4NVRvcVEyeTg1RDZUQXhyNmdPVzdVY0VyWWY2Z053SXA0Ulh5QVZZQzNfSU8wa2pvRWdORHF0d2phQXYwckZDN2dxeWsybWdZbm9rLUgwYmZrYUo3U0hobXpaMWxUOUYtelFG?oc=5",
@@ -584,22 +728,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVnpERnNLd25zSVBsVGJmaldXakRSMDlXTDFqcHBCZ2hGTFVNb2Q5VXBZSVItcGdwOTBhYk1CZktJRXF0NTZaQ240MG92dDN6X295bERYcDBsb1BLRWhsS2JqbVlnRmNPVENJcVd3?oc=5",
       "source": "CGTN",
       "published": "2026-12-12T05:30:13Z",
-      "category": "safety"
-    },
-    {
-      "id": "fdffb0bbd979",
-      "title": "Maharashtra: 5 workers killed in suspected nitric acid gas leak at chemical plant in Sambhajinagar",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2h5R2E0UW5wQ0xKVGpBVjhyR0xMLTc1cnN0blpCeEQzMi1oQVFtUFFtM01zcWFZM2dTTFg5UVZsS2gyOUtxVlc0Q3Q5d0ZLWWJTb0tyaXM3SXhuRjZnQlR4V2ZsMzVlWFdNN0NwWFIyRXQ3Rmo0ZFRvZFpkUW5aVlZ1dFhsUFNZQ1BwaXlhZGFXWUpHa0RQMDZaNWdNVzRJUkNBcWFsQTlFT25DOXlwNm02QzdCNWU1eXl0V0pfQmhXT2VramhWeDdUU0dvdVl1NnQ0cGs3Z3NlUEl1MlF3ZjRWZF9nOFRWUy1fNTFURGdudE9i0gH6AUFVX3lxTFBTS29PM3dVal9CTkN2TkZpVU1uTjNHZ1hVc21CeWlFMXpleGxHckdzcXVMbXVhdTV5eGFZeWZOOGRqMUNkQXVBUVFrSWZnQVQ3c3FIblpyVjZUbXRZM0xENEp6M1ZxbXpSbHpuNUROVnNSLXY1cmJxTFNjVkpHU0JmTlpWMnhFN04xUkhxYjNjb0o1X2tKVTlMaVlmWm0zTVB1TEdDUnFFMlVIX0IzazJVUXF2SmVfbnZEVEdCZWNUMVRSclZ0aEZtT2llczR3WUJZTGJvSlJCbFJ4OG1QU29aRnhJakppaENTWmNJZ29od1hOUHh5SHgySnc?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-12T05:26:52Z",
-      "category": "safety"
-    },
-    {
-      "id": "c5879861a48f",
-      "title": "Nitric acid gas leak at chemical factory in Maha's Sambhajinagar: 5 killed, 8 injured; company makes chemic...",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaC1iblRoTWEtY1VmdmItUE5VRTA5ZXF2RHRabGdPYnVxanZCZ0VibFNNMGc3aGwxS1pSbkRzb1dXcW13OGhZY1VHWmJUXzNkZmlEV0RpVVJ0N0cyd3pxRzJxTGNLMGdZNlV3UF9BOFc2LS0zSkZLdjhyTnRPUjl6aFJkNzFoVUNQSFZfS2hzc1NYVERmWkNGTHN1aTU3bXhJVl9ZMXo3U2F5RDFSUUtUQ2ZTUW9oLVVL0gG-AUFVX3lxTE9qZDZXemtEUzRfcHV6VjM0VmV5T3dWaV8xSXhkajAzVXAydDJ0b3ktQk5mLVRfaEd0bTVQYW5mempmcHcyeXdZcS00OERPODI5MWtZSGI2S19kY2tIbTRaanpndHROQVJWRjVweDNzTmd5WUl0dC01TnRiakRRZ2VINkQ0YnJfc2RSclRlYTd6U1I0N1FzN3ZPRHM5czFERmlpWDJQM25fRnVPZHQtYUJmaHMtSjY3MFpTRXVaRXc?oc=5",
-      "source": "Bhaskar English",
-      "published": "2026-12-12T05:09:15Z",
       "category": "safety"
     },
     {
@@ -672,6 +800,14 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXoxV1hCLW1DbElkNXVSWV9WTnFfM21hRHgyS0RZQll3anZESmlSdzkzTzM5Z0FiSFpkYy1NZ2Zod3BhSzZ6Q0o2NVR0OTJOdV84MEx1RFZpUmItSkMtTG9VTEdmamFfc2Zmc3F0RTR0ellhaEwtY05hQUNkUHhERGk0RmZXbjJLcVU2b3d2OGxHQ3RSRmZpTWFTVnF0U09WMGNySy1KVlY5WmZfQWxFMGtHaHBaSVJBSWJDbkpB0gHDAUFVX3lxTE9ZVHl5eVJBTTRUQ3RzM1RTLThCbzVweHJKazYwbHp2Uzd2bkMxRk1YaGFid2lUejdIVkRpLU1qY3N2UXRWYkx1VGt0NmhWdThvMDNtM2wwSnBNZXZpa0VyX0JaMFdnMXVCSDl6dURKaFFYR0pBbnduZ28zWjRYVUtWWk1BWmlNZVJMcDRFbEF5NE4wSldwNTliWmkzeWFuOWdGWUFzbG1OVG9YSWJiYkd3MXNXT2o1SUhfMDIwQlF1djRYTQ?oc=5",
       "source": "Vartha Bharati",
       "published": "2026-11-21T08:00:00Z",
+      "category": "ppac"
+    },
+    {
+      "id": "e3353dfc1c14",
+      "title": "India's petroleum consumption rises 2.7% to 20.5 million tonnes in October 2026, with diesel demand up 12%",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU05iWEQ0TDAwQkZXSU02d3NmcHFkbFJibkZqWnhiRWw5WWEwSFNpc1lOTWNFT09ZYkstYWtXTWdnYmtDblBvOXVqZWpEZ05tWnBfenRTb05xdHAzdWllWFk5aUVTeFU5TW9HVFZDakFvMjRmZ011V3JkQndQTWN5UXdmVTZQNU53amp2R1JPLVgybE55eHZ5MnFqLVo3WHY3ZS1hT3prNTZxY19aTVhHM3UxYlc0RHd3MEdvaFR2VzJmd2lDek0xZFNLUEdNeHVnZ2R1Ync4U05BZUFLVnVZNGZKdGE?oc=5",
+      "source": "Business Upturn",
+      "published": "2026-11-20T08:00:00Z",
       "category": "ppac"
     },
     {
@@ -886,6 +1022,5 @@
   "source": {
     "name": "Google News RSS + PPAC official notices",
     "note": "Headlines link to the original publisher. EnergyPulse does not copy article text."
-  },
-  "last_error": "india: HTTP Error 429: Too Many Requests"
+  }
 }
