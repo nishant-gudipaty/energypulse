@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-19T15:30:47Z",
+  "checked_at": "2026-12-19T16:02:34Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -11,11 +11,27 @@
   },
   "items": [
     {
+      "id": "7811811dbcae",
+      "title": "The New Canada-India Energy Compact",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yY2NqaDdVU1FMSEJBb0NCUHNMaGNjUVRpeldTNi1yR2hpeXRwTU4xS0JCcDdRUEdhbFZqV0hTV3FwU0t0SHRaa2F6MXFfNEwyN0dUVDJ1VktZeHRFdFBkbE92T0gwd0ZLSVBTTDJsOWtabnYz?oc=5",
+      "source": "Policy Magazine",
+      "published": "2026-12-19T15:27:57Z",
+      "category": "india"
+    },
+    {
       "id": "9b1cfb632cbd",
       "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
       "source": "Bloomberg",
       "published": "2026-12-19T14:56:56Z",
+      "category": "global"
+    },
+    {
+      "id": "1795ae0644fc",
+      "title": "Oil Prices Climb On Supply Risk, Brent Logs 4.8% Weekly Gain",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s5ZjRyT20xRlFWZ0tKaUdPdGhZN1VfR2d4STAtUmZuRzA5SHp6VzNjZEpoUU93ZE1sb2swcmp3UG1WZHh6T044X3R2STZpdERUVmZSbkxhZE1nQllTWlFjZXFlMnhCZDNfMWlVUHhOUGdxMHUyV0xnbnpiR3RLYWVWREhUdjZvbm5QS1dR?oc=5",
+      "source": "MarketForces Africa",
+      "published": "2026-12-19T14:48:34Z",
       "category": "global"
     },
     {
@@ -41,6 +57,14 @@
       "source": "Forbes Middle East",
       "published": "2026-12-19T13:36:56Z",
       "category": "global"
+    },
+    {
+      "id": "fd2f96785ba5",
+      "title": "BPCL board clears ₹1.27 trillion greenfield refinery in Andhra Pradesh",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVRabGgyV1hiVzk3REdDOURHMzhBaDY1NTBxYjlHME51SEpOUTVPWmNUMGhaV1ZCQW5hMlZSTVhTcHlvSjdvMHF4WVRrVC1SaExxUzY0SDlqa0ZncW9rNjgzQ09TeTJITVpXSFJzR2RneFNsRE5HTTJ2dmpRc25hUGhnME0tXy1LNDVBbVctU3MyaFd2YmlhNEFfN1V0VnlfSXNNdGthd0UyOFZVT2JYQnVOWVZtTy1vUHFXamFHd205SWJUTkxSRXdDcTZqVUt0OUdaNnpldFpuMkVvNDhlc0E0UlRVUdIB6wFBVV95cUxOTEN4TlVjdUpYVjZlZ0pISVc5UFY4bXpyU1Y2WXdneHJ0ZUQzWHpmWXpLR2hUZ2dROS0tclBITC1LNm1pbl9hWFc5SG9Nc09fOFRYTllDc3JGa19nMkQwVWxJTlBqbWJjWlJjZHQ4WjJPVXBOTnNhLUE1X2pFMUpGNjM3SXBGZlNJSXl6SlR4YUUxWE5Ub0x4Nzc0V1I4WXdwaURIQXpsU2Z2bWZYbDUwalpOZF80b09Kay03UkZIeld5UzA3QzladHl6dmEtcFNfbmpTNUhCZjVTZ1VjNUpjaVpSMElicmgxQ29n?oc=5",
+      "source": "ET Chemicals",
+      "published": "2026-12-19T12:47:02Z",
+      "category": "india"
     },
     {
       "id": "5fa602c0373d",
@@ -91,20 +115,20 @@
       "category": "india"
     },
     {
-      "id": "ce1979905c83",
-      "title": "ONGC Launches New US Subsidiary",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxNkxDeHFvTXpFZC1mLUY1V2hfM09LaUdrYVUxY3VROTNKb1RwR1pOS2NqNU04LXMyUDY5S0xKc195Rnp0MjB1eVJKdzVtUmxMbG4w?oc=5",
-      "source": "Erithazhal News",
-      "published": "2026-12-19T11:03:51Z",
-      "category": "india"
-    },
-    {
       "id": "a71cf7488d96",
       "title": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and LME zinc strengthen, coking coal and coke decline, gold and silver fall for two consecutive weeks [Overnight market performance]",
       "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSkd5NUN3cDl1MUpWV3JFYkx2OHVqdExSYjF5b3VxX3Z6cFp1MnV6VUxiT1B2U2puLWRvLW9vQmp5aHhWdHVWMnh6WGNqVGxUWDdLYnIyWmo3M3Y1TlZZSnVRRHBHaWYzd3dWNGh2SUF2RTVnWDh5OTVhcWE1WlYwSGxVNlhhbTRsY3dNQlhmN0ZmaktZbWV0VmhZNkdzeTZhZUY2M3ZodGVBZW5QYzFCWHhmM1NlT1Z1bGVMYVo3Wk1WbjVmWEE1RnlYWndrb2RuOFdhMVNYdnpQNVVhSFAxM2xxRUhEeHQ5Z3FZSElmNmdPcnVkODN4Nnc1bkRxWW5oelpBTHNlV0NLOTlSUWdGdVhldU1HWmYxSWRIMFZEcDZSbmdXTW96Mi1td2FyZVV3Q0g5Z2RSNGNNc3A4ZU01eVJRdkdNWkduNVNlOG5admM3RGhkZi1yQmNfUlFsQTJRallSdi1najBlQ2tZNEZmSm1zelBuOXRs?oc=5",
       "source": "Shanghai Metals Market",
       "published": "2026-12-19T10:55:00Z",
       "category": "global"
+    },
+    {
+      "id": "645516d77fda",
+      "title": "IndianOil and Akasa Air Partner to Advance SAF Adoption in India",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHN3VHFKZTFOXzJmcnd1Q085UGgzamg3S0lsNWFyZXdlQlR3NWM0Z0lScEJGV2NmNHRscmFfVjdRcF9femNaQ3pzSExFb29DdHhTSVlXc1hxYjFybnNkXzIzd251LVU3YUR3YVRDdFJuNlRTWFZGRDdVNXcxUFgwMmJqdG1tbmt0TnFmbFNFUVNNbXJNQUJLT3pxNnc0TFE?oc=5",
+      "source": "Machine Maker",
+      "published": "2026-12-19T10:31:04Z",
+      "category": "india"
     },
     {
       "id": "dc0503520a73",
@@ -267,14 +291,6 @@
       "category": "india"
     },
     {
-      "id": "6b7c78a78172",
-      "title": "US sanctions Indian firms in major Iran oil crackdown across seven countries",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjhCRkRDeHdocUZvQXV2ZkNXcGxNLWNTRkJlYXVmQ05ocEY2cXF6WVE2eldjdGRsWGg5R1lQbEZ2XzhEMU1tLU00c2J0QzlJaldaSktoQ3ZYWVplRlpNVVVQN1cxNHVPMm8zR1VWTHlraUROOV9hSTRIZUY4cjdhNjJIS1YwV0VYb0hIcmRtUHpSN2loS3VOdWpYcU5qVDB3UWNzbG9WeDZPOGxkbzV6NjF2bE5FYl95aUHSAb8BQVVfeXFMT0JoN21wSmZZR3JDTjhXcmI1R0RET3VPOVRBQXpnQ0RCMUdPMFNFZ0ZjOFZJMDFJUmRNckIzaGJMclNkeUdHZmNxRVZIM2VQdkNhOEpwak84X05DUWhtcU80ZGxnS3RWVjlvQnpwS3VpT2dnRFBqXzBWZkJhbTRDNVNNR2hvUmVKZkZTZmpzUm55REFhVUMzbzVyVjhoZnQweWpNQy0wZFJQMGdtNklFeHRnNm9MMWpwb3hZeHBQZWc?oc=5",
-      "source": "Free Press Kashmir",
-      "published": "2026-12-19T07:41:15Z",
-      "category": "india"
-    },
-    {
       "id": "eae042973ae4",
       "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
@@ -288,14 +304,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVRpRFM0a2M4dmdKdmdmQnRvZmI1MkFGdHNiTC02YnhBNEVwMmFxeEo5YW1vRUt3UkY5UjRTY3c3RlUxMDRHcDBqSm9UR1VWa09TVm1xQVBpaEE5RWNweUJSSjN4dmpuMkwzY0Q1cXo2VlZLN3NKNmIwd1RpSWl1Y3ZIelZrdVhCdENtaDVsdE51RWI3RE9FTnVvSEFHM1lsblZSajdtV3J6MGkzcEEzX05ITmtmY3PSAbwBQVVfeXFMTmdTR1E2Z1IwVmFsTmZLSTZUakItbkwyZnBoODRtbXNmdmFFaTBNV2dtUW5XMUZGTk5IYm9CM0loaVpoenlRMEJybWY2Skg5UkN0YzhieVBRR3lQVUJDc1ZJSFQ1bVFPSG05NkNIZnNZWVdMei1mYkhReHlGbGY3V2dJTmM1YjNzbV9jWk1SZkoybUJkbUtLU1RIZWp1TmdsV0xIZFlVVG5wSDVjYVF2SlpZR3JoeHNJd09KQUU?oc=5",
       "source": "ET Infra",
       "published": "2026-12-19T07:33:38Z",
-      "category": "india"
-    },
-    {
-      "id": "cf8b389c4596",
-      "title": "Air India, IOCL Launch India’s First International Commercial Flight Using Indigenous SAF",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVduQnVNdXF3SjdZTXJxTTIySE45YXJ4U1AyUzdrS1ZRVEo3aUNzT3Q3ZlhSdEtTc1dZUTg5R3kzd0R0WTZJU2tVWEl6REtOLTZ3Yy13YVNadmZoUXo2VUY4aTZkOXMtWlE1QlZza3lFYlNFYTk4ck1SbFFwTzBhb3RtdV9UOUMyeExXSFRNZ2RQZ0docXg0dGFKTGZKcEFEMVFraTBEajNqWjZITFZF?oc=5",
-      "source": "SMEStreet",
-      "published": "2026-12-19T07:25:37Z",
       "category": "india"
     },
     {
@@ -411,14 +419,6 @@
       "category": "india"
     },
     {
-      "id": "a4c7556c47f5",
-      "title": "Technical Analysis of WisdomTree WTI Crude Oil 2x Daily Leveraged (AQUIS:LOIL.GB)",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lOXBUelpYVmxjNmJqc3I4LXRMMlhLSU9CRk9RTVVUajI1SUlDTUo0OHVOVTdmV1NWWklHRlZFMEFYMWw4Z3UxMzNMVnIyTFJhRFc3XzlzNnM3ZmJSUTZlSExKS1FXT1J5aFVjWXNR?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-19T02:07:52Z",
-      "category": "global"
-    },
-    {
       "id": "dc153da55b7c",
       "title": "Key facts: BPCL gets tax order and notices; seeks crude terms, has no Iraq 2027 deals",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeGlaU3NIaWVCaUpGZ2JTMzk0Y2FDbnFCb0tzNnNPd1dFOURGYXY3UUlDWmFmZHpMZDV4dDFPMG5SNno2TnEzQWk2QklrNkJvUnJ1dGJCVHdrY3VaRGJma1ZLRzlaWVNHcU9seVZzcmI4RWVncWFlcmVic1I1VzMzM3FUOVdFeDNfd1RkcTRzWXhuc3g0U2RjUWNOSGZLQ29NQlJmMFBQX1dZYldqU3I5MWQ4SS1hVFFmRHI5TXZ4UWhXQnB5MjdrZU5DS3FTQmdscEp0U1JfemRiZUxz?oc=5",
@@ -483,8 +483,8 @@
       "category": "global"
     },
     {
-      "id": "9c273d716a9f",
-      "title": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
+      "id": "cac9989c31d0",
+      "title": "Ukraine's General Staff confirms that it struck Russia's Ilsky oil refinery",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUdtLTdiRkt4eDBvczZweXp1QzFNR1cyQmdMcEpUSWFTWDk5SDNvSzlTVU9SVzdsNnN0dzJXS3hBNHQyMjdfVXJLdVQtZEtOM1Bxc1NaOVp3NGN6T2RET2lWSW5WY0tMT3dDdEIwLWxFTy1hd1ZwcTFaM2ZVczVIdFFUbzRYODZhR2c?oc=5",
       "source": "The Kyiv Independent",
       "published": "2026-12-18T21:05:14Z",
@@ -504,14 +504,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDZWMUhDWGd0TWZfRDFPdlJodkx5LTQtUkVRd1Rsc3Y2SUtiRG5wbk1mYjJpTWQ4bS0yZHdqSXk4UGJNUWVwbGY5ZE9XeXNNaWdSLUV4Sm85akNVTEdpZGNTa3lLajVmWl9kQ0E2ZVFERXdROHFaTEtnalExTG9CdmNLeVQ4S2x5U2N2RTZHRHB4Z25kam9pc1NmUmpNS0NwbE9OS1djNFdlRDBOempZVnFzamU4al9RYWlWTVJnTQ?oc=5",
       "source": "Oil & Gas Journal",
       "published": "2026-12-18T19:36:35Z",
-      "category": "global"
-    },
-    {
-      "id": "1a9c047115ee",
-      "title": "Crude Oil holds above $80 as tanker attacks feed a recovery",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXh6UVpLUzFMSGpFWDVJamEtbHpWRXZrM3FvSHpIOF9rR09aZVQyOTlucnpkcmUyWHNOSkRHMTlKQnMtNXlZV3h5NjlLamFta19SRHQ0S2l0SXZLcXJPQl9FTTQ2Y3ZhNHNHRjYtS0hKYnN1SXpIXzUzc3ZwOXlvR1RxdDNjSjk5ODg0VnB3Y3NfQjNNUnZUaktvNW42MUdqQkhZ?oc=5",
-      "source": "FXStreet",
-      "published": "2026-12-18T16:51:44Z",
       "category": "global"
     },
     {
@@ -865,14 +857,6 @@
       "source": "Business Upturn",
       "published": "2026-11-20T08:00:00Z",
       "category": "ppac"
-    },
-    {
-      "id": "37af327b5241",
-      "title": "BPCL clarifies E20 petrol testing procedure, assures quality",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2hRM3Z6cU5vWU11eDJGZVpXXzhPYms4ZUZIV2cwN0x0Qm00Qjdid3F4dy1SODMyRnlmSm9YRFFzXzl4SWQyM0tpU2RLZm94UWtRbDEzcVRhZld2U2ZHRDdjUGxYbVJ4U2Q4NzJ4NzBjajNKZVpnaGVmUjh2T2R5UFhOMUZLT3pMaXVtS3BB?oc=5",
-      "source": "Nagaland Post",
-      "published": "2026-11-14T08:00:00Z",
-      "category": "cht"
     },
     {
       "id": "75b319d540dc",
