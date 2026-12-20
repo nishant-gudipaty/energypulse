@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "status": "ok",
-  "checked_at": "2026-12-20T15:43:36Z",
+  "status": "partial",
+  "checked_at": "2026-12-20T16:18:29Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,30 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "2561521dd827",
+      "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
+      "source": "FXEmpire",
+      "published": "2026-12-20T16:06:21Z",
+      "category": "global"
+    },
+    {
+      "id": "d1c63b85925d",
+      "title": "Fuel prices unchanged for 14th consecutive week",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cnhTSU85MFZPUDFlN3RGRFU5TE1DeExiOVh4WFVjTDJ2LXVJSFhxWmVFWVVDcXdqc2pKdlJ3azRTYk1oNWlXRUtXWWZSR25MVW5QUEd0V2xKam9weXUtNkE5WDE1dFV6aWNRZUY0eUNSbG9oN3c?oc=5",
+      "source": "Taipei Times",
+      "published": "2026-12-20T16:00:00Z",
+      "category": "global"
+    },
+    {
+      "id": "128eb7504bd8",
+      "title": "Europe cuts off Russian LNG in the middle of winter as Germany's gas stores sit at a record low - IntelliNews Lambda",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSXlGN05TNUxMTzMzVGY4N08ydU5ETVFzWm9jM2Z6S1hrVzF6aTdrbTJfdnYzVWdvZ3FRdVduWmpEd2pXbGp3V2FsaExxQldZS3RzNnNNQUt3WXRHRS1iWld2cmdfZEFONlhiZEZmYjg0dXpuZms4QXZNWHc2Uk1Bb2FORi1RWVYtS0hGLXZVSlBOTThyb1JvOWZNYXBtYzBCazY5M2dnRDhJLVJ0TjZoaXZQZEVRZ1I0d2FwamYxVGJRNjRzM2x2Yl9IeTJlVUNyWTYyMjJxa1JPQQ?oc=5",
+      "source": "IntelliNews",
+      "published": "2026-12-20T15:42:54Z",
+      "category": "global"
+    },
     {
       "id": "eb7b85c5a330",
       "title": "UAE's Oil Hub Under Threat? Tankers Shift To Oman After Iran's 'Tougher Action' Warning",
@@ -24,14 +48,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2xDMDJYNVd3R09iWlZxX19JLW1yNi0zYzc4eS0tUWEzVUlBQ1VvVDVkOGFfRnpkQTd5bUdIeHhrT3lsbHZ1Vlg5cmNFazQ3NklsT2tnY1M1OHJpckpMdzNFSFBXTDBscEo2clVsMGFkN0lwaFJLUGptWXJqellmUzBvMUxBNnhDTXpJZzln?oc=5",
       "source": "Yahoo Finance",
       "published": "2026-12-20T13:07:13Z",
-      "category": "global"
-    },
-    {
-      "id": "fa8967587386",
-      "title": "Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHJTdXBYRkdPU1R1QnhIWG9MYmw4cmc3a1Q3VGJOUWl6Q2Q5NlVtSWhXNTExVTFEOEdmQ3BzaFBQSnNXSXh1eXM2aDJDQmNHSmJTRDBsUzVWWlQyUGt3NTNpYUc2azhVTTloamVSSm90ajBUeWpQaU04ZTZFVnQ0aHJ6X0x0dWhiOHpvWFlDYzlMdGF6dE40ei1OYWl4NHhQOXo0QlRCVWphNHd2Zmc?oc=5",
-      "source": "Forex.com",
-      "published": "2026-12-20T13:00:00Z",
       "category": "global"
     },
     {
@@ -227,28 +243,12 @@
       "category": "global"
     },
     {
-      "id": "1517b417ac7a",
-      "title": "Maharashtra Man Hits 18-Year-Old Son's Head With Gas Cylinder, Kills Him Over Phone Use",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUnpZOXQzdlFJN09VYzI3TGJJR2s4VzczVzIyRzhnSkY5MnpJeGJCN3o1UnFZZVg3SVFJVHBWb0FULXB6dFo2TkgwS21KaS0xRFRqZkNXU2N3Q1hTWUdkVDBNaUNYUmp6ZW1VLUdiQUQwTUZ5STZLYVlhOFlpN25qLTk5ck8zTk1qenFKY21veWJlZG5nOXlzZGwySmd5QzVzbllwMHQ4ZWVEN0licFI4VmRIUkgyQ2JCMTdVSmRmVXZuR2Z30gHMAUFVX3lxTE5HeDM0bUh5ZF9Ka2d2ZTZ0cFBzWnlGUmVuNHhfSDdkTWhYZkdLZGlCc1pPeWo2RW43YlFvZnpUTk4yQTBibEF0eUM3OTFqczFiakNUT3gwd01RVzF5RXdLSG00LU9kbUh2bEE1WndOVm5rM3JrUU9EbHYtR3RPOVpFVGxfTDgzWlFDOE12R0U5MUVZY1NyT1VGLXE4Z25RNFBKOW5wRXNnYThVQkQ1SlFQQzlKeV9idzRtRTVVdjhyelBKZENxLURwTGI1Vg?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-20T07:38:12Z",
-      "category": "india"
-    },
-    {
       "id": "c1657828a891",
       "title": "ONGC Videsh Incorporates US Subsidiary To Pursue Opportunities Across Energy Value Chain",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYS0wMkhuTWpqd05MTE1MYkcwQmJFbExkZ1NqdTF4T0ZYZVk1NzNzRndULUxYT0p5ajhFOVUtQ09DUENHc3VVTXV5ajlvbjNTN2E4V2JCQ0czQVdwUnRITndFdVROY0htbjNKRmhaWmxhX1pQdFY3YThiZ2twdGdTM1NCSWxMamN3cjBUVlFjc285V2JrRVg5djlmTnFoSU9HZ05PWFRyMkhGb0psWmFjOHhtODdRam4zelZpamZ30gHOAUFVX3lxTE9SaU5LaE1VQjBPaWFEMGJfZHpjb3V2aVZPaGV5YU9QWU1pTDFQMzFhRTVGMzFqVkZ5NlZoeXM0YTVDb05qOG5ka1FKR20zRXBQVDlXWGRkV2JkVy0tdXhkdzgtdXZ2QmZwN0xSQXRETXluNk15X2U1NnVrd0dOMEJyVWJ4RVJ1dnZzczJURklGS0YxVXBaR3dmV0FYSktuQXJDQXZXREdSNTNmaG5hNGlDU2R2WVFHMWNpNm5ZQWJ5Y0I2OUZyMFR6ZHd3SXVR?oc=5",
       "source": "Swarajya",
       "published": "2026-12-20T07:37:21Z",
       "category": "india"
-    },
-    {
-      "id": "b62220888f98",
-      "title": "Hyundai E&C wins Papua New Guinea LNG plant order with Japan's JGC",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96SUI1N0lObEdwZ1hxMkxrODJTTXhNSkZ1MHFyVHlvSmdvNjh0RmVtc1pIN3prcC1UdnNpV2poVWFKX001a1NOZWpRM0o3ZW1EcE02VnpVbw?oc=5",
-      "source": "The Korea Herald",
-      "published": "2026-12-20T07:33:34Z",
-      "category": "global"
     },
     {
       "id": "4744aaf9adff",
@@ -267,14 +267,6 @@
       "category": "global"
     },
     {
-      "id": "40eea4bc2543",
-      "title": "Assam: Digboi Refinery's security under scanner over suspected pilferage",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcU5JX2tLSW1NX0QwZ2dFX3lXN1U2OTdwa0QwOEtaYUo0RWFDcVk5OG5vVlJYOEtGSmZxOENRclJ0SVdNdDBsTk83RXlCN3hOV19abzF4b1VfdzVfLXBieU1aU1FvTExjSzZhcmV1ZVc1WUdXQUh0bEJYb2VPN3dSYTFnZC1pTWZTR21rcEh5UGlKR3RSLUhXd0ZGTWNHUXc0ck16QWtZbllwWDNoeXNCei1rdjhHQnpKcGQyNnpwOXpDT1hlTWlMbl9DMTIyd9IB2wFBVV95cUxOT09kWHYzX0JOcUpac0dSOGN3U1dIQVhlekhZN0VDXzQyQzIyNXJyd19qbVJwbDFHZ2Y2MDFpTngwSmgxOUJBYjFRLTJRN3dLWTBJYTJ5SXF0SUFNNTZaYWlYTU1FQ3J2c0ZQZWJFS1VaS2w5QlNvblNvX2Z2aUtOQm9kTWlFeW45bGgwWENUcTA1MGxfaThfN0dNcUtUUlJ5Zm54MHhKUTdGVXktc1NSREMwS3JWQ0tsODJYbWJka21BVkFycXplSEJmVW5iYnY5aEdnaDk4QXRVOEE?oc=5",
-      "source": "The Sentinel - of this Land, for its People",
-      "published": "2026-12-20T06:49:52Z",
-      "category": "global"
-    },
-    {
       "id": "e58970e7c46b",
       "title": "ONGC Videsh incorporates US subsidiary to pursue energy biz | Financial Express Mumbai - newspaper",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1Eya2EwMk9MSjcwdzBua2ZMRndPQ2djYVdSMjVydU1zbzR6TDRGWVYzMXY1cWFRM25hd0NQTk1uZkRWdjJ0SWd6SUtPaWxlUHJtcjAwVVpWbS1zQURxVkJ2bUpGMk11SGxjcDA5UHNseHYtVjdsc3A1eFg1Ml90UUlsZFlrSVJBWEc5VmtRWmU2Z0w3bFpRQlJ0WWkyZVV1VkVFanJhQW5OeVJUTXhQdjhzd09MSmVxLXJVVWMyWnMxVm1G?oc=5",
@@ -288,6 +280,14 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZmNtZ0VDS0F5dU5IZG1nSTczZV9iOEUwRXZGQTJrbjNPUlRXTXZwOTY5a3MwQ08tTEdiRVA3VVBlcXZtb01LQ1JOVFkzNUhJQ29QQ1F4M3BRZnZyVkJ3UUFtWTVkanRwWjFOdXBMcXVSSEF0NDF2UWdwZ2dwbzExSVdEeDZKbF9wT1czbkdnbjBCTHc1UzBUXzA2bWswZ19PNmhzeGswS01xb0llSnl4NGxJaFpZYTNFMkhSMVVtSno3aFZWdU9oSVlaV3hOeEd2dG00b05n0gHbAUFVX3lxTE9JcUJjLUw4X3ZtYUpzYWc3UU81NDJZQWJlRTJyNk00WUs1cG1fdGxpTllkbXJkNWNadXV6RHdVZHNIR3JQVUp4TmdWTElXazJySVVNaXhoUmJhZFNLMGtoTHZONU5CVS1UZmwyUEdYTnMzZmVLY2dlYUExMy1FTkFuSDdfRTRnYVFwSEJfbV8tWFpvSl9sZng4X1BkeWVWVVJJWlhSZF85ZXF4eGN0cUFDc241SEpzM0RaSlZ6OGxQc0JVRWtUdndyZERIUjYtcHU0TC1FTEZJVXFKYw?oc=5",
       "source": "The Times of India",
       "published": "2026-12-20T05:25:00Z",
+      "category": "india"
+    },
+    {
+      "id": "bf5ac624309b",
+      "title": "Army divers join rescue at India coal mine after blast kills 42",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNDF1UDNMNndvMUZVbEVXY0NhVXBnbjB1QVBzMUZfREs3WW5kZEptcW1zb0ZNNkJBTHpVTk53eU4tTVhRaFYyYkhBa2VJeEJIeVZKT1d0YWpMLTNkUnh5WEpLRnBnUE8xN20zQUFLbHMybFNVUXVERmZ5S2ZkM2NnM1V4SVB5eU5lRFpxWXRTS2tMYU43NHVyY1B5NF9aZ2NDSmhBT0ExUGc?oc=5",
+      "source": "France 24",
+      "published": "2026-12-20T05:11:34Z",
       "category": "india"
     },
     {
@@ -312,22 +312,6 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONTkwb1dkY3Q1OG5kbDZHcVlSQkNXRUhYdU1XbEFhbW5LVHlhRnJjcXRIRWxGQWN5cHl2OHExV1RNbmhSWXhLZzItOXRTWjJPM1JyVm9iQS10QTd2dFloRXhVTVlUM0xNa0RrWnVaZVNIdFpaSXIwSExob1pVTWlOTVYzLTBVall0Y2tUNlg1UEdFRlU2ZlJ0alg3cG8xMlQxbG41dkYtT2REcVB6S1VaUTRKcUZyRGR0VnJ1MUUtMl9mbnU0NjZOOXJ5cE9YUjI3TjhnT2RCX3YwLTJxZWxFU3FUMA?oc=5",
       "source": "TradingView",
       "published": "2026-12-20T02:00:00Z",
-      "category": "india"
-    },
-    {
-      "id": "bb907b5b9600",
-      "title": "Datos clave: ONGC: OVL, Reliance Industries y Repsol firman un acuerdo; OVL Overseas IFSC constituye OVL USA",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQzJWSHdVRkMyZEE2U2hIUnVFaHkyaDlQSzVYc2prbWRValBZVk45SHZVRXBfcngzcnNJWm15T3FyOWdvQlhzYlBETHotSFktQi1nQVM0cTBQZ25EQzNSckJTcElPWkI3LTJiOVln?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-20T02:00:00Z",
-      "category": "india"
-    },
-    {
-      "id": "59761f45a730",
-      "title": "Sunil Kumar Takes Charge as ONGC Chairman",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMkZKcDloQTJKLU1CeW9vVjVmMjEwbHBBVm1KMjlrMnlQWHh1YVZKU09VUS1KZFJVOFh3aWxjZnktSnJuTG16czlOQlphMV9PVHNTNWxrbVhfeDNvWF90ZkZSSmlSa09oMjJXaVpn?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-12-20T01:27:20Z",
       "category": "india"
     },
     {
@@ -507,14 +491,6 @@
       "category": "india"
     },
     {
-      "id": "ce8be6d96912",
-      "title": "HPCL AGM voting results: Dividend approved, board reshuffle faces dissent",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRlVtUGVCZGpFN1dOZWlQNlBRVHlmUW10dnBPajBmbXF3WF94aGphN1FmVVFNVEVXNUF5dDhXTGZyWHh3X1B0WDdyNHNLdF93dms0UGl5Z2NDSTh4a3BpZUV5TWR2VWtuQmFudnliUk5aR0NSRzd1WlA2Wl92WEtYYno0SDVqWExHblpwT3ZYbUNNVlFjMWp5VUF4TTZReXlNWmJkVjdLcDlsa2I1Ulh4ekNHRC1wVG91TEgtQ293?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-12-19T01:59:58Z",
-      "category": "india"
-    },
-    {
       "id": "8fcf944dcc3f",
       "title": "LyondellBasell fire clouds PE, PP price outlook",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEN2UDFpZU9sckVxUV9Xd2Y4bWVXNU1wcGhYbjIwbGIyTjdWVVhrcVlGUUV0RXZkUzFudmhnM2V5OXNvdlp4dHhmTG1iVXBLTUgwQ3JIV1hQY25fQ0JYa3dpTmRJUnFTSHZvQTJJaUZITEplMjM4THRTMVhNNmNlSmpTbmk3bWdEX3ZLRURXazlkYVZTaUJ5aFRGeXJjeGcwOXJGcGtJVldzTFdWN3c?oc=5",
@@ -528,6 +504,14 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
       "source": "Reuters",
       "published": "2026-12-18T14:33:16Z",
+      "category": "india"
+    },
+    {
+      "id": "62b7a37b78ab",
+      "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOTVwSmFSLTBzdXdjNkJuRy1pLWpRRkVvN3h1MmlwWFh3SWF5M0diUGxVSmNXRnFBeDFFM3VwN0d6RDAwekZ2elpvUEdGb3pGN19wSmJSczVCY1cxc3JZUUNORUZZN1pWa245LWNSc3NzN3JDcVN3c1NtZmVIU1NHaHBSeXU5ai1pcXlLN0thVFVyTFZ2WExTc1RwdUlnMm44Sll3RlpBMFB4cXZvTW1CaHFBLVdRMUVDRnc?oc=5",
+      "source": "Rigzone",
+      "published": "2026-12-18T14:11:00Z",
       "category": "india"
     },
     {
@@ -571,6 +555,14 @@
       "category": "india"
     },
     {
+      "id": "4627daad4337",
+      "title": "IOC, BPCL, HPCL, MRPL in Focus as India’s Gulf Oil Imports Fall 13.6%",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkNRNnlzN25kSWgwcHlZZjYtaGxTN2EtRi1PS21RU1NPRUxTVVhXem5RbUhwWmxicl84YjlQYm5zekRXNjhnQnl2RGtmRmV1d3EzRENJT0ZyRldZdkhnbWp5VGlBWU9GNkFfVVNmb0M4aGR1WjJVR3BYakNnQ3FuYnRn?oc=5",
+      "source": "NiftyTrader",
+      "published": "2026-12-18T08:53:18Z",
+      "category": "india"
+    },
+    {
       "id": "4233a01c41dc",
       "title": "India open to increasing US LNG imports if prices competitive: Hardeep Puri",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbE81aU5yZXZOR01sUFR4YVloSjRUZEhHVWFQcXJ6LWt6Q0VGcFZQcUQ2WXRIQlYtaEpzZ29QRUFGTFZmM25hdlVQd3d5MG9VblZfMENTVjN0VExpY0V2LWt1SDFEMmFKWVBodDlSOVJDTG5NeGRLZkpxYXc2NFE2Q0w5TE4td2JxNWFxVkVyM1NDdU1DYUdmM1oxcHhWc0x1cFhBMUR6ZFZWT2ZzdUswSXM2ZzR5Qjlld1Q4ZzYybEMwRHhyOTdNUnpfRlFPUTdtQ0tqUTliOVl1N3RWM1HSAeMBQVVfeXFMUGVCOWR0UTB5VWs4Um1yUDV5OEVOa19CMHRHVUlIdTEwWUZ1M2sxMU5MMEFCNFpBM3gtWjA3a2tXbGl6QnF6LUVZNGFLakhOUms1V3BJRHZrUVhDOHZBUG45QV91bmhzLXRqRkJuU041eXFYZVFmVWlSV05IeDZCN0lvNlY4MHdqUGJBbFZkYUt3cGNVQzI0TDdUQVNfOUcxVnM5ajZyMXpXbU9UdXpTV2RSb3haQ0dIOXd2eGM2X0pBUG5JUDU5UTNkWWVma1F2SjAtU2M4MWNfaTFxZ2VzeUpMVUU?oc=5",
@@ -592,6 +584,14 @@
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNzZNZVp1SEN3Znl3Q0RUcmdqcXBENE05RTM4M1VNbmoxaVoxUGZ1NVRaN1F1TEdxOVlJcm9jNXc4b0VvTWl6Q0NEcVk4clA2SzNqd3NCY0k5STMyLUZaaFVCV1FlZjZqNjI2S2xNa2owTXpMN3hzVVZyd1k5NndLYnZqaG5odmJGTUdkUncyQTZlNTN6bDNYRXRqaE0wbDVwUFU1OHNscFdKdk0wckNjcll0N18tbGFTdG1mUng4RU0zZHBDSDNVVFg1Q1FIZ3hETEFaRG83aE9sWmRWbFNaX9IB5gFBVV95cUxNVURSUlFiZ0pLbWJWSDExbUhXT04zSWhHcnp4MEJ1dEhkYXlRZmxrSVZ6Zkt0VVE4TWV4T05QNGhrMW1pOW1HaHBpR2hPVnBqWlZ1Q3hTREZqOS1CU3JOWGkzdm5IWFpQN3FOQklPSDQtdlF2X05iSEpUaDFjSVp4T2RsVlJwV2szQkliTUJBX0QxRWNKd1ZpMXpBN05DTmJlN0lFNDNQdFQwWGdXeTNWR09mdXhlNVhvMktmVkdOSkVlRk1kejJmc3pPUmotRUJyaUIyeHl6aXoyTjF3NTBfTFJyWS0wUQ?oc=5",
       "source": "Livemint",
       "published": "2026-12-18T04:31:32Z",
+      "category": "india"
+    },
+    {
+      "id": "4cf2a43b2ca0",
+      "title": "Sea-to-scrap racket: How a traditonal fisherman looted ONGC of crores",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjI4cTF3WDVJWWhfZU5neTFqa1A3UC1Ock5nSk1wUWNkYTVIQi1GNmNmMUtOT1c5Q0pIMWpUZ2JuSXVpeWZrV1h4RTlERGVyMFRPZGRsSHZfdWRKU3VoVFFhM2lDd2lLSUhHeTBwNE81NlFZNlNESkllNE0wR1l3dXVrLVl4cDBCNGlsWXZlS1hLRktpZ2d3cklhM0tYcVJkS0I3NXFWUkp2TWJMWDhrS0xR?oc=5",
+      "source": "Mumbai Mirror",
+      "published": "2026-12-17T22:28:41Z",
       "category": "india"
     },
     {
@@ -827,6 +827,14 @@
       "category": "ppac"
     },
     {
+      "id": "37af327b5241",
+      "title": "BPCL clarifies E20 petrol testing procedure, assures quality",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2hRM3Z6cU5vWU11eDJGZVpXXzhPYms4ZUZIV2cwN0x0Qm00Qjdid3F4dy1SODMyRnlmSm9YRFFzXzl4SWQyM0tpU2RLZm94UWtRbDEzcVRhZld2U2ZHRDdjUGxYbVJ4U2Q4NzJ4NzBjajNKZVpnaGVmUjh2T2R5UFhOMUZLT3pMaXVtS3BB?oc=5",
+      "source": "Nagaland Post",
+      "published": "2026-11-14T08:00:00Z",
+      "category": "cht"
+    },
+    {
       "id": "75b319d540dc",
       "title": "E20 row: Oil companies dispute Karnataka’s findings of excess ethanol in petrol",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNME9OcW5GM3JoaVlZXzhCT0hEYmdpdkd5UHl0Qjg3djJ2UURqc2lmOWR0YWlPYk0yNWdlVUp5QjJxSXJUV0NmVXl1bERZdENlVmN5d3JyaWZKc3BiemxEcEJydllEall4NEZYakJISUlKMnhERWRpZFFnbGJIRmR1NjFaWnBGendVWmdEYWt3MEwzZHhDMXIxY0RtVGR6bm54N1l2aU9McVJxdnA5VFBHb2ZzTU1SSEg4?oc=5",
@@ -897,130 +905,11 @@
       "source": "NewsIP",
       "published": "2026-10-22T07:00:00Z",
       "category": "cht"
-    },
-    {
-      "id": "d4036891c194",
-      "title": "Prices",
-      "link": "https://ppac.gov.in/prices/prices",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "13f5719f1137",
-      "title": "Indian Crude Basket (ICB) Ratio",
-      "link": "https://ppac.gov.in/page/prices/indian-crude-basket-icb-ratio",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "833e963bc084",
-      "title": "International Prices of Crude Oil (Indian Basket), Petrol and Diesel",
-      "link": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "89bf707cfc84",
-      "title": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG",
-      "link": "https://ppac.gov.in/prices/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "0e0327c8bf04",
-      "title": "Petroleum Prices and Under recoveries",
-      "link": "https://ppac.gov.in/prices/petroleum-prices-and-under-recoveries",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "4abe71a2f59c",
-      "title": "Retail Selling Price (RSP) of Petrol, Diesel and Domestic LPG",
-      "link": "https://ppac.gov.in/prices/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "a5a5feaa9b19",
-      "title": "RSP of Petrol and Diesel in Metro Cities since 16.6.2017",
-      "link": "https://ppac.gov.in/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg/rsp-of-petrol-and-diesel-in-metro-cities-since-16-6-2017",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "d932784727a0",
-      "title": "RSP of Petrol and Diesel at Delhi up to 15.6.2017",
-      "link": "https://ppac.gov.in/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg/rsp-of-petrol-and-diesel-at-delhi-up-to-15-6-2017",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "b4d4bc48d272",
-      "title": "RSP of Domestic LPG (non-subsidised) at Delhi",
-      "link": "https://iocl.com/prices-of-petroleum-products",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "2016d3cef9dd",
-      "title": "Price Build up of Petrol and Diesel",
-      "link": "https://ppac.gov.in/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg/price-build-up-of-petrol-and-diesel",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "9196ece2fa04",
-      "title": "Fiscal Subsidy on Public Distribution System (PDS) Kerosene and Domestic LPG (Rs. Crore)",
-      "link": "https://ppac.gov.in/subsidy/fiscal-subsidy-on-public-distribution-system-pds-kerosene-and-domestic-lpg-rs-crore",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "2b59d9825934",
-      "title": "Subsidy on Sale of Administered Price Mechanism (APM) Natural Gas in North East Region",
-      "link": "https://ppac.gov.in/subsidy/subsidy-on-sale-of-administered-price-mechanism-apm-natural-gas-in-north-east-region",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "cb39014b2edf",
-      "title": "Import/Export",
-      "link": "https://ppac.gov.in/import-export",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "484cadb0b0b9",
-      "title": "Current Report",
-      "link": "https://ppac.gov.in/import-export",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
-    },
-    {
-      "id": "74a31056b22a",
-      "title": "Historical Report",
-      "link": "https://ppac.gov.in/import-export/history",
-      "source": "PPAC (official)",
-      "published": null,
-      "category": "ppac"
     }
   ],
   "source": {
     "name": "Google News RSS + PPAC official notices",
     "note": "Headlines link to the original publisher. EnergyPulse does not copy article text."
-  }
+  },
+  "last_error": "ppac official: IncompleteRead(261536 bytes read, 1321284 more expected)"
 }
