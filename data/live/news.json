@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-24T17:21:43Z",
+  "checked_at": "2026-12-24T17:55:29Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -27,12 +27,28 @@
       "category": "india"
     },
     {
+      "id": "9f0ba8d26cec",
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-24T16:37:45Z",
+      "category": "global"
+    },
+    {
       "id": "5f3c8a10dbd2",
       "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMHk4ZXNPQUxfMVEwbU15R0RkSGxqSlEtMjlOZ0otU3Mtc1hzeDVSVEsyVmlKcjhxOTBsekN2VTAwbkdhUFVxVmxHdGxReHFIRzhQbUtFbnBpUzFibVVRMkI0cGt0bzVSN2RSV2hsNkxJdHp3ajZFcmpXUGIyd1RnSDJvTEdVVlYzUlVNRGtkT19ienhjdXNkcWplQ1UtaDd6b2tQcTVnX3EzMksyOUkxamFHSUJPNFhHc1Y2dlRB?oc=5",
       "source": "Rigzone",
       "published": "2026-12-24T16:13:00Z",
       "category": "global"
+    },
+    {
+      "id": "475cb56c22fa",
+      "title": "Oil PSUs suffer ₹88,153 cr losses on petrol, diesel sales in Apr-Nov: Govt",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb3gtWmEwX0VhclNYazJvX3JLUHZVYkRBQ3dkSTF4cnNickY2VERIbW9oWWJwb3d1dnhlSDhTZ3diSHVoMnhEMTBrQWVNdmdxN3g4WEtyclhlMEt0MG94RFpsSmVBdURvQjVKRHBfZEZxbmV5TjFOejRJbUZ5OEJBNU50REE1Z05lczgwclF3N0U1eERjZnd4SklPdEc2XzdMQWhPOUlXR0ZmM1ZIajJRZ3pCaEc4UVNKaWFpSGpXQ19QQUY3ekM0M3A2UDRsZl9qeDNTcm5WTllQR1lCNGfSAd4BQVVfeXFMUG94LVphMF9FYXJTWGsyb19yS1B2VWJEQUN3ZEkxeHJzYnJGNlRESG1vaFlicG93dXZ4ZUg4U2d3Ykh1aDJ4RDEwa0FlTXZncTd4OFhLcnJYZTBLdDBveERabEplQXVEb0I1SkRwX2RGcW5leU4xTno0SW1GeThCQTVOdERBNWdOZXM4MHJRdzdFNXhEY2Z3eEpJT3RHNl83TEFoTzlJV0dGZjNWSGoyUWd6QmhHOFFTSmlhaUhqV0NfUEFGN3pDNDNwNlA0bGZfangzU3JuVk5ZUEdZQjRn?oc=5",
+      "source": "ET Auto",
+      "published": "2026-12-24T16:00:48Z",
+      "category": "india"
     },
     {
       "id": "6c361019cc0c",
@@ -59,11 +75,27 @@
       "category": "global"
     },
     {
+      "id": "e2ec1beaae30",
+      "title": "We need a regulatory framework for AI, says Jefferies' Brent Thill",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEpmZEkzaHRUdjZNNURLR2gtQzVPeC1YNG8yX3dvRHVNNWEtU3JJVlFMaXhlS2N6OWFTUXI5X1c1bmYwMlBlN2F1cW1nT1lBSHBkRWY2cHRDc2NLV2o1cFluNEcwU0xwb2pXSUtpRmxCRnNpSHZhRDVETmtUMzY0X0NKRFdtRmpjWTJPU3l4QUtveG9ybDlBUmRZQU5VdVEtMGRzejllaDZleWc?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-24T15:23:58Z",
+      "category": "global"
+    },
+    {
       "id": "ed06bde5a66e",
       "title": "Two missing after projectile strikes oil tanker carrying 13 Indians off Oman",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFNiU2JKUHE2MTZnOFNrM0k5RUUxZUpxR1ZqcHEzekI1b2xZeDFKbUZXZThkUEFPT1hST29JdkJUVVFIWU5xRVR3Y0huUHhHclBlQThRbEpReC12ZXF6Z2U0UHdidTZCSUlxSHRYaUoxdEVBQ2xQdWJ1MVZ5cWgzRU8tSnFOM05McDZQNkdvQmZXVFYwNVU3NlpGa09GeFFvdHo5S3ZQZXV0YmxiV0xRWV9ubjB3bnZ4RG5XTV90akNubXhrb0lLM0JRVWNCbnh5V3ZQMNIB2wFBVV95cUxOVGVmZEtoT1VPekEtdTQ2U3Zlb1NZcDUyWTc4TjRNNWNrb1dSOE5FYmlLcmwwYTJ6Y3cyRHZPelZFR1FVTmJxMHRVX0EtdDlpVDRJVXlEM2o5czFmX00yQ3NaQURfaDMyTHZsYl9QMGM0T2kzM3pKa0hfWU5jTEl3eVMyWndHRlctaHI3NTNFeENyU2VZTVJwVWZXZXpRUHZENkpieW05Rm14TlB1R2pCQm5XMnotV2oxdUFIeVYxZzlmNTBPNnp5Um1xNGZMbjl0dDhXRkdORkpLYms?oc=5",
       "source": "The Hindu",
       "published": "2026-12-24T15:17:14Z",
+      "category": "india"
+    },
+    {
+      "id": "162586f70a86",
+      "title": "OMCs incur ₹88,153 cr loss on petrol, diesel sales in April-November",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTFRaMmRneTA2TGxKTGxHS1BMWEhJMVBRa2t5NUpaRTloa3lUVnpkaXFOSmNyRnJ6VmJuUU9PZHczcUJZcGtDajV4bXhYRXEyNEEtVXZEQ2ZJR0VOY0dVSFRBc3l5TGlQMkR3cFB3NFV2TXkwd2dRTndUOWVjZFN5bEkxYmtBRXVBMFVhc0l6Z1RieGNwYXJ2UU1xM1Y2ZEdSZTRTdnRtdk5uYm12WFd5ZkdNSFZNTFZXbkU0SUpaSEdFYTZ6WWkwWi12VnZNd9IB0wFBVV95cUxOcm5RR21xUW5zLXVDR0VKSDd6NUxMQjBLcXlXcnk4Qy14YnVNRGE3cjUtdnZLRUN1YjlQcXpzblh4VUFtOFNPZlVUelRyMFUzQVBRMVZwUHpHX1BSbXpNTXZyZmpyQVluQUk2MGFldEE4YVNBNWJtQmtJM0pkRFpmVHdTSlUxRHZUUENaVFU3S3VuRk5kZ2xNOVo0WklTWkJ6bmlDdnE0TVRSQjJQeTAxRDVWZkNIRFZQUkJJdVpGa3VvaHFwaDljVUgwSGhVRnlaRmFR?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-24T15:10:47Z",
       "category": "india"
     },
     {
@@ -89,6 +121,14 @@
       "source": "Rediff.com",
       "published": "2026-12-24T14:58:56Z",
       "category": "india"
+    },
+    {
+      "id": "408b34c81733",
+      "title": "AKTOR Group finalises stake in DIORYGA GAS",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFVrSmNHYlQtM2E3OXB6eE9LSkduNnFHeWNzUUZEeml3N21xS18xaVdSTmpGT2pDa2RvVjZQZjR3dDhxR01vZml0bDNVWWxNdWVIYUwza1NUc2xGQjZiTVFaS3Q3a0dVLUt5b0pNOGgzSWpQNkktU3VfZTMzc0hNRk55WUxxNlhfYVV3Yk92VXJ0bnFpN2hqTw?oc=5",
+      "source": "LNG Industry",
+      "published": "2026-12-24T14:07:11Z",
+      "category": "global"
     },
     {
       "id": "e17787a18aeb",
@@ -131,14 +171,6 @@
       "category": "india"
     },
     {
-      "id": "fc8735e38634",
-      "title": "Two Indian seafarers missing after oil tanker hit by projectile off Oman; 3 injured",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR0pfZS13UnBhTVpRSjR6QnhpQkRvUzZXb2NaN3R4U2FwbVUwdWtJRjREWjNxcDRIcWVSMDlvVnBtbVQ4REpwSVBwdjcwOFBoSmNiZjFjUVlxako4VF8tWnNqWE5sUFEtRGpWVUVFcUtRVEdfVmhMcnNCSmdzdHdRWFF4LXozZDlaVURPR1VrQy1JY1dnNjRNbjAzdHpPY21mQ3ItSHhhZ2JjWllRbmFDQ0N2bVVGS1FGSWhaaHNJYWpzTFNaMTExYWdYb0FxcF9YaGxjbFhxRFdPZ0g5eHFoRjNyUUxoZjdHUDhV0gHwAUFVX3lxTE5lcVdhRzMtcEVhYkZhZ05sVUkxTFEtc2F6UzBwaEp5TGRsVFM5MHRsYzFhQWNlY1NUemxYV1VRenRMcnJiM1U1OWQ2bXpUTS1DMEZRYmNCYXpCdmZ2TGV6V2J3cUd3ZVk4ak9PZmJ4X3ZRc2libnN3Sm4yYWpRTEJKdHdPR2FEV05tWF8yOUJ2UnRjWnNIcTdMN0d0ZHBfek4tNzlYV2d4VnZGTldzbW1yVzR1cmVIcGp1WVlNeWNMR2Y4cmxCa1hQSUliRW9aYU9VWUZHaENDcEhIa3hUMW5RSVkyNlh0cHdOZ2RPcTFTTw?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-24T13:11:47Z",
-      "category": "india"
-    },
-    {
       "id": "0df105d9b069",
       "title": "QatarEnergy seals three-year LNG supply deal with South Korea for up to 2 MTPA",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUllRUYtNmR3SHl5SVNxYUVZRmlrbHExUUtYSGExZkNSUlcwS0l5MmNVNHRNWG1VRmZNYUFPUmFDeTNBTEo1WXBZR0s5QVE4UmZDRzAwbWlrZ1hoeTgtbkdfM25vUzBMNjhQTXBhbVBNRTlweTRWTDRiWlRmZ19DdWxpR2xPeGR6ZEIwbV9Md25nNzNEd3BEaVNXeE5lYVZ1aGJBOG5seEVtbFN1Y3FiRExrVUhzOUYwOGloMmY3YU3SAccBQVVfeXFMTU9haExlVFN1cENxaXI2WUs4YldqYkxpbVVoc2lGZU9GbXRYQXB0ZjRNQzBMazI0eDcybnMtX2NaY1FHeUVvYmp3NExURS1raVlzUHpodEZsYmlpcFU4T1QzQ1B6aGZFQVQ1MUhkRnFPMWVTU1FORUlqeVhCczh6eEVPaUNXb1V6SWJEWVRuT2lDRVNRcTR2cnh3azQtQ1c2Wm1TakhKSEhqSzFZUFVFbE12dHNFb0ZqV2h2VjdrYnBxUlotaTBmUQ?oc=5",
@@ -163,14 +195,6 @@
       "category": "global"
     },
     {
-      "id": "daba553d9f16",
-      "title": "Two Indian Seafarers Missing, Three Injured After Projectile Hits Oil Tanker Off Oman Coast",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcW5YYllDdWFRM0o3bDVsR3FoODdGcTd0eXdYc3lWdzVfbDFFYnN6aUVZV19LSlBISHRSSG9SX1FBQXZ6WTZmbkF4ZEgydU1EWFhQdUVBZmQyZWxyZjJTV3RtTGg4SEd0a2szLUtqVzV6WXQ2aTFjUVlEb2htRkh0Q2Uwb3FsbEsxRng3QTZXOGdWTEQzWEtneXo0RkE2Q3pWc0lGRnJvLWg0Q2RpQjFNc1g5M2VUcG5SSjJCaTJxdzcxazYzTGfSAcsBQVVfeXFMTXl5Zkt5aUFaZmRMR3A4emt3ZmhJeEFQSDRuSzNOVC1iSk5UZjhlaWxyekF5dGhibnJUV1hOcDlWdjlfbnl3SWE3a0hiTWRWRENFdXVkdkxDQVFnc2owSUt6Y3FIMTBtb0hKTG9GdFlmUkdpUjFtVHhscmxoVllMUGJ3UEF2c1p4QmNSVG9HLWNnUHR4eW9NQmFmb2dYOXNRb09pQ19HZFFwdkpaTV9weDl6NXpPVVhZaTFXVnB1MzM5NHZ1YWNkOGVIdUU?oc=5",
-      "source": "News18",
-      "published": "2026-12-24T12:25:41Z",
-      "category": "india"
-    },
-    {
       "id": "fdca722e345b",
       "title": "India bonds post first weekly loss in three on oil spike",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUl0X3Nxakhrc09SdW50NGpucDl1Qm9ENkRFQlFLUWNZMEcyVWFmV2ljcEMxaGVEejhiLVFBaUdDTF9BRnZFUzRMREN6SzZXaEtUdzhSVERCY0FQUmp6Q1Iwb3NRc0RYeFgzcjZ0OGUyTnoxTFBQcUVVeE1PWmJXcEtvT2lJNWpuM2k2MGwzRng4aGphTzE1eXZWd2NvbGxXMkRHOEU2bW51MWhEOWhiM21WRTBzOWcyZzlvVGQzZEhXd9IBxwFBVV95cUxPVWcyRFNmaENiZ1FEOEktY3pLSXNXbFBjM3lzS3NFRDI4ZkhpdGJFMnF6OV9EWEJwa0I3bFZQTDRqeU5rWjc4U1o5YWgtbm9ZSEx4Qno2QWVlVEFFbWkweUFGQXZqVDluc1YyNmpBeFhvNW45MkFDeUlFVjFEN0pqTE81bjZRVFdHUUIwRk1FR3BUVnZUcDlOUWFpLTBORmxTODlQal9OX192M1k0QlZzdWh6Q1UzbUJkMEoxTnkwb2xUSHhuQ19n?oc=5",
@@ -192,14 +216,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wR01wdXctT1JqRG1hZElBMmpMaUhwbGdLanBpX1c0cmt4NktJV2VreVdOY2dFQ1pRVzNkbUk5ZnhPNUU1Skg1elFjUEJlemVKREFPbUpQb0piTlR1U2VXRnRPQnhnOElfZ0RmaVdiTFprMUg4WGU1OUw4WUpTY2M?oc=5",
       "source": "TradingView",
       "published": "2026-12-24T12:15:51Z",
-      "category": "global"
-    },
-    {
-      "id": "5023c35872ad",
-      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-24T12:11:20Z",
       "category": "global"
     },
     {
@@ -249,14 +265,6 @@
       "source": "Indian Masterminds",
       "published": "2026-12-24T10:49:05Z",
       "category": "india"
-    },
-    {
-      "id": "556142b27c69",
-      "title": "Natgas: TTF tests fresh 4-mth lows as US LNG supplies offset Mideast",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXNjUHpBY1ZRTEVVVWpBRmZVQzBFWldCOHp2N3NvLUxFXzJjLVI3eTY4SVdTX1V1MDR6TWdZR3FURl9ERDNtVzRiTVpBbTVYRFhaM3QxWWVWdXY5alEtQ1ZoRUxlNWJOWUduYzZ5cloyN1lDODRNYXhleW5YQmpJcGxrWS0tYjR0eWpHLWtnVmdFRHFVRllBYy12UDhWQVhEOVRjazA3eGtaUlFwcW9z?oc=5",
-      "source": "Quantum Commodity Intelligence",
-      "published": "2026-12-24T10:37:27Z",
-      "category": "global"
     },
     {
       "id": "5ff1a46ddeac",
@@ -329,14 +337,6 @@
       "source": "Lloyd's Register",
       "published": "2026-12-24T09:17:10Z",
       "category": "global"
-    },
-    {
-      "id": "2dfdffe82cf0",
-      "title": "Haldia+refinery+fire+watch+video | Tag | energy",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2FvampkTDhjZVhaSFlxUUtkZDZIQTdEaU15ZGt5c3lSV19HNFpqQ0JzYzM3NmdXdjdxcVFoTWR0RTAtYkRyOXdCRDBZTnBXdE1BSXpwQjlERXhyem5kVUxUZUdVTWFvd25FOGFFT0lhZkkwanB2SFBrRXhyNVVtQzNjZGdWRTA?oc=5",
-      "source": "ET EnergyWorld",
-      "published": "2026-12-24T09:03:20Z",
-      "category": "safety"
     },
     {
       "id": "37b6bfcf7ca7",
@@ -507,14 +507,6 @@
       "category": "india"
     },
     {
-      "id": "43b92d54a1f9",
-      "title": "China chemical plant explosion leaves 5 workers missing, 10 rescued",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFhnUGFPeDR1RmREandGeGtEMmp5VHdwN3ZtZjgyZmVwWEljbWt5SnJfWXlMRkZCR245Y3FHTWwxQXpIR3FMOE5TdzdjTG13U1QzTzVuQmlZRVNfaUdlSDdTbXpfV1ktM3lRYkZhTGljZnpPX3ljSXZ0OVlkanI1dEMwUG5uaGdvWWlQLVhBNUhFOXhzaE5pM09pRXVvRVRycnRQT2x1T2VKNFlsRGhyTQ?oc=5",
-      "source": "NewsBytes",
-      "published": "2026-12-24T04:50:25Z",
-      "category": "safety"
-    },
-    {
       "id": "db9cb0e56aa2",
       "title": "5 missing after explosion at chemical plant in northern China",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1N0akk0UUlRYWhHUGJKelFpR3JFdHNJajhVQjZldHZvVmtreTZPWFlxQXRxeFZidmZOclNiS25wOUpRSmx4Yy1NWWk4NmdFNF8wazZGejV6NVdZU2hsd2Z0Sld0eVhwQXpnY2FYSGxVQlNySFE3ZlpKWVplRWUyV2JJSzlxZmZXNFpGa2ZpZjRkVUJqNmVuS3IzWHVBemdjOTdSWU4yZFNycUXSAbABQVVfeXFMT3pSUUtibWllMFd5bXY1RGtFeVZtQXNlTXhtYnR4clFkQUkzelBkQXkwYmFjS1JMQ3R6V09WRUtMWEpPMVJvdnNpcU5VYzhsVXE2MGNXRlZ6QV9IN2VKZHQwOW1fT3h0UnhYOGxBWkNvNmVUUUpKNloyZW1OV3RGdFU5ckpneTE1TzdpVmZTYnRyUTVqLU9DX3BuSG1iX1FWMmRzMy1XdVV6QjlSNGswMUo?oc=5",
@@ -544,6 +536,14 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlFVXzdyWFNoV3dqRUJTdzEwNTRVVXBEb0VIRXRzWVJDWmJ0VzVocFJzVXRuTkhCRXBYTHExVUM0aVllSDNST1c0MUpDdTlUa3BJMkVjLVRmbnRRUzE5MThrdDd3OVREaDczTlVLTVZPTEdxTVQ2eVZ1dFhpb0o3R0tsb0JLM0x2VlQ1RklFSGtHU2ZaVzZQcnNoRWdQaTFfUXBBQnJUMm11UHVHVGdHd21IalVfRVhKMEdJcW5KZU1rUWJibE5WaEpCSzZkUkhxaExF0gHTAUFVX3lxTFBtVTBoS19BMjVhYkxZbFltRmtMMzBQbDVYd2dmSlhqYW4yc2dGOWdQcXpEaFFOdDF5bUJsOHM1M0pQUWR0dFlmWU94RGc5RGRKWXI1d0hGVXFfSUVSc0VvY1JyRTRGdFk1VmtDeVZDSE1MUDV2anRZdl9vVGxia2NtWm04RkxSay1qbXJ2OTI5dnZUMFp1NWd3STdFaUtjaUd2Z0pMZmNkdnpocTZuaFVmUEw2dnNvM00tQ0FCWmxXaTF0eERadE5aOTNHUEtBM1lIdlE?oc=5",
       "source": "South China Morning Post",
       "published": "2026-12-24T03:10:30Z",
+      "category": "safety"
+    },
+    {
+      "id": "2d53c6770eb9",
+      "title": "Chemical plant explosion in China leaves five missing, two reported dead",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLTdyXzFfNDFqN2owTWRjYkM3RmxhVVNBY1Q3cXJwampKczJWeThxUlk5TUpmaW54c2p1bG05SkFtREtYaFdyZ0pidUdiZHhwdkVsYlR6TG01SERrbjR6MjdfaUE1LVRqNS1TWl9saC1XY25zRHBVRHExNGhLaVk3Z3NrMTdLS0FxY1FfNmdMeE1wV01hSVk0SE9KQ3g0REtFQVZjYjAyZFUwZmY5YkNvWlRzaXdvV2NFc1lseDVFc3d2dF9WV1U0YXB6Y3lIZG5HZVEtSzdLb1FvenUtcE5rZGRR0gHiAUFVX3lxTE8tN3JfMV80MWo3ajBNZGNiQzdGbGFVU0FjVDdxcnBqakpzMlZ5OHFSWTlNSmZpbnhzanVsbTlKQW1ES1hoV3JnSmJ1R2JkeHB2RWxiVHpMbTVIRGtuNHoyN19pQTUtVGo1LVNaX2xoLVdjbnNEcFVEcTE0aEtpWTdnc2sxN0tLQXFjUV82Z0x4TXBXTWFJWTRIT0pDeDRES0VBVmNiMDJkVTBmZjliQ29aVHNpd29XY0VzWWx4NUVzd3Z0X1ZXVTRhcHpjeUhkbkdlUS1LN0tvUW96dS1wTmtkZFE?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-24T02:14:08Z",
       "category": "safety"
     },
     {
@@ -595,12 +595,12 @@
       "category": "india"
     },
     {
-      "id": "dbb805bfdf3b",
-      "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-24T00:39:38Z",
-      "category": "global"
+      "id": "e1932ebf4f8c",
+      "title": "5 missing, 1 injured after chemical plant explosion in North China's Shanxi",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSFYzZk9ybV9qVDhsWnA1V2ZKbGQxRk5kZDNCOGZiTllYUzdyeFpjc2R0Z25PQnNtNkhWVFdTc2tUQ1I4TWI0UXlOUDBvRHppOER2MVF1YlE2MFlNbVVFMG9yZVpoSXlnNEQ4UEhGQjItQk94cVNab2NXVXljQQ?oc=5",
+      "source": "China Daily",
+      "published": "2026-12-24T00:11:30Z",
+      "category": "safety"
     },
     {
       "id": "2dfc79672485",
@@ -763,14 +763,6 @@
       "category": "ppac"
     },
     {
-      "id": "40bc25526567",
-      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-19T14:12:24Z",
-      "category": "safety"
-    },
-    {
       "id": "5b0ca6b82e91",
       "title": "Ilsky Refinery in Southern Russia May Be on Fire, NASA Data Show",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M3JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc?oc=5",
@@ -832,6 +824,14 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3ZJQkc3WG0zYWdnaWl0SVo2YnBOekRydGhiVWp3V1ZDV2R2aTNJcUxybUNyYm9ZMFVjLWJmSWgxajB4Vml3aTJSd0JPSEZWT3BfeW5DS1lNMGxMNXR3cmc3aGRyeGotQkxsQ1N6ZGh4TmpQVnZQeHlkOVc5aGZoQzdKZVgxOWtONzllRVRVaEN0UjF0aVBLRkl1RnprandZTV81QklrenFMa2Ywb0lOd01wcW1pa29UenBVT1hZU1dGemItYktOUHQycWN1b0c10gHWAUFVX3lxTE14U1pPb293UTlNbGF0M0FkbUZRZzk3SnlUTlZCVVJPbVJmQ0dnOGYwbXlHWmRRcGctNVJqVWJ6blFnSHlaWTRwU01tREh6N2h3WFYyZWRTeGRtLXVHck4waVktLWVwQVB3eVowWF9sVk1YMEg5UmQ0TENyYjBMVThSYjRfQ0c5RUU3aW1Qdy16VVBvZXVhdkdkc2NISkxlWXRMeWVDdW54c3FmQ01KaHRVV2k4bm5IcHo4Z3pQY011U3dfQUlNaXBhOUlrR2tKWUE5ZUVYbGc?oc=5",
       "source": "Business Standard",
       "published": "2026-12-16T08:47:00Z",
+      "category": "ppac"
+    },
+    {
+      "id": "4525935b9a6b",
+      "title": "India's petroleum product use falls: Is a clean energy transition underway?",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG9WdFdQLWpVbUc3Q1RpYnlPbUFlUm5RSDhTeE91VGV2czRid1B6Y29qQWRwMzZUUWs5MUwyM24tNDNvSTRsOWNTek1QN2VkWDh5SWdONGxOTC1SbmNLTVl5VDhsUGM2X2JNcGJlVmE4cGZOVHpHSnVpSl94VDBCSXo0OVdONHRFdmRzRS1jb3NueDRMLXZicFpuMFhBSEJVYjFrdEtCREJZc1dRYjF0NTNUSzlRN19yOC0xUmhZZF84NUtURzE4VGY5UDdObWhKZWNiVi1rMNIB3AFBVV95cUxOV1ZQaXMwVnkwVlcwMG10WmdXWXZ6Ri02WmRCbk84ajJmUDBabTlNWG00RUpTbVN1TlNwUjNvWTB6UjBreTY5MURWdzZCQks1TWRlOUNKUlFqcmV6NGJsMXpVTmlKbWhhYVV4UmsyOXFNdHdsWTl4RExFcWJtSGxEU29lZFhXdzZ2N1g0U3Q0YWJ3NUw3WFpFejh5YlROSmpFZFVrcm44SDZ1ODdyQ0pmdmZhTllkeTh5VlM3R3FfWFM2Z2R1bTJQNEcycTI3LUk0Wlc1WlNqUWdCOWZo?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-14T16:52:00Z",
       "category": "ppac"
     },
     {
