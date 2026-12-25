@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-25T17:16:12Z",
-  "generated_at_ist": "25 Dec 2026, 10:46 PM IST",
+  "generated_at": "2026-12-25T17:55:52Z",
+  "generated_at_ist": "25 Dec 2026, 11:26 PM IST",
   "sources": {
     "basket": {
       "status": "stale",
@@ -13,7 +13,7 @@
     },
     "news": {
       "status": "partial",
-      "error": "ppac: HTTP Error 429: Too Many Requests; cht: HTTP Error 429: Too Many Requests"
+      "error": "safety: HTTP Error 429: Too Many Requests"
     }
   }
 }
