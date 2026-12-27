@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-27T17:00:17Z",
+  "checked_at": "2026-12-27T17:29:48Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,22 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "e8266ccd2262",
+      "title": "PV Gas breaks ground on $1.14 bln LNG terminal in central Vietnam",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjJEX3diUi16QVdJMmZEOWdFMjNQNnFPTW1COUxLT0tGN0RkNk9JUkszZkkxbHVpRmJqMjlRWjhkQWVGQmpFUE9nUWpwOVZId05waGFtMFhra3Q5MkYzNWg2RFAyeUdDemJRMVI2V2hGeGFoOEVTYnN5RWUtbWJQc09Zc3NRNVhFbTU2SU9ScERjcnQwekVhMGZqSW9oRlk?oc=5",
+      "source": "Theinvestor",
+      "published": "2026-12-27T17:28:03Z",
+      "category": "global"
+    },
+    {
+      "id": "b23d7e54316a",
+      "title": "Pookie For Heroin, Delulu For LSD: Mumbai Cops Learn Gen-Z Slang Used As Code For Drugs",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSkpnMFpkVVE2eXJFOUtKQW1WMkpVUXhEem5iMkNDZUpNdzdBYTdUbElxb200S2NQZUtERkRyam1faEpRajU2OFlmSE1QUTZFaEVmTXUxd2w5MVRGdWI0LTZpanRpTTZWeWZ6Mm5odUxJNXZRMllMQ1RySnkxMlU0bXZ3SjBYMEFrNzRaVm9zX2wxdHBVNklEb0tmc1p2cHlSbXFUbHBnYmM0eFhvaU1sVkFkZUEzbFlic2kzX25KcXhsTFFfMVM2MmtaYno3TXFMdnYwbm1yRGpPVWV6c1BDRk1FYVZnZ3AtZUpV0gHzAUFVX3lxTE5xelcwSVBmU2pQS1ktVmNLVDlMY3BWMk9YVXYzWTdwVmZmRzhvZ2h6RTRRSzdJS3k4MUs3bGY1cmthbENpQjItOGtTV1ZOQmctZk5kZ0hpWlBybG5VME9KdU9FMkpscUJ6VDdxMWRTUDNqcUtHc2dPeFRyY3BUZ3ZBTHNUQ01LWk1QRDlXZW8wZUJOMVk3NTJXZTlFRmpmdnh1S3BUeGxhU3VfTUJ2U3VKZFlzWTVNYTlLRE1PNEM0U2NCMmxQQTIxNW93M0F6d2pmdEQ2R2g4NUhnLUQxb2dfbTMxcUZ0YktVemxDMWJHUHZFbw?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-27T16:58:36Z",
+      "category": "india"
+    },
     {
       "id": "3279e4a0d3c7",
       "title": "Refiners keep fuel prices unchanged for 15th week",
@@ -195,6 +211,14 @@
       "category": "india"
     },
     {
+      "id": "8acad09e1a4f",
+      "title": "IRCTC, Indian Oil, Vedanta Aluminium in focus: List of upcoming dividend stocks, buybacks, stock splits this week",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnN0QURWYnVZWWo3ZFhVVnJwNmY1bEg5a2VsNEVuWnlOQmlZU0FPSzdNVl9KZk9lMkdpcE1NM2w2eDdBbnlqU0tLX1N0SDhkMHh2Mkd5QzVoTEJsNC1zOWFNR1o3S2pnYk9KUDRVNjc3X0kxcmN1ZFNUMjhIR3dzM1J4bnlybFZOM21TNmhMSi1UY2JuZ05LM1UySzBWV09LM1dfMTRHdzcwNWNKTmVTRWpTR3g5NU1RaE5YX3N5VnRibUVyZ1JfZlN5NTJUM2VCajNjWTEyVHRlWUpadEZiX0ktNnhiX19qQjJTSmx6TWFHR3FFWWtadW5Gdw?oc=5",
+      "source": "Upstox",
+      "published": "2026-12-27T06:53:21Z",
+      "category": "india"
+    },
+    {
       "id": "e60a21ec2475",
       "title": "India's oil and gas sector: 2027 outlook - from crisis management to strategic resilience",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVzZrbEtxN1NoZzRWbXVFNHV6VHdNUkVJaEYyTDZLM2NQdzh2eHNybVJpQ1UyY1lpMUFHQ3NDUVlCZW5EVklwMk5kdmdZOHFfXzJUSWZtbG5GX1pJU05jandsdW9EYTNRcHdwRUdJNng3bXJ3blFhUjFDeS16aHhVSDRZMzFxdllDMVdncWk4akI2NjNRbG5rajAzM2lybUJFNVI3eDE3aHhMWmpxSTVBb0YtRWhSYmppYVJLNGozZkRRVnU5VGJleU90Z28telFlMUoycE9tWF9SSkE1MklXbGtJRXBRdlpCdUZSTTV0VFFjMVlk0gH7AUFVX3lxTE14Zk4xdjNTenFhVUhLOWRqQmhMMWxhX3YzRHVyNzNkcENhNlBZR3hnRVJhWnVNclVkNzBwRkhUdHBxOExfQ2JvOWQ1YXhKbUtVU1piTURjazA0alFpSXhVQ0M0ME1WY3ZwTUY4eFRFN3A5SGxObzFxRTRkdmxWSEdjYjF6NHl3SDM0cEFrWkNkQ1VBOUc3a3NYaEN5SEZRR3VHenZqS0N5a3NkTVpZQWlRWC0wTUVWM09fQW1LNVVCQ2lwUEQwMWFOZk5KMGU0MkFHcldJOTJkdUd3MERXM3NCb21odEwwcGVTZkg2RlRyY2sycXdiaWd3M253?oc=5",
@@ -225,14 +249,6 @@
       "source": "The Sentinel - of this Land, for its People",
       "published": "2026-12-27T06:00:35Z",
       "category": "global"
-    },
-    {
-      "id": "4d63cb2b896b",
-      "title": "How India strengthened its energy security in 2026 amid global supply chain disruptions",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTTVGajhqUlhlZGQ0Y19SRnJKZDRpOENNTlRDTklIXzFvMVBkRmRaRzRzanJUV2htdFZlSzM0cEptenR0ZTFFc3YwVS1QU0lKbTgwSTV3YnNfTXVFUE50bkdLYkRjZ3ZUbXUxU3F6QkJIQU1Ga0plalFmXy1DMWtPMVZRT05FbWtURmRISnl5NHJJVjhmVHNmN0NfbTJxb3c3SlNHMlV6TGI3Mlg4Z19qMQ?oc=5",
-      "source": "The Rahnuma Daily",
-      "published": "2026-12-27T05:58:56Z",
-      "category": "india"
     },
     {
       "id": "bcbaa407547d",
@@ -289,14 +305,6 @@
       "source": "The Economic Times",
       "published": "2026-12-27T01:00:55Z",
       "category": "india"
-    },
-    {
-      "id": "ce16df8c7650",
-      "title": "Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-12-27T00:00:00Z",
-      "category": "global"
     },
     {
       "id": "101cbdc5c63c",
@@ -419,14 +427,6 @@
       "category": "india"
     },
     {
-      "id": "dd4e71d817c6",
-      "title": "Rising crude prices, LPG losses, and capex may heighten Indian oil firms' FY27 debt",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmhOcnVLWVZiUVpZZkNxbHQ0ZEhuMVE4RVhnenVlR3Q2UnFQMUxQTkd6MFlNckpaTUNsUFFCMFFhcVFTU0dCVTh3Y1pRMHJJdmpMT3M1MU94SC1lTjR2UUhMRUZlUmJrMkNRU2RPTXRPY2NlOS11WGM0REh6VGhRbDNzc3VjSzlrLTdoYS1jem9iYnJVMVBmb1FmZlozeHVDek5JOXdqUWNKUmc?oc=5",
-      "source": "FlipItMoney",
-      "published": "2026-12-26T09:30:14Z",
-      "category": "india"
-    },
-    {
       "id": "6fb9c83a1131",
       "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1RLTkRya1VrTDA5YjdOZFdRNzRpaVVTeHh6RFRoQzNrc0s3MXZna1hWQmwzTHhpNGdkWUM1ajNNTTVKTFloM0xqZFNVdnU3Q0dHRVVtVmt6TzloelFsWUtNaE9hNUc1X0xQMEdLRDJoVkNrcE5zSmNJSmE5QWpmV1daNzVZbVl2WFV6d00xTWl0Mk9sRGRvdUw2R1E3QTBCeENIV2dyaWdZZTFjMTB6Njc5ZU1fU01Fc0RMcWJuLVh1ekRDV2tMeGFqZlJseW9mMUlVeWhNdkV5NzNrc0HSAeMBQVVfeXFMT01MSkN1d1lYMzVIclpDcmVIZkFJSE9IVXQ5X2hsd09pLTZaNGFYMWFzR0xkZjlLUHN6M0trYzBEcjdWQWxwZEZDSkZTMUFKNy1MeEcyV29SNDdLZ3BlbVVnNUVjMjdPb0pTWGgxLVRyektxOFY3R3NJVDYwODhqOTUzQi1vVkpJMzRISEFXejRSX1d2RzVsZnBMYnl3cGNOMjJneXFNb2NudEhLUTRzMldkYjRmVzJTcnVsMUhHc1lteXVoNng5bzlPaFN5Z0NLZUZ2anVlTmU0aHlEdE9nUHFyR1E?oc=5",
@@ -448,14 +448,6 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SdEpIeV9pbi1tb1c1V3dnbTdyQThOZU02TFFzT0dick9CcUxaZEdnQXJ2V0RieXpkSVc5aGRrSkc1bDEzN0NrQ21UaDhoTDdHRmkwYU1ORGVTX3ZITjdDbmxqQXBWSE9sc2tkWFMwVHFqYjExSTRkbVpR?oc=5",
       "source": "Press Information Bureau",
       "published": "2026-12-26T06:26:00Z",
-      "category": "india"
-    },
-    {
-      "id": "501cc785c636",
-      "title": "‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2RNNi1FNHpVOFFacnBtSGN5RVc3cmJsRGc5RG5MRktKaUNOM29aSUJzZU90ZDlack9CMVVtUDJrOTlyUEFsVW02ZUs1R0lFREZBNXN3MU5ZZXpSbkdlUTdMcDc5Tko0Zy10N0Q3cGNRdnotOW5iWGtELXJzay1WeS0xbkZ2REhEMVY3X2RoMDhTSFIxMktfODdMNnVJVDFJdnVTaWNIcEhVVW9GUmhJejMzbTRvTEVaUy1YdHpScnVWVUozYkI0TDh30gHPAUFVX3lxTE90Nl9OdXpXTXEzU1RiYXdqc1B4Q2V5aGh2OFNJLUNSTE5GbXUzbDEzc1JmeHZJTFNNLXkyTlpYSWZ2TF9DZlZvVDhnNW8yeXFZMW4xMHV3aGRRSnRTQkVqQ09xdjJycHpQaEQwdWVXdTJ3M2JvRTI5bEloX1JwcjFWRTI5c3NsMzlOWXMxbEdDMUctelBGVXhCZUxPZHpMSFJselduU1JiX2NPU2dSS2kxTmFGN1FmUjRQVm4xb3l2N1RpRDYyR09IQ2tBM2tQYw?oc=5",
-      "source": "ThePrint",
-      "published": "2026-12-26T06:04:38Z",
       "category": "india"
     },
     {
