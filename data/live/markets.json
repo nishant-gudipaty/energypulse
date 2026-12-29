@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-28T21:41:24Z",
+  "checked_at": "2026-12-29T09:45:35Z",
   "series": [
     {
       "id": "brent",
@@ -35,10 +35,6 @@
       },
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-21",
-          "usd": 89.64
-        },
         {
           "date": "2025-11-24",
           "usd": 89.15
