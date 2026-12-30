@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "status": "ok",
-  "checked_at": "2026-12-30T17:48:56Z",
+  "checked_at": "2026-12-30T18:42:09Z",
   "categories": {
     "india": "India",
     "global": "Global",
@@ -10,6 +10,30 @@
     "safety": "Safety incident"
   },
   "items": [
+    {
+      "id": "5899ce53eef7",
+      "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHRGaldHbHl1Ymd0QlAtX0VSbTVOMTVBOURpcFpEVmFKV3d3ekNtVUo2RFg1SFRtQ1ZTNXRLYkpDVGRrNnN1b3pFZHRFQ0xxclpheHZnS0JsSEVJZjdVRVUwY2NHTjFCdVA2WTdoWXBzZ0RLbkNrOVNueHVqWWt6SlZVQkxydnVwc0w4aXpwRnI0UGh4aXVyV2QzMU1od9IBowFBVV95cUxPaVRTTXNsVlphOHVEdGpHTHhBOXNmRVNYY0NnSVBDQmVCNlBIemUxYjIyeWdYUmM2S1pQakRaTWhGWHV5SzNnRVg4eGFlRHpYNkhKTjlCX1hjU2ZvRXZhYWRxckRqUEN2b0F6aTcybjR1UmRiem1YR0lWOXRkNkRpbUJCemFNRFpucGhKMU5HMHhfRk5wdXlDVF9ZQVBmT19NSXdZ?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-30T18:00:00Z",
+      "category": "global"
+    },
+    {
+      "id": "6a946a298900",
+      "title": "Putin's Oil Money Fuels 4X Surge in Rupee Trade | Russia's Surplus, India's Jackpot?",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeU9feV9sRzI3amxpRXloM1R1a3RxUVBwcE9JRWdla1JFTjJmSEVvSnllUUtJSGtaWTBkVUd4TGNDeUJBc19vUUJ6Q0V0dl9FOFZGSFFER0VSMzNKLW9VUUVZLVlnOXV0YmY5c21LQ3pOeGMxemx4TFh1VzdRS0E1eDcxNW9lM2EwQmdkTExpUWdocDAtTllHNnRaYWxBZlMzTWg1OXpCYVk0NXd4NzJDR3hHb0ZJQkNDNGtDSkVLSUdZNGxrVDh4Wk8wNXNaaUxIVC03ajhqaw?oc=5",
+      "source": "Firstpost",
+      "published": "2026-12-30T17:48:56Z",
+      "category": "india"
+    },
+    {
+      "id": "1d416ffc209b",
+      "title": "Putin's Oil Money Fuels 4X Surge in Rupee Trade | Russia's Surplus, India's Jackpot? | Vantage",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2tGQkZqaHZIQVZWSVFuWFFWaGd3X0U5U0hOSzNxekVHME1MWE1qVENGWjVESVZQeklfM2FkbFI2dGZ6Uk5xSXZ2alQ5UUdDeVpTTHNaV2NLZGNHZExwZlZGWnFWcnA0OHE0UWpGdWpfWi14NW1qenp5bDR1eTFzY1V6X0RROW5XSHNMaDFqdkdmMnFPazktTVNhQ2FfSW0yZU94WmpQMXN6Vm5OQ0U5OUFSVTQ5bkNpNFBiMmdwbFZLd3RIb3RkTkNtT3hmYnBCbjdj0gHYAUFVX3lxTE11TEhReG9KMmdFaWx1MUZBU0hYWTktT2wzVHB4bDE4U2hZZ3dSS0QxUlpsWHVSLVFtcWFXY1Z4bXFtTGFTRUFyLWQ0dVlhZEJRU0ZwcFpjSXhXQ0tpMy1hSTRSWTFtN0V2dXhUTGVQRTF6OFJMbm8wQXZHU1JjSzlxMl9YbERqU1FQM3pJTE93c0hCX0Q4RUhyZWJWVDhMejhERVRHdURwRWZOUVJGN0JsZTFHbTFSMkRoR1haMXMxcnlaRjdwQWVuY1lrZUs3YzRhOWtCNXh3cQ?oc=5",
+      "source": "Firstpost",
+      "published": "2026-12-30T17:35:57Z",
+      "category": "india"
+    },
     {
       "id": "38a15f1ad173",
       "title": "NGL Energy Partners agrees to sell 550-mile Grand Mesa crude oil pipeline interest",
@@ -163,14 +187,6 @@
       "category": "india"
     },
     {
-      "id": "337874bf6244",
-      "title": "Russia’s LNG Exports Surge 12.5% in 2026 Ahead of EU Import Ban",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblFYTmJqNUJudTVvUHJrOGFqZmR6aTdCNDZDVkpYalRrRnZIczduWHZqOV9fREtzX2NqSW0xOG15TnlUeWsweDZpTTRnRVkyaHBsWU5KNW1KZXVKRGZOSHV6OUxfZXZvRUhBSW1HYTYzVk5IUlJ6TFNhTDFmaEJGZzNFcmwtc2xnYXY2b2gtZ2M3dmFsd3kwZk05RDRiazI4NVE?oc=5",
-      "source": "Modern Diplomacy",
-      "published": "2026-12-30T12:10:25Z",
-      "category": "global"
-    },
-    {
       "id": "3ddedcea7f80",
       "title": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2VZSkJrejUwa29BQUg2M3VPQnFXcjFOSHBIeVI1ZnRraWsyRzVaVU9ha1RWM2VMRGxwM3dXX2hzZldtbTB4dXZVZm5rVi03djQ5dGdraGJVZ3RxNkM0X1h4ek9kZC1jaEtfTTdhb3RSV2h6TkE1X205WVo3QXNqSnFabE0ydENBVXJhSDFwcm5IX1JESXYxZngtb21hUGYtMDVaUzA1ZkpWa2Nwa3VyMnJDSnRCYnI3aGc?oc=5",
@@ -251,27 +267,11 @@
       "category": "global"
     },
     {
-      "id": "3fde9fc51367",
-      "title": "OMC Stocks Strait of Hormuz: IOC, BPCL, HPCL on 30 Dec",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzdRSkRMcU9qdVFOeENqOWh1VkJSNkVJbUVEb2pRZ2xaRlh0THlndm1BeVB2cGZqOVdUWUk1clRrQlJaY0Y4Z3dWQ1Ztck1xUXZoVTBIZVEtZmZtTlQ5dlo0R1pIbkJPUkttOEVwMk1jUGd2cWtfUDVqYVl5cVdPeGFEcWFMT3VkdGd1ZTVnXzJoVGxLeXphS3gydVNKdFViQ0NJb3hhNkpYOWtyLWQzZkJGNjRZVkk?oc=5",
-      "source": "Univest",
-      "published": "2026-12-30T09:40:00Z",
-      "category": "india"
-    },
-    {
       "id": "a3363e700cda",
       "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks at 52-wk lows",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
       "source": "Business Standard",
       "published": "2026-12-30T09:34:11Z",
-      "category": "india"
-    },
-    {
-      "id": "474fcbed2686",
-      "title": "India’s Edible Oil Sector Eyes Balanced 2027 Growth After Record 2026 Imports.",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYm9nYTY4MXVSc0NRVF91YTVuTW9kSEwwU1RoQ0tOcTNXLVRxNnpIVS1LMjF2b0djRkFpdlVRbTFYUFdkSmJsX1dRTUw5QlNNUzFjS0otLVFCUE9rZG5Td05yU0xweXBBUnRKYW5hZDFHSnl1dkhQMnBlb012a0QtSjVQQmlGcVM0ak1vZ1o5RHZMQ0pjeXhvTHNxSG9JcGRIZ0s4dWg0SG1sM18wdlE?oc=5",
-      "source": "TRIPURA STAR NEWS",
-      "published": "2026-12-30T09:33:39Z",
       "category": "india"
     },
     {
@@ -281,14 +281,6 @@
       "source": "Livemint",
       "published": "2026-12-30T09:32:12Z",
       "category": "india"
-    },
-    {
-      "id": "324679715ee0",
-      "title": "Tanker hit by projectile at Saudi Aramco refinery, UKMTO says",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVFkckNNTGZhTktGMmd3aUdad0JDMVFlYm1hUWt4blRWamdMdEFWQzNUS1VJdkdOVnBvaWIwUHBnZDhEYWh0M2pLN2Vjb3VyTUNKY3hoalA2cHFzQjVaN1IyM0pfSHhqa2Y2aWFhazRDNUpLUE93Vk55RUNva216N2MySXFLTFR3b2FFSVAzMWZMQktRSnZMTW1yY9IBoAFBVV95cUxOZWFsa0NVOGZycWc3LTFuZVlFa25sM0dLTDRNNU53YmI0cGRVc1drLUtiX0VOU2oxUXlET0pSZVcwbmwtZUdsN2Y2QkR6ZFBtcVAtenNhQmozeEdLemZuZGhOaFdKUGhwbzFXVFBIWXpEbENQWFRNQzZ6aWVQYUR0eWc4VXNGLXREODdqR0lUdkZ0YUdBUjc3UmdBOVRpTzdz?oc=5",
-      "source": "ThePrint",
-      "published": "2026-12-30T09:30:08Z",
-      "category": "global"
     },
     {
       "id": "cb80f6823b04",
@@ -304,6 +296,14 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQXcxWGZvenFjNjJRUDQxOHVfUWFKTVpSZ2tFVjNqSW9VRjNFTEt6LVNhTWx2WXNieERxeUtIWERGZ3hyZjBmcV9mU1MweFJLOWVlMFc3eTdjUDBhN2FNb3BKWnRlTWVtdWxKVWZXM3JMNjVyOVhidWZ2eXN5ZkVlZVp0dXdQQ0dpZi16eDlzc1FUdFdtS3ZoWmpvUDY1azA0RV9SNjE2ZXM1T2oyREVFcURR?oc=5",
       "source": "Ship & Bunker",
       "published": "2026-12-30T09:09:45Z",
+      "category": "global"
+    },
+    {
+      "id": "56a73af662d9",
+      "title": "Crude Oil Prices Fall in Global Market, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2FpdUVJM2xSMHR5T0ZYV0lyZ0RkbGIzclhyY2o4aUVjclEwTTg0VTRsT0d6dG5MR0pMTml0bzVxTDd3WjNpYVU0WDlHbWstQlVzZHBRRFpTSGQyWU1ITXhDMmVleEx6TzMwcTNQWGh1SVBnWW1yX0txR3Q2TG5NbkVDSy10clVEeFExMmFxRVFWem5tbFBGMnlR?oc=5",
+      "source": "CMB News",
+      "published": "2026-12-30T08:44:59Z",
       "category": "global"
     },
     {
@@ -382,7 +382,7 @@
       "id": "50aaf90a990d",
       "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck5SZUhXdzEzZjRSd1RLZmNpWUR3Z0dCYWJqVDFMbTVBRzhaNVJmRi1Ycm40WWRTdWpHM2VzWW5HU3pMcktmUlBHaHJ2aFBBTjJmZnhQaXprb3dvQlB5bGY1ZnpmY2JhS0lhelR5NEFidnkxZUh2Y2x0NWNDRVpyREdhU0ViTE4wZjNyLXBJdl9nVFRBaU5lZWNFUm1rdVIzeTJhaTBURmVKVVZRV0ZkQi1EcnI?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-12-30T06:28:00Z",
       "category": "india"
     },
@@ -483,14 +483,6 @@
       "category": "india"
     },
     {
-      "id": "52de9aff9927",
-      "title": "RBI eases dollar curbs for oil refiners as rupee stabilises, shifts 70% buying to open market",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRTRMSFhraW9SdjY0Mlc3NUJvdFFXNXRzZEtPTUVrNXl4Q2lKQTZjWUxBSEhJQWM0ODZHTW0tZVpXM1Q2OWJpenA2NDdFYnFGWDNYT1h6NmJ0Unc0ME9xU0RLNTBrVGl1NS1EQWpSQnpiNTNqeGI3VUZudzBiMkMtcVU2ZkViVDFRc3NuM0pxS0R5aFFNcTQ4QmZlNkE5UUo1U1E1WnpLLUpyUVFqcGc4Y0ZCSW44ZDdGVmdyTzYtclAyc0Q5NDNoWFg4TVVEbTVYZlZDN1pTRmQyMTF6TjBwUEozZ3VCbHBqbjJXempTUXY3Mm04cWpXOGtmeGVKQXZvc1FaamhxQjHSAY4CQVVfeXFMTjZCUEdoN1A0SS0zT0JpUlhBWFFmRGxzaWphRjByVDQ1OXBMVG5ZLURubzVKeERuTUNoSU8yYjdtNEhWUFN2ZXlFN0Q5UjVBRzR5eFNob1JKbm1OT0tlY2NKZGM3TlFDNUhzUzlFZUpiTEo5SS1jWWJBQ2FTQXlFTXU3MDhOMGZOcDBjTEpPbVBvSlFtSDBXSEdrS0hZTkpfQmFTQ1YxWWRFdjlGYTR1Y1ppMHEzOC02eFZtQmpSQnk0ajlQa0didndjRXNwcWF1ei05U1Y2S0ZRV211OWhfTW4zSWxzRElOVjlVMjU1Q3FLTFM3eHJhVkx1X0t3dUpvNVVIWW9kZXZQbXRQQ29n?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-30T03:10:00Z",
-      "category": "india"
-    },
-    {
       "id": "4b3244f76074",
       "title": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLXRIR0V4UDFJUXg4UnRxalQ0TUh4R05qRmdySVMtX3VRUncyQTAxZEIzbHEwZFFsZGFvaHpRUElWYW90Q0JPSzAtWjd1OUJla0J4SHYyeng3U0NfblFHUno1MEF2VGRRUzJUY3lxZlZYYWpBQkZsZWtXY1NaRVhMWnlxVXZaV3c1eTdlNW8tdXNXQVNrNEEtRzZYR0lkeUxVZjhBb0ZoLWxiZ3VtajJ0THJXM2xERWJpMm1CMTFGNnRKNWVubG9Ob3l1OHAtbDdXQ1ZhN1l1VmhjZ0xTSjE1ZmJKQdIB6gFBVV95cUxQWmd2dXo4TXVZTk5GOW9TcmRYRjFQZjZBckdfUUFZX0lZNmZqaElEVW8ySHNKUzFaUmIwQ2x5cHZxRV9LSDRsUlFFTWFoNjEzMjlhNzk5QXg3ZlpJekxKRTJVQzBuRXhKUWVscmtkOVJHTFc0TkRuWnpYbXYxOUd4WDE4QmJRQXpxUDl3cWZvU253SFhmOEFqd1FDdG1jbWFRVEluQjRRSS1KM2tsaTI2amZIZTVhQTZhR3IzamNFZXVjbmxOUnV1cUVydWVwdHZ1cDlWYjlTZ0tRdVBpZW51T3VUV1ZqQ0pNdUE?oc=5",
@@ -579,6 +571,14 @@
       "category": "safety"
     },
     {
+      "id": "6cf33df42162",
+      "title": "Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQTdtV2V6WGFVTnJWMkpiSGJWZjRSM1ZudlFjbjQ0SWJ1ZGFqQ09CLTJiRVRUWDl1UFEybUtxbmpHSnlwQXZ2UG4zNUxFcnA1bkVMa0Rpa01RTzhCaHBGUjFVemdseklHSGZPNGJzSVFLbzd4Uy1sNURLdHZmQl9vY1hRb0hKS29lQ2UySkY3NEU5VzgzME15TkdWNWVQeVlFZ3ZjNEhfeXljZGtWVDRsUlVOZmxnVW5fV0oyQmljZFZHZHhISkVQbE5rZHc?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-12-29T01:27:36Z",
+      "category": "india"
+    },
+    {
       "id": "f05fb984cbc8",
       "title": "Akasa Air and IOCL sign strategic MoU to advance SAF adoption in India",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2RULTREakxKZC04MHZSRkxIZTFMLVJfWm5NVkhJRDlEeFRudmd1b2FwaDd5bTJXMVRnUE5VNmVDM0xnYm1Zb2xJM0pOZ2tZb3RBMTc1eG5NSVRpdHpEdHJyaDFMck1Za25xRUxPQ2k1b3l4SW9HZ0lHWnBEd0t0XzZBTzRQV1FlOS1yUWdsN3RWTFZVUWFwbE5nVHhmaGNYWS1QTkpwbVZ0OUk?oc=5",
@@ -629,9 +629,9 @@
     {
       "id": "16d0056c931a",
       "title": "Three taken into custody over chemical plant blast",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEVZb21NelN4X1JrS29SNjJValJ2bjh0MmR3Qmlkdy1RWHpjYnpQelozZ1U2S0d2YXhST0lDZkV4QnNzbDRJZG00Rko4d1dSV3BVMHo2dkNzWXl4LVFwbmNGelY4QWpSQW5qMGI0bnBNcWNJRjFxelYxcTdpZmFzOVpFcjJPZVRYeDBZM2tkYVIzM2lsOVFuRA?oc=5",
-      "source": "China Daily",
-      "published": "2026-12-25T08:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYlhxX0ZiMkRlRU51bW10M3RTVjVfa0dIbUZwZEY1ZkdvQ3BPZU5jVlVYX3puMzVMalZKb2VSYktHaHF6dzZkU0RZQXpTdlJzVldIOEQxRmdYSVdDUlBJVHQ3YUNvenI2UEJybTMyWUY1MWtkenRmU2xmV3E2amVqeW93?oc=5",
+      "source": "China Daily Global Edition",
+      "published": "2026-12-25T01:20:50Z",
       "category": "safety"
     },
     {
@@ -669,8 +669,8 @@
     {
       "id": "66abe612dbb2",
       "title": "Chemical plant leaders taken into custody following explosion in Shanxi",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTjdhSkF3Y0NTWmo3TkRvREc4OWZlLXNPV0twMTNQUmwySFo2cml3VVBLTW8wQnFSVEV6TUlJV214OEtETXlzODJvMzl1aGYtTDVVajcxaHZrblZYZ3hELVM1b09MaFpRQjh2ZV9ObzJMeE5DWGptY0tTYXpBZw?oc=5",
-      "source": "China Daily",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUmtMWk1oU3NjaHBGQzk5Ti12aUw4bzBCYUNoYVZISWNRVmNHemU4VXd2dU9WdEgzMk1wUUFoaG9Obkh4cThiSzZ2SE1HWjVEMXJOQlBDN21RZ241bGMzQUt4WDdNc2FSazJFYmNWQmxwdk94WkVtUjVjbHZxX0dkNUx3?oc=5",
+      "source": "China Daily Global Edition",
       "published": "2026-12-24T06:24:36Z",
       "category": "safety"
     },
@@ -763,11 +763,11 @@
       "category": "safety"
     },
     {
-      "id": "0c61909cace5",
-      "title": "2 Killed In Blast At Chemical Plant In Northern China",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzZRUFJLLVNZdXZXeVFYUGNVMXdxVGxOZWVzNnQweHJadkZTa1VLQVRkSmhQVi14QzBCYjk0a0hVOWZqWG91cHlvMlhrR0EzSXcxblRsdVQ2YjJ5dnpfWFI5eWd2MUVTREJUUzhVNjlXbk5LejhMV2VicWNjQ2Y5Q0JiaFBDVUtCWWs4UVJWQVhjLUwyUEZnTHRn0gGiAUFVX3lxTE1uOEM3T080UGRJQ1lLMW1rRlJySjNSRjJqc3BTM3ZIUFRHWDR6Y1lKQVBuVzdNdHprekpabEtrTk5qX3BnRmxCbG4waXBjZE9KN24tbTdld3VJby00SGRVakhBNkpQT29UcnhPYmpNTzZ2NHJEdzJxM2MtRTV4LWZrdTFXS2dXVzdicXgtbGx0RHN6SkIwME5wRmhGUHpFUmVoQQ?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-23T18:00:38Z",
+      "id": "7349ca762e1a",
+      "title": "Shanxi chemical plant explosion kills at least two",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlBpc1IyR3R1U0tqOTZ6Z3g0YkpwRHoydW52NGIwUjJyUW9FSC0yRWxoNHZfYzItZUVQVWJVNlJsbFZNY08yc0I4NFBSUUZUZXJRQngyOTVjU2dKVjJnQ0l6SmFTRlotX1JwNGpUR3g0MU5RN3RLMUJ1TUdKM3ZkVXoyNGp0SWNQU21ldXlNam16OXpnc0VwNnBhc3dBQ2QzZE5YVw?oc=5",
+      "source": "The Standard (HK)",
+      "published": "2026-12-23T19:33:52Z",
       "category": "safety"
     },
     {
@@ -864,6 +864,14 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDl1alZDR0Q0MWtMQnpFNnZLekZkZDZBMmg2SmZ1cFhUNEJoTWEzZzd0cUwxS0tSMF9fY181c3lhNVgyZ1NRcFVnR0JFQW9xY3BYaEdsa2lPbVh3QnpwTndZRTA3QVAxdG5CcWtPQnk2bVBsR2NWVVpyTU1IXzBRSjBYZTdwYlE0VVFLNW55c3JqVTNpR3A1R2pSLVJkVjIxMkRHSzZuR0pLekE3MmZNYWhlc1hhU0pTcHJV?oc=5",
       "source": "Zee Business",
       "published": "2026-11-13T08:00:00Z",
+      "category": "cht"
+    },
+    {
+      "id": "f93b2ebc29c5",
+      "title": "Centre rejects claims of excess ethanol in Karnataka petrol, says 893 samples meet quality standards",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOE5mR3lVVXhCM2Vqd00yMkgwZlNIOV84NDZtSHFGQXBXLVFPZWo5LXFVSmJlaUtibm9PV3dyTklwekpTQS1KTC1zeDM5ZXhicGt1bzNuOUJudVB4QUJBenVJY3RJRDY3c3pDZXlzUl9HVUFBVHVQN0phLVNza0V6bzdWdnYxRmpsLWJKUU9UVzRlRXFnQmFhLTBwbWlHaXJQRy1ISFI0M01NVUpRdloxbnlQOThodm8ydnJKYVpVcl9zQkhmaGpEQVRucjRaWldSM0NkY3o0bDl6TWw1NUkyazBFdEhyX3Yycm9fdnJKN3BzOE3SAfgBQVVfeXFMUGpuMG9kc1FSZlZjMDFPVlJVNXlOdmgxa200WVBuMFdxZEMtdU5LZXN1MWFDWlVBZ1phX3BWZWgwbDBBRDQzZ2VNTURVMEdLYXFuQjdxcjdwYXV6UkdYekU0TnpJYTVjSjBBYmVxN2ZQYm1ldUo4QlZhVWdxVUg5ZE5SOVctR0E1U3NuR2ZDc1VRN2RlVGhtTGdacmRDMGpibnFmcGhLc0kwUm5aNXRqRVJtWFB0N3JpeC0zVnFSRk5PMmVibVl5WXVWSTZoVkY3MC05aTBabVhpZF9kNXBVSTVDcm8yWlBBYXBfNzR6WGY4WDJuUG5TWVg?oc=5",
+      "source": "India Today NE",
+      "published": "2026-11-08T08:00:00Z",
       "category": "cht"
     },
     {
