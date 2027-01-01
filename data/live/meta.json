@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-31T18:59:52Z",
-  "generated_at_ist": "01 Jan 2027, 12:30 AM IST",
+  "generated_at": "2027-01-01T09:56:26Z",
+  "generated_at_ist": "01 Jan 2027, 03:26 PM IST",
   "sources": {
     "basket": {
       "status": "stale",
@@ -12,8 +12,8 @@
       "error": null
     },
     "news": {
-      "status": "partial",
-      "error": "india: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "error": null
     }
   }
 }
