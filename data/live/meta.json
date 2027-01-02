@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "generated_at": "2027-01-01T19:01:34Z",
-  "generated_at_ist": "02 Jan 2027, 12:31 AM IST",
+  "generated_at": "2027-01-02T09:22:11Z",
+  "generated_at_ist": "02 Jan 2027, 02:52 PM IST",
   "sources": {
     "basket": {
       "status": "stale",
@@ -12,8 +12,8 @@
       "error": null
     },
     "news": {
-      "status": "partial",
-      "error": "india: HTTP Error 429: Too Many Requests; ppac: HTTP Error 429: Too Many Requests; safety: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "error": null
     }
   }
 }
